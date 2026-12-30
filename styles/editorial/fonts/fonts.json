@@ -1,0 +1,26 @@
+[
+ {
+  "file": "newsreader-latin-opsz-normal.woff2",
+  "family": "Newsreader",
+  "weight": "200 800",
+  "ext": "newsreader-latin-ext-opsz-normal.woff2"
+ },
+ {
+  "file": "newsreader-latin-wght-italic.woff2",
+  "family": "Newsreader",
+  "weight": "200 800",
+  "style": "italic",
+  "ext": "newsreader-latin-ext-wght-italic.woff2"
+ },
+ {
+  "file": "libre-franklin-latin-wght-normal.woff2",
+  "family": "Libre Franklin",
+  "weight": "100 900",
+  "ext": "libre-franklin-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "noto-sans-mono-regular.woff2",
+  "family": "Noto Sans Mono",
+  "weight": "400"
+ }
+]

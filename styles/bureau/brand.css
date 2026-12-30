@@ -1,0 +1,77 @@
+/* Bureau: hero at the foot below the names; footer in its own reserved band. */
+
+#stage.style-bureau {
+  --hi: var(--brand-mark-bureau, var(--brand, #D23B22));
+  --hit: var(--brand-ink-bureau, var(--brand-ink, #D23B22));
+  --onhi: var(--brand-mark-ink-bureau, var(--brand-on, #FFFFFF));
+  --focus: var(--brand-ink-bureau, var(--brand-ink, #D23B22));
+  --lit: var(--brand-lit-bureau, var(--brand-lit, #FF7A5C));
+  --brand-btn: var(--brand-btn-bureau, var(--brand, var(--hi)));
+  --brand-btn-ink: var(--brand-btn-ink-bureau, var(--brand-on, var(--onhi, #FFFFFF)));
+}
+
+#stage.style-bureau .brand-logo-hero {
+  height: 96px;
+  max-width: 420px;
+}
+
+/* With a logo the drawing shrinks into the upper corner; the logo and names share
+   the bottom row of a grid, so the names follow the logo whatever its shape. */
+#stage.style-bureau .t-cover:has(.brand-logo-hero),
+#stage.style-bureau .t-thanks:has(.brand-logo-hero) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: end;
+  column-gap: 104px;
+  padding: 0 96px 84px;
+}
+
+#stage.style-bureau .t-cover:has(.brand-logo-hero) .brand-logo-hero,
+#stage.style-bureau .t-thanks:has(.brand-logo-hero) .brand-logo-hero {
+  position: static;
+  grid-area: 2 / 1;
+  height: 96px;
+  max-width: 420px;
+  margin-bottom: 12px;
+}
+
+/* With a logo the drawing shrinks into the upper corner; the names take the wide bottom band. */
+#stage.style-bureau .t-cover:has(.brand-logo-hero) .art,
+#stage.style-bureau .t-thanks:has(.brand-logo-hero) .art {
+  inset-inline-start: auto;
+  inset-inline-end: 96px;
+  top: 190px;
+  width: 565px;
+  height: 620px;
+}
+
+#stage.style-bureau .t-cover:has(.brand-logo-hero) .art svg,
+#stage.style-bureau .t-thanks:has(.brand-logo-hero) .art svg {
+  width: 100%;
+  height: 100%;
+}
+
+#stage.style-bureau .t-cover:has(.brand-logo-hero) .names,
+#stage.style-bureau .t-thanks:has(.brand-logo-hero) .names {
+  position: static;
+  grid-area: 2 / 2;
+  width: auto;
+  font-size: 34px;
+}
+
+#stage.style-bureau .t-cover:has(.brand-logo-hero) .sub {
+  top: 520px;
+}
+
+#stage.style-bureau .brand-logo-mini {
+  height: 40px;
+  max-width: 240px;
+}
+
+#stage.style-bureau .t-section .brand-corner {
+  inset-inline-start: auto;
+  inset-inline-end: 96px;
+  top: 96px;
+  bottom: auto;
+}

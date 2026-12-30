@@ -1,0 +1,75 @@
+{
+ "wait": {
+  "value": 27,
+  "show": "27",
+  "source": "Invented",
+  "status": "checked"
+ },
+ "wait1": {
+  "value": 8.17,
+  "show": "8",
+  "source": "Invented",
+  "status": "checked"
+ },
+ "wait3": {
+  "value": 27,
+  "show": "27",
+  "source": "Invented",
+  "status": "checked"
+ },
+ "saved": {
+  "value": 18.83,
+  "show": "19",
+  "source": "Invented",
+  "status": "checked"
+ },
+ "cut": {
+  "value": 69.7,
+  "show": "70%",
+  "source": "Invented",
+  "status": "checked",
+  "calc": "1 - {{wait1}} / {{wait3}}"
+ },
+ "sixty": {
+  "value": 60,
+  "show": "60",
+  "source": "Invented",
+  "status": "background"
+ },
+ "uncheckedf": {
+  "value": 44,
+  "show": "44",
+  "source": "Invented",
+  "status": "unchecked"
+ },
+ "conflictf": {
+  "value": 55,
+  "show": "55",
+  "source": "Invented",
+  "status": "conflict"
+ },
+ "samplef": {
+  "value": 99,
+  "show": "99",
+  "source": "Invented",
+  "status": "sample"
+ },
+ "badshow": {
+  "value": 27,
+  "show": "28",
+  "source": "Invented",
+  "status": "checked"
+ },
+ "badcalc": {
+  "value": 50,
+  "show": "50",
+  "source": "Invented",
+  "status": "checked",
+  "calc": "{{wait}} * 2"
+ },
+ "nosource": {
+  "value": 61,
+  "show": "61",
+  "status": "checked"
+ }
+}

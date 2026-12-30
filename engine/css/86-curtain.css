@@ -1,0 +1,23 @@
+/* Black screen: an opaque full-window curtain that fades in and out. */
+#curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: #000;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .35s ease, visibility 0s .35s;
+}
+#curtain.on {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity .35s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  #curtain { transition: none !important; }
+}
+@media print {
+  #curtain { display: none !important; }
+}

@@ -1,0 +1,173 @@
+{
+ "title": "One line or three",
+ "subtitle": "A sample deck that shows every movement",
+ "event": "Demo",
+ "names": [
+  "Slides Kit"
+ ],
+ "style": "bureau",
+ "lint_ok": [
+  "27",
+  "15",
+  "8",
+  "2"
+ ],
+ "sections": [
+  {
+   "title": "Wait",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "notes": "Welcome to the sample talk about waiting."
+    },
+    {
+     "id": "big",
+     "type": "number",
+     "title": "People waited far too long (sample)",
+     "number": "{{wait}}",
+     "unit": "minutes",
+     "text": "on a normal Saturday",
+     "notes": "This is how long people waited before."
+    },
+    {
+     "id": "pair",
+     "type": "compare",
+     "title": "One shared line changed that (sample)",
+     "a": {
+      "head": "Three lines",
+      "value": "{{wait}}",
+      "unit": "min",
+      "text": "Nobody knew which one was fast."
+     },
+     "b": {
+      "head": "One line",
+      "value": "{{now}}",
+      "unit": "min",
+      "text": "Everyone moves at the same speed."
+     },
+     "verdict": "No one works faster.",
+     "notes": "The same number travels here from the last slide."
+    }
+   ]
+  },
+  {
+   "title": "Change",
+   "slides": [
+    {
+     "id": "rank1",
+     "type": "chart",
+     "title": "In spring the library was last (sample)",
+     "caption": "Visitors a day",
+     "sideways": true,
+     "data": [
+      {
+       "label": "Pool",
+       "value": 90
+      },
+      {
+       "label": "Museum",
+       "value": 70
+      },
+      {
+       "label": "Market",
+       "value": 55
+      },
+      {
+       "label": "Library",
+       "value": 30,
+       "hi": true
+      }
+     ],
+     "source": "Invented",
+     "notes": "Look at the last bar."
+    },
+    {
+     "id": "rank2",
+     "type": "chart",
+     "title": "By autumn it was first (sample)",
+     "caption": "Visitors a day",
+     "sideways": true,
+     "data": [
+      {
+       "label": "Library",
+       "value": 120,
+       "hi": true
+      },
+      {
+       "label": "Pool",
+       "value": 85
+      },
+      {
+       "label": "Market",
+       "value": 60
+      },
+      {
+       "label": "Museum",
+       "value": 50
+      }
+     ],
+     "source": "Invented",
+     "notes": "The same bar moves to the top."
+    },
+    {
+     "id": "one",
+     "type": "picture",
+     "title": "One person asks a question",
+     "art": "one",
+     "notes": "One person."
+    },
+    {
+     "id": "team",
+     "type": "picture",
+     "title": "Soon the whole team knows",
+     "art": "team",
+     "notes": "The same person joins the team."
+    }
+   ]
+  },
+  {
+   "title": "Next",
+   "slides": [
+    {
+     "id": "plan",
+     "type": "points",
+     "title": "Three things to do this week",
+     "items": [
+      {
+       "icon": "users",
+       "head": "Ask the team",
+       "text": "Five minutes on Monday."
+      },
+      {
+       "icon": "map-pin",
+       "head": "Mark one entry",
+       "text": "Use floor tape."
+      },
+      {
+       "icon": "calendar",
+       "head": "Count again",
+       "text": "Same day, same hour."
+      }
+     ],
+     "notes": "Three small steps."
+    },
+    {
+     "id": "quiz",
+     "type": "quiz",
+     "question": "How long is the wait now (sample)?",
+     "options": [
+      "27 minutes",
+      "15 minutes",
+      "8 minutes",
+      "2 minutes"
+     ],
+     "answer": 2,
+     "why": "One shared line, the same staff.",
+     "seconds": 0,
+     "notes": "Let them guess first."
+    }
+   ]
+  }
+ ]
+}

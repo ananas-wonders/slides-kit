@@ -1,0 +1,172 @@
+{
+ "title": "The Borrow Shop",
+ "subtitle": "One shelf of tools for a whole street",
+ "event": "Pitch to the neighbourhood fund",
+ "names": [
+  "Mina Castell"
+ ],
+ "style": "workshop",
+ "minutes": 8,
+ "notes_style": "cues",
+ "sections": [
+  {
+   "title": "The problem",
+   "speaker": "",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "right": "8 minutes",
+     "notes": "Good evening. I'm Mina, and I want to talk about the drill in your cupboard."
+    },
+    {
+     "id": "drill",
+     "type": "number",
+     "title": "The drill in your cupboard",
+     "number": "{{drill}}",
+     "unit": "minutes",
+     "text": "of real use in its whole life. Then it waits.",
+     "source": "Invented figure for this sample deck",
+     "notes": "A drill at home is used for about thirteen minutes in its whole life. After that it waits in the dark. We all bought one anyway."
+    },
+    {
+     "id": "own",
+     "type": "vote",
+     "title": "What do you own but almost never use?",
+     "options": [
+      {
+       "head": "A drill",
+       "art": "drill"
+      },
+      {
+       "head": "A tent",
+       "art": "tent"
+      },
+      {
+       "head": "A ladder",
+       "art": "ladder"
+      }
+     ],
+     "example": [
+      11,
+      6,
+      4
+     ],
+     "verdict": "Every street buys the same things again and again.",
+     "notes": "Hands up if you own a drill you almost never use. A tent? A ladder? Look around, we all bought the same things."
+    }
+   ],
+   "handover_line": ""
+  },
+  {
+   "title": "The idea",
+   "slides": [
+    {
+     "id": "idea",
+     "type": "statement",
+     "text": "One shop for the whole street. Nobody buys a second drill.",
+     "art": "shelf",
+     "notes": "So here is the idea. One small shop on the corner. You borrow the drill on Saturday and bring it back on Sunday."
+    },
+    {
+     "id": "how",
+     "type": "steps",
+     "title": "How it works",
+     "items": [
+      {
+       "head": "Join",
+       "text": "{{fee}} a month for the whole home."
+      },
+      {
+       "head": "Borrow",
+       "text": "Any tool, up to one week."
+      },
+      {
+       "head": "Bring back",
+       "text": "We check it and fix it."
+      }
+     ],
+     "notes": "You join for six euros a month. You borrow anything for up to a week. You bring it back, and we check it and fix it.",
+     "source": "Invented for this sample deck"
+    },
+    {
+     "id": "card",
+     "type": "custom",
+     "title": "What the card covers",
+     "html": "<div style=\"display:flex;gap:30px;height:100%;align-items:stretch\"><div style=\"flex:1.15;display:flex;flex-direction:column;justify-content:space-between;padding:44px;border-radius:30px;background:var(--panel);color:var(--ink);border:4px solid var(--ink);box-sizing:border-box\"><div style=\"display:flex;align-items:center;justify-content:space-between;font-size:28px;font-weight:800;letter-spacing:.1em;text-transform:uppercase\"><span>The Borrow Shop</span><span style=\"display:inline-block;width:56px;height:56px;border-radius:50%;background:var(--hi)\"></span></div><div><p style=\"margin:0 0 18px;font-size:34px;color:var(--sub)\">One card for the street</p><p style=\"margin:0;font-size:84px;line-height:1;font-weight:800\">Lend,<br>fix,<br>return.</p></div></div><div style=\"flex:1;display:grid;grid-template-rows:repeat(3,1fr);gap:20px\"><section style=\"display:flex;align-items:center;gap:26px;padding:24px 34px;border-radius:22px;background:var(--panel);color:var(--ink);border:4px solid var(--ink);box-sizing:border-box\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:var(--hi)\"></span><div><strong style=\"display:block;font-size:40px;line-height:1.1\">Tools on the shelf</strong><span style=\"font-size:28px;color:var(--sub)\">A drill, a tent, a ladder</span></div></section><section style=\"display:flex;align-items:center;gap:26px;padding:24px 34px;border-radius:22px;background:var(--panel);color:var(--ink);border:4px solid var(--ink);box-sizing:border-box\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:var(--hi)\"></span><div><strong style=\"display:block;font-size:40px;line-height:1.1\">Borrow for a week</strong><span style=\"font-size:28px;color:var(--sub)\">Bring it back when you are done</span></div></section><section style=\"display:flex;align-items:center;gap:26px;padding:24px 34px;border-radius:22px;background:var(--panel);color:var(--ink);border:4px solid var(--ink);box-sizing:border-box\"><span style=\"flex:none;width:18px;height:18px;border-radius:50%;background:var(--hi)\"></span><div><strong style=\"display:block;font-size:40px;line-height:1.1\">We check and fix</strong><span style=\"font-size:28px;color:var(--sub)\">Ready for the next neighbour</span></div></section></div></div>",
+     "notes": "Point at the three parts: tools on the shelf, a week to borrow, and a check before the next neighbour."
+    },
+    {
+     "id": "price",
+     "type": "compare",
+     "title": "A year of tools",
+     "a": {
+      "head": "Buy",
+      "value": "{{buy}}",
+      "text": "A drill, a tent and a ladder"
+     },
+     "b": {
+      "head": "Borrow",
+      "value": "{{borrow}}",
+      "text": "Twelve months, everything on the shelf"
+     },
+     "verdict": "You save money the first year, and you get your cupboard back.",
+     "source": "Invented prices for this sample deck",
+     "notes": "Buying a drill, a tent and a ladder costs three hundred and ten euros. Twelve months with us costs seventy-two."
+    }
+   ]
+  },
+  {
+   "title": "The ask",
+   "slides": [
+    {
+     "id": "break",
+     "type": "explore",
+     "title": "When does the shop pay for itself?",
+     "caption": "Euros a month",
+     "x": {
+      "label": "Members",
+      "min": 0,
+      "max": 400,
+      "start": 40,
+      "end": 180,
+      "step": 10
+     },
+     "series": [
+      {
+       "name": "Money in",
+       "expr": "6*x",
+       "hi": true
+      },
+      {
+       "name": "Costs",
+       "expr": "{{rent}}+2*x"
+      }
+     ],
+     "say": "With {x} members we take in {a} euros and spend {b}.",
+     "source": "Invented sample figures: rent and repairs {{rent}} euros a month, plus 2 euros for each member",
+     "notes": "The two lines cross at {{cross}} members. After that the shop pays for itself.",
+     "lint_ok": [
+      "2"
+     ]
+    },
+    {
+     "id": "ask",
+     "type": "number",
+     "title": "What we need from you",
+     "number": "{{need}}",
+     "text": "buys the first shelf, a year of repairs and a front door that locks",
+     "notes": "We are asking for nine thousand euros. It buys the first shelf, a year of repairs and a door that locks.",
+     "source": "Invented for this sample deck"
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Lend us a corner",
+     "text": "mina@example.org",
+     "notes": "Lend us a corner of the neighbourhood, and we will lend you everything else. Thank you."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "wait": {
+  "value": 1234.5,
+  "show": "1 234,5",
+  "source": "Inventé",
+  "status": "checked"
+ },
+ "wait1": {
+  "value": 8.17,
+  "show": "8",
+  "source": "Erfunden",
+  "status": "checked"
+ },
+ "saved": {
+  "value": 18.83,
+  "show": "19",
+  "source": "Erfunden",
+  "status": "checked"
+ },
+ "cut": {
+  "value": 69.7,
+  "show": "70 %",
+  "source": "Inventé",
+  "status": "checked"
+ },
+ "rate": {
+  "value": 6,
+  "show": "6",
+  "source": "Erfunden",
+  "status": "checked"
+ }
+}

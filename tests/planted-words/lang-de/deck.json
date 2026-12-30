@@ -1,0 +1,50 @@
+{
+  "title": "Team-Update",
+  "event": "Teamtag 2026",
+  "names": [
+    "Ihr Name"
+  ],
+  "style": "bureau",
+  "lang": "de",
+  "locale": "de-DE",
+  "notes_style": "cues",
+  "sections": [
+    {
+      "title": "Titel hier",
+      "speaker": "Alex Morgan",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Willkommen zu unserem kurzen Teamtag heute."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "Wartezeit",
+          "data": [
+            {
+              "label": "A",
+              "value": "{{wait}}",
+              "show": "94 %"
+            }
+          ],
+          "source": "Umfrage",
+          "notes": "Die Wartezeit sank auf 4,4 Minuten."
+        },
+        {
+          "id": "germanwrong",
+          "type": "statement",
+          "text": "Wir zahlen 8.000 Euro pro Jahr.",
+          "notes": "Das sind 8.000 Euro pro Jahr."
+        },
+        {
+          "id": "budget",
+          "type": "statement",
+          "text": "Wir brauchen {{need}}.",
+          "notes": "Neun Tausend Euro reichen."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+/* Print: one slide per page, finished state, answers shown, backgrounds kept, fitted to the page. */
+@page { size: landscape; margin: 0; }
+@media print {
+  *, *::before, *::after {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body { margin: 0; height: auto; overflow: visible; background: #fff; }
+  #stage {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    transform: none !important;
+    background: none !important;
+    zoom: 0.55;
+    zoom: min(calc(100vw / 1920px), calc(100vh / 1080px));
+  }
+  .slide {
+    position: relative !important;
+    width: 1920px;
+    height: 1080px;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    overflow: hidden;
+    break-inside: avoid;
+    break-after: page;
+    page-break-after: always;
+  }
+  .slide:last-of-type { break-after: auto; page-break-after: auto; }
+  body > :not(#stage):not(script):not(svg) { display: none !important; }
+  #tl, #panel, .sr, .tal, .sl, .cd, button, .knb { display: none !important; }
+  /* vote counter buttons stay in the layout where a style reserves their space (night-line, control-room) */
+  #stage .t-vote .tal button { display: inline-block !important; }
+  .fx {
+    visibility: visible !important;
+    opacity: var(--o, 1) !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .dr { stroke-dashoffset: 0 !important; transition: none !important; }
+  .gx, .gy { transform: none !important; transition: none !important; }
+  .la { opacity: 1 !important; transition: none !important; }
+  #stage .slide .ans, #stage .slide .verdict {
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  #stage .slide .ans:empty, #stage .slide .verdict:empty { display: none !important; }
+}

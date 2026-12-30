@@ -1,0 +1,718 @@
+{
+ "title": "How one ferry slip\nlost its waiting room\nand found a timetable",
+ "subtitle": "A twelve-week trial across two harbours, three boats and one shared clock, told through the passenger log.",
+ "event": "North Harbour Transport Board, annual review",
+ "names": [
+  "Alexandrina Featherstonehaugh",
+  "Bartholomew Okonkwo-Nightingale"
+ ],
+ "style": "control-room",
+ "lang": "en",
+ "minutes": 29,
+ "brand": "brand.json",
+ "notes_style": "cues",
+ "sections": [
+  {
+   "title": "The timetable before the trial",
+   "speaker": "Alexandrina Featherstonehaugh",
+   "handover_line": "That is how the slip works today. Bartholomew will walk through the twelve weeks of the trial.",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "left": "Annual review, November, North Harbour",
+     "right": "Twenty-five minutes",
+     "notes": "Good morning. This is the story of one slipway, two clocks and a timetable that finally told the truth."
+    },
+    {
+     "id": "measured",
+     "type": "statement",
+     "text": "We measured every boat\nfrom the first horn\nto the last gangway.",
+     "sub": "One hundred and forty departures, one stopwatch and eleven patient volunteers.",
+     "notes": "Before we changed anything we counted. Every arrival, every boarding and every departure went into the same log."
+    },
+    {
+     "id": "costs",
+     "type": "points",
+     "title": "Six hidden costs\nof an untimed ferry\nslipway",
+     "items": [
+      {
+       "icon": "clock",
+       "head": "Waiting without a number",
+       "text": "Passengers arrive forty minutes early because nobody knows which boat is next."
+      },
+      {
+       "icon": "users",
+       "head": "Crowds at the same hour",
+       "text": "Three schools, one commuter train and the market all reach the gate together."
+      },
+      {
+       "icon": "timer",
+       "head": "Idle boats between trips",
+       "text": "The crew stands on deck for eighteen minutes while the queue sorts itself out."
+      },
+      {
+       "icon": "megaphone",
+       "head": "Announcements nobody hears",
+       "text": "The loudspeaker hangs on the wrong side of the glass waiting room."
+      },
+      {
+       "icon": "route",
+       "head": "Ramps that block the ramp",
+       "text": "Cars queue down the slip and block the walkway from the bus stop."
+      },
+      {
+       "icon": "calendar",
+       "head": "Two clocks and no schedule",
+       "text": "The ticket office and the harbour office keep different times by four minutes."
+      }
+     ],
+     "notes": "Six costs, and every one of them comes from the same missing timetable. Notice how many are about time rather than boats."
+    },
+    {
+     "id": "summer",
+     "type": "number",
+     "title": "One summer of counted\npassenger journeys across\ntwo busy harbours",
+     "number": "1,284,567",
+     "unit": "passenger journeys",
+     "text": "counted by hand at four gates from June to September, including every child and every bicycle",
+     "source": "Harbour passenger log, invented sample data",
+     "lint_ok": [
+      "1,284,567"
+     ],
+     "notes": "1,284,567 journeys sounds exact, and it is. Volunteers stood at four gates with clickers for twelve weeks."
+    },
+    {
+     "id": "tiny",
+     "type": "number",
+     "title": "Cancelled departures as a share of the timetable",
+     "number": "0.0007",
+     "unit": "% of departed crossings cancelled",
+     "text": "fewer than one cancellation in a thousand scheduled crossings across the whole summer timetable",
+     "source": "Harbour punctuality log, invented sample data",
+     "lint_ok": [
+      "0.0007"
+     ],
+     "notes": "Cancellations were never the problem. The number is tiny. Late boarding and long waits were the real complaint."
+    },
+    {
+     "id": "compare",
+     "type": "compare",
+     "title": "A shared timetable cut\nthe wait at both gates\nin the same summer",
+     "a": {
+      "head": "Before the shared timetable",
+      "value": "27.4",
+      "unit": "minutes average wait",
+      "text": "Three boats, three clocks and a loudspeaker nobody could hear."
+     },
+     "b": {
+      "head": "After the shared timetable",
+      "value": "4.1",
+      "unit": "minutes average wait",
+      "text": "One clock, one board and one volunteer at each gate."
+     },
+     "verdict": "Passengers changed very little. The way the harbour kept time changed everything.",
+     "source": "Harbour waiting time survey, invented sample data",
+     "lint_ok": [
+      "27.4",
+      "4.1"
+     ],
+     "notes": "The average wait fell from 27.4 minutes to 4.1. Nobody walked faster. People simply arrived closer to the right boat."
+    },
+    {
+     "id": "gates",
+     "type": "chart",
+     "title": "Seven gates carry\ndifferent crowds at\ndifferent hours",
+     "caption": "Average passengers boarding each hour, by gate, July",
+     "unit": "passengers",
+     "data": [
+      {
+       "label": "North pier morning",
+       "value": 148
+      },
+      {
+       "label": "North pier evening",
+       "value": 232,
+       "hi": true
+      },
+      {
+       "label": "South pier morning",
+       "value": 96
+      },
+      {
+       "label": "South pier evening",
+       "value": 181
+      },
+      {
+       "label": "Market slip weekday",
+       "value": 74
+      },
+      {
+       "label": "School slip morning",
+       "value": 205
+      },
+      {
+       "label": "Harbour office charter",
+       "value": 41
+      }
+     ],
+     "say": "The evening boat at the north pier carries half again as many people as the morning one.",
+     "source": "Harbour passenger log, invented sample data",
+     "lint_ok": [
+      "148",
+      "232",
+      "96",
+      "181",
+      "74",
+      "205",
+      "41"
+     ],
+     "notes": "Seven gates, seven very different crowds. The evening north pier sailing is the one to watch."
+    },
+    {
+     "id": "lines",
+     "type": "chart",
+     "title": "Four services settled into one rhythm",
+     "caption": "Minutes late at departure, by month",
+     "xunit": "month",
+     "xlabels": [
+      [
+       1,
+       "January"
+      ],
+      [
+       2,
+       "February"
+      ],
+      [
+       3,
+       "March"
+      ],
+      [
+       4,
+       "April"
+      ],
+      [
+       5,
+       "May"
+      ],
+      [
+       6,
+       "June"
+      ]
+     ],
+     "series": [
+      {
+       "name": "North pier commuter service",
+       "points": [
+        [
+         1,
+         12
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         6,
+         3
+        ]
+       ],
+       "hi": true
+      },
+      {
+       "name": "South pier market crossing",
+       "points": [
+        [
+         1,
+         8
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         6,
+         4
+        ]
+       ]
+      },
+      {
+       "name": "School slip morning boat",
+       "points": [
+        [
+         1,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         6,
+         2
+        ]
+       ]
+      },
+      {
+       "name": "Harbour office charter",
+       "points": [
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         6,
+         3
+        ]
+       ]
+      }
+     ],
+     "say": "Late departures fell at every gate once all four services shared the same printed board.",
+     "source": "Harbour punctuality log, invented sample data",
+     "lint_ok": [
+      "12",
+      "9",
+      "7",
+      "5",
+      "4",
+      "3",
+      "8",
+      "6",
+      "2"
+     ],
+     "notes": "Every line falls over the six months. The north pier commuter service had the most room to improve and improved most."
+    },
+    {
+     "id": "slider",
+     "type": "explore",
+     "title": "Move the sailings slider and watch the queue move",
+     "caption": "Average wait in minutes at the north gate",
+     "x": {
+      "label": "Sailings each morning",
+      "min": 2,
+      "max": 12,
+      "start": 4,
+      "end": 10,
+      "step": 1,
+      "unit": ""
+     },
+     "series": [
+      {
+       "name": "North pier commuters with tickets",
+       "expr": "90/x",
+       "hi": true
+      },
+      {
+       "name": "South pier market visitors",
+       "expr": "60/x+2"
+      },
+      {
+       "name": "School slip families",
+       "expr": "45/x+1"
+      }
+     ],
+     "say": "With {x} sailings, the north gate waits {a} minutes and the market gate waits {b}.",
+     "source": "Harbour queue model, invented sample data",
+     "lint_ok": [
+      "90",
+      "60",
+      "45"
+     ],
+     "notes": "Drag the handle to ten sailings. The wait drops fast at first and then barely moves. That is the shape of the whole problem."
+    }
+   ]
+  },
+  {
+   "title": "The timetable after the trial",
+   "speaker": "Bartholomew Okonkwo-Nightingale",
+   "slides": [
+    {
+     "id": "quiz",
+     "type": "quiz",
+     "question": "Which change cut the wait at the north gate the most?",
+     "options": [
+      "A second ticket window at the north pier",
+      "One printed board shared by all three boats",
+      "A larger loudspeaker above the waiting room",
+      "Earlier boarding for passengers with bicycles"
+     ],
+     "answer": 1,
+     "seconds": 30,
+     "why": "A shared board let everyone see the same next boat, so passengers stopped arriving early for the wrong one.",
+     "notes": "Take hands for each option. The answer is B. The board did more than any extra window or louder speaker."
+    },
+    {
+     "id": "vote",
+     "type": "vote",
+     "title": "Which gate would you\ntime first in your\nsecond season?",
+     "options": [
+      "The north pier commuter gate",
+      "The south pier market crossing",
+      "The school slip morning boat",
+      "The harbour office charter desk"
+     ],
+     "example": [
+      38,
+      24,
+      19,
+      9
+     ],
+     "verdict": "Start where the crowd is largest, then copy the same board to every gate before the next season.",
+     "lint_ok": [
+      "38",
+      "24",
+      "19",
+      "9"
+     ],
+     "notes": "Hands up for each gate. Count roughly and press plus. If you skip the count, the example votes appear."
+    },
+    {
+     "id": "steps",
+     "type": "steps",
+     "title": "Six steps between\na stopwatch and a\nprinted timetable",
+     "items": [
+      {
+       "when": 1,
+       "head": "Count one gate for a week",
+       "text": "Write down arrival time, boarding time and departure time for every crossing."
+      },
+      {
+       "when": 2,
+       "head": "Draw the same grid on one sheet",
+       "text": "Use one row for each crossing and one column for each clock on the harbour."
+      },
+      {
+       "when": 3,
+       "head": "Agree which clock is the master",
+       "text": "The harbour office clock wins; every other clock is set to it each Friday morning."
+      },
+      {
+       "when": 4,
+       "head": "Print the board at the gate",
+       "text": "Large type, plain language, one line for the next three departures."
+      },
+      {
+       "when": 5,
+       "head": "Move one volunteer to each queue",
+       "text": "The volunteer answers questions and keeps the line away from the vehicle ramp."
+      },
+      {
+       "when": 6,
+       "head": "Review the log on Friday",
+       "text": "Compare the first and last week before deciding whether to keep the change."
+      }
+     ],
+     "notes": "Six steps, in order. Step three is the one people argue about, and step six is the one they forget."
+    },
+    {
+     "id": "log",
+     "type": "table",
+     "title": "Departure log at the north gate, first week of the trial",
+     "columns": [
+      "Gate and sailing",
+      "Scheduled time",
+      "Boarded",
+      "Left behind",
+      "Delay in minutes",
+      "Volunteer initials"
+     ],
+     "rows": [
+      [
+       "North pier 07:40 commuter",
+       "07:40",
+       "148",
+       "0",
+       "0",
+       "A.F."
+      ],
+      [
+       "North pier 08:10 commuter",
+       "08:10",
+       "221",
+       "4",
+       "2",
+       "A.F."
+      ],
+      [
+       "South pier 08:25 market",
+       "08:25",
+       "96",
+       "0",
+       "1",
+       "B.O."
+      ],
+      [
+       "South pier 09:00 market",
+       "09:00",
+       "121",
+       "11",
+       "6",
+       "B.O."
+      ],
+      [
+       "School slip 07:55 family boat",
+       "07:55",
+       "205",
+       "7",
+       "3",
+       "G.V."
+      ],
+      [
+       "School slip 08:35 family boat",
+       "08:35",
+       "164",
+       "0",
+       "0",
+       "G.V."
+      ],
+      [
+       "Harbour office 10:15 charter",
+       "10:15",
+       "41",
+       "0",
+       "0",
+       "A.F."
+      ],
+      [
+       "Harbour office 11:00 charter",
+       "11:00",
+       "37",
+       "2",
+       "4",
+       "B.O."
+      ]
+     ],
+     "hi": {
+      "column": 4
+     },
+     "source": "North gate departure log, invented sample data",
+     "lint_ok": [
+      "07:40",
+      "148",
+      "08:10",
+      "221",
+      "4",
+      "2",
+      "08:25",
+      "96",
+      "1",
+      "09:00",
+      "121",
+      "11",
+      "6",
+      "07:55",
+      "205",
+      "7",
+      "3",
+      "08:35",
+      "164",
+      "10:15",
+      "41",
+      "11:00",
+      "37"
+     ],
+     "notes": "Eight rows from one week at one gate. Point at the fourth row: eleven people left behind and a six minute delay."
+    },
+    {
+     "id": "code",
+     "type": "code",
+     "title": "The small script that\nturned the paper log\ninto a printed board",
+     "language": "python",
+     "lines": [
+      4,
+      10,
+      12
+     ],
+     "code": "from datetime import datetime, timedelta\n\nSAILINGS = [\n    (\"north\", \"07:40\"), (\"north\", \"08:10\"),\n    (\"south\", \"08:25\"), (\"school\", \"07:55\"),\n    (\"office\", \"10:15\"), (\"school\", \"08:35\"),\n]\n\ndef next_three(gate, now):\n    rows = sorted(SAILINGS, key=lambda s: s[1])\n    ahead = [s for s in rows if s[0] == gate and s[1] > now]\n    return ahead[:3]\n\nprint(next_three(\"north\", \"07:30\"))",
+     "notes": "Fourteen lines. We highlight the two lines that sort the sailings and the one that keeps the next three."
+    },
+    {
+     "id": "callouts",
+     "type": "callouts",
+     "title": "Six places where the queue\ngathered before the board\nwas shared",
+     "image": "images/wide_harbour.png",
+     "image_alt": "A wide flat drawing of a harbour slipway with a ticket hut, clock, ferry, gate sign, gangway and kiosk",
+     "items": [
+      {
+       "x": 14,
+       "y": 32,
+       "text": "Ticket window: one clerk, two queues"
+      },
+      {
+       "x": 33,
+       "y": 22,
+       "text": "Clock on the pole, four minutes slow"
+      },
+      {
+       "x": 55,
+       "y": 28,
+       "text": "Ferry funnel: first horn at seven"
+      },
+      {
+       "x": 76,
+       "y": 36,
+       "text": "Gate sign: North Pier only"
+      },
+      {
+       "x": 24,
+       "y": 78,
+       "text": "Gangway rail: cars block the ramp"
+      },
+      {
+       "x": 66,
+       "y": 78,
+       "text": "Kiosk: life rings and lost tickets"
+      }
+     ],
+     "notes": "Six places on one photograph. The clock and the gate sign caused most of the confusion."
+    },
+    {
+     "id": "tower",
+     "type": "picture",
+     "title": "The old signal tower\nstill marks the edge\nof the slipway",
+     "image": "images/tall_tower.png",
+     "image_alt": "A tall flat drawing of a red and white signal tower beside the water, with a small boat at its base",
+     "image_fit": "contain",
+     "say": "A tall photograph of the signal tower at the end of the north pier, three times taller than the kiosk beside it.",
+     "notes": "People use the tower as a landmark. When we say the north pier gate, this is the thing they picture."
+    },
+    {
+     "id": "break",
+     "type": "break",
+     "title": "Fifteen minutes to walk\nthe slipway and read\nthe new board",
+     "minutes": 15,
+     "text": "Find the next departure for the school slip and check whether the printed time matches the clock on the pole.",
+     "notes": "Fifteen minutes. Walk to the north gate and compare the printed board with the clock on the pole."
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Thank you for reading\nthe board with us",
+     "text": "Questions, corrections and offers to count the next week are welcome.",
+     "notes": "Thank you. We are happy to take questions about the trial, the log or the next season's board."
+    }
+   ]
+  }
+ ],
+ "backup": [
+  {
+   "id": "b-raw",
+   "type": "table",
+   "title": "Backup: raw counts behind the July gate chart",
+   "columns": [
+    "Gate",
+    "Morning",
+    "Evening",
+    "Total"
+   ],
+   "rows": [
+    [
+     "North pier",
+     "148",
+     "232",
+     "380"
+    ],
+    [
+     "South pier",
+     "96",
+     "181",
+     "277"
+    ],
+    [
+     "Market slip",
+     "74",
+     "0",
+     "74"
+    ],
+    [
+     "School slip",
+     "205",
+     "0",
+     "205"
+    ],
+    [
+     "Harbour office",
+     "41",
+     "0",
+     "41"
+    ]
+   ],
+   "source": "Harbour passenger log, invented sample data",
+   "lint_ok": [
+    "148",
+    "232",
+    "380",
+    "96",
+    "181",
+    "277",
+    "74",
+    "205",
+    "41"
+   ],
+   "notes": "Use this if someone asks for the totals behind the chart."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Who paid for the extra printed boards?",
+   "a": "The harbour board paid for the first three; the market and school gates printed their own."
+  },
+  {
+   "q": "What happens to the boards when a boat is late?",
+   "a": "The volunteer writes the new time on the board and crosses out the old one."
+  }
+ ]
+}

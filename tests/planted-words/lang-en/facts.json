@@ -1,0 +1,39 @@
+{
+  "wait": {
+    "value": 4.4,
+    "source": "Survey",
+    "status": "checked",
+    "show": "4.4"
+  },
+  "wait1": {
+    "value": 9,
+    "source": "Model",
+    "status": "checked",
+    "show": "9"
+  },
+  "wait3": {
+    "value": 27,
+    "source": "Model",
+    "status": "checked",
+    "show": "27"
+  },
+  "cut": {
+    "value": 70,
+    "source": "Model",
+    "status": "checked",
+    "show": "70%",
+    "calc": "1 - {{wait1}} / {{wait3}}"
+  },
+  "share": {
+    "value": 41,
+    "source": "Report",
+    "status": "checked",
+    "show": "47%"
+  },
+  "need": {
+    "value": 9000,
+    "source": "Budget",
+    "status": "checked",
+    "show": "€9,000"
+  }
+}

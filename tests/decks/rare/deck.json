@@ -1,0 +1,322 @@
+{
+  "title": "Balcony herbs, the unusual way",
+  "event": "Garden club",
+  "names": [
+    "Noor Haddad",
+    "Sam Ellery"
+  ],
+  "lang": "en",
+  "dir": "ltr",
+  "sections": [
+    {
+      "title": "Rare combinations",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p2",
+          "type": "points",
+          "title": "Two things that help",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "head": "Sow early",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Thin the seedlings",
+              "text": "Three seeds in each pot, watered from below."
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p3",
+          "type": "points",
+          "title": "Three things that help",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "head": "Sow early",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Thin the seedlings",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Pinch the tips",
+              "text": "Three seeds in each pot, watered from below."
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p4",
+          "type": "points",
+          "title": "Four things that help",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "head": "Sow early",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Thin the seedlings",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Pinch the tips",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Feed every week",
+              "text": "Three seeds in each pot, watered from below."
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p5",
+          "type": "points",
+          "title": "Five things that help",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "head": "Sow early",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Thin the seedlings",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Pinch the tips",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Feed every week",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Harvest often",
+              "text": "Three seeds in each pot, watered from below."
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p6",
+          "type": "points",
+          "title": "Six things that help",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "head": "Sow early",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Thin the seedlings",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Pinch the tips",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Feed every week",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Harvest often",
+              "text": "Three seeds in each pot, watered from below."
+            },
+            {
+              "head": "Share the rest",
+              "text": "Three seeds in each pot, watered from below."
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "p3heads",
+          "type": "points",
+          "title": "Three things that help",
+          "items": [
+            {
+              "head": "Sow early"
+            },
+            {
+              "head": "Thin the seedlings"
+            },
+            {
+              "head": "Pinch the tips"
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "quiz",
+          "type": "quiz",
+          "question": "Which herb needs the most water?",
+          "options": [
+            "Mint",
+            "Thyme",
+            "Sage"
+          ],
+          "answer": 0,
+          "why": "Mint grows near streams, so its pot must never dry out.",
+          "seconds": 10,
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "vote",
+          "type": "vote",
+          "title": "Where would you start?",
+          "options": [
+            "The sunny balcony",
+            "The kitchen window",
+            "The shared yard behind the house",
+            "Nowhere yet"
+          ],
+          "verdict": "Most people start at the window.",
+          "example": [
+            5,
+            9,
+            4,
+            2
+          ],
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "picture",
+          "type": "picture",
+          "title": "The plan for the first shelf",
+          "image": "images/plan.png",
+          "image_alt": "A plan of a shelf with pots",
+          "say": "Every pot has its place before the first seed goes in.",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "callouts",
+          "type": "callouts",
+          "title": "Look at the plan again",
+          "image": "images/plan.png",
+          "image_alt": "A plan of a shelf with pots",
+          "source": "Club notes 2026, invented sample data",
+          "items": [
+            {
+              "x": 30,
+              "y": 30,
+              "text": "Here the sun comes in"
+            },
+            {
+              "x": 70,
+              "y": 60,
+              "text": "Water stays here"
+            }
+          ],
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "statement",
+          "type": "statement",
+          "text": "A pot by the window is enough.",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "break",
+          "type": "break",
+          "title": "Five minutes: fill your first pot",
+          "text": "Take one pot, some soil and three seeds.",
+          "minutes": 5,
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "number",
+          "type": "number",
+          "title": "The plan for the first shelf",
+          "number": "{{pots}}",
+          "unit": "pots",
+          "text": "on one balcony of four square metres",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "compare",
+          "type": "compare",
+          "title": "Before and after",
+          "hi": "a",
+          "a": {
+            "head": "Without a plan",
+            "value": "{{dry}}",
+            "text": "Half of the seeds dry out."
+          },
+          "b": {
+            "head": "With a plan",
+            "value": "{{grown}}",
+            "text": "Nearly all of them grow."
+          },
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "steps",
+          "type": "steps",
+          "title": "From seed to plate",
+          "items": [
+            {
+              "head": "Sow early"
+            },
+            {
+              "head": "Thin the seedlings"
+            },
+            {
+              "head": "Pinch the tips"
+            },
+            {
+              "head": "Feed every week"
+            },
+            {
+              "head": "Harvest often"
+            }
+          ],
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "code",
+          "type": "code",
+          "title": "The watering rule",
+          "code": "if soil.dry:\n    water(pot)",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "list",
+          "type": "custom",
+          "title": "What to bring",
+          "html": "<h3>Bring to the first evening</h3><ol><li>One clean pot</li><li>A cup of soil</li><li>Three seeds</li></ol><p>Everything else is there.</p>",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        },
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Thank you",
+          "text": "Take a seed bag home.",
+          "source": "Club notes 2026, invented sample data",
+          "notes": "Say it in your own words."
+        }
+      ]
+    }
+  ]
+}

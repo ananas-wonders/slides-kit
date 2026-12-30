@@ -1,0 +1,158 @@
+{
+  "title": "Quarterly update",
+  "subtitle": "What changed",
+  "event": "Team day 2026",
+  "names": [
+    "Alex Morgan"
+  ],
+  "style": "bureau",
+  "lang": "en",
+  "locale": "en-US",
+  "notes_style": "cues",
+  "brand": {
+    "footer": "Trusted by 37 teams"
+  },
+  "qa": [
+    {
+      "q": "How much did we save?",
+      "a": "We saved 7,500 euros."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Plan for 37 teams",
+      "speaker": "Alex Morgan",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Welcome to the team update today."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "Wait times",
+          "caption": "Minutes",
+          "unit": "min",
+          "data": [
+            {
+              "label": "A",
+              "value": "{{wait}}",
+              "show": "94%"
+            }
+          ],
+          "source": "Survey",
+          "notes": "Wait fell to 4.4 minutes."
+        },
+        {
+          "id": "cut",
+          "type": "statement",
+          "text": "We cut the wait by {{cut}}.",
+          "notes": "We cut the wait a lot."
+        },
+        {
+          "id": "share",
+          "type": "statement",
+          "text": "Our share is {{share}}.",
+          "notes": "Share is up this year."
+        },
+        {
+          "id": "grow",
+          "type": "statement",
+          "text": "Sales grew 37% last year.",
+          "notes": "Sales grew last year."
+        },
+        {
+          "id": "table",
+          "type": "table",
+          "title": "Scores by team",
+          "columns": [
+            "Team",
+            "Score"
+          ],
+          "rows": [
+            [
+              "A",
+              "73%"
+            ],
+            [
+              "B",
+              "{{share}}"
+            ]
+          ],
+          "hi": {
+            "column": 1
+          },
+          "source": "Team log",
+          "notes": "Scores are in the table."
+        },
+        {
+          "id": "need",
+          "type": "statement",
+          "text": "We need {{need}} euros.",
+          "notes": "We need eight thousand euros and 54 people."
+        },
+        {
+          "id": "todo",
+          "type": "statement",
+          "text": "TODO fill this in before Friday.",
+          "notes": "Replace this slide with the real one."
+        },
+        {
+          "id": "longtitle",
+          "type": "points",
+          "title": "A very long English slide title that keeps going well past the limit for one line",
+          "items": [
+            {
+              "head": "One",
+              "text": "First point."
+            },
+            {
+              "head": "Two",
+              "text": "Second point."
+            }
+          ],
+          "notes": "These are the two points that matter."
+        },
+        {
+          "id": "explore",
+          "type": "explore",
+          "title": "Costs over time",
+          "caption": "Euros",
+          "x": {
+            "label": "Members 37",
+            "min": 0,
+            "max": 100,
+            "start": 10,
+            "end": 50,
+            "step": 10
+          },
+          "series": [
+            {
+              "name": "Income",
+              "expr": "6*x"
+            }
+          ],
+          "say": "At {x} we take {a}.",
+          "source": "Model",
+          "notes": "Drag the handle to see."
+        },
+        {
+          "id": "extra",
+          "type": "statement",
+          "text": "A clean sentence.",
+          "stlye": "bureau",
+          "notes": "This slide has one stale field."
+        },
+        {
+          "id": "photo",
+          "type": "statement",
+          "text": "A picture with a missing file.",
+          "image": "images/missing.png",
+          "image_alt": "A missing picture",
+          "notes": "Look at the picture."
+        }
+      ]
+    }
+  ]
+}

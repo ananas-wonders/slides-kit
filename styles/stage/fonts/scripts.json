@@ -1,0 +1,12 @@
+{
+ "arabic": [
+  {
+   "file": "noto-sans-arabic-wdth-wght-normal.woff2",
+   "family": "Noto Sans Arabic",
+   "weight": "100 900",
+   "style": "normal",
+   "extra": "font-stretch:62.5% 100%;",
+   "range": "U+0600-06FF,U+0750-077F,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF"
+  }
+ ]
+}

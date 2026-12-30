@@ -1,0 +1,70 @@
+/* Vote: cards follow their content; the result note and verdict sit under the cards. */
+
+#stage.style-night-line .b.vts{
+  display:grid;gap:32px;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);
+  bottom:calc(292px + var(--foot));
+}
+.vo{
+  display:flex;flex-direction:column;min-width:0;
+  border:4px solid var(--line);border-radius:32px;padding:28px 30px;
+  background:#0a153180;
+}
+.vo.win{border-color:var(--hi)}
+.vo h3{font-size:48px;line-height:1.12;letter-spacing:-.014em}
+.vts.n4 .vo{padding:24px 16px}
+.vts.n4 .vo h3{font-size:42px}
+[dir="rtl"] .vo h3{line-height:1.3;letter-spacing:0}
+
+/* The engine writes the "Most votes" word into every card; keep its place before the result. */
+#stage.style-night-line .t-vote .vo .vwin{
+  display:inline-flex;visibility:hidden;align-self:flex-start;
+  margin-block:10px 0;padding:3px 14px 4px;font-size:26px;font-weight:700;line-height:1.2;
+  color:var(--ink);background:var(--bg);border:2px solid currentColor;border-radius:999px;
+}
+#stage.style-night-line .t-vote.rev .vo.win .vwin{visibility:visible}
+#stage.style-night-line .t-vote .vo.na .vwin{display:none}
+#stage.style-night-line .t-vote.rev .vo.win .vwin{display:inline-flex;visibility:visible}
+
+.va{margin:20px 0;flex:1;min-height:0;overflow:hidden}
+.va>svg{width:100%;height:100%}
+.bar{
+  position:relative;height:80px;margin-top:auto;border-radius:40px;background:#13234d;
+  overflow:hidden;opacity:0;transition:opacity .4s;
+}
+.rev .bar{opacity:1}
+.bar i{position:absolute;inset-block:0;inset-inline-start:0;width:0;border-radius:40px;
+  background:var(--bar);transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.rev .bar i{width:calc(var(--v)*100%)}
+.win .bar i{background-color:var(--hi);background-image:repeating-linear-gradient(135deg,
+  color-mix(in srgb,var(--onhi) 30%,transparent) 0 10px,transparent 10px 20px)}
+.bar b{position:absolute;inset-inline-end:12px;top:12px;z-index:1;
+  font:600 46px/1.15 Outfit,Cairo,sans-serif;padding:2px 14px;border-radius:22px;
+  background:var(--bg);color:var(--ink)}
+.tal{display:flex;align-items:center;justify-content:center;gap:26px;margin-top:24px;font-size:34px}
+.tal span{min-width:0;flex:1;text-align:center;white-space:nowrap}
+.tal button{flex:none;width:68px;height:68px;border-radius:50%;border:4px solid var(--sky);
+  background:none;font-size:42px;line-height:1;padding:0}
+.tal .cnt{min-width:2ch;margin-inline-start:14px;padding:0 .2em;border-bottom:2px solid var(--line)}
+.vts.n4 .tal{gap:18px;margin-top:18px;font-size:26px}
+.vts.n4 .tal button{width:56px;height:56px;font-size:32px}
+/* The counter row keeps its space after the result, so drawings never change size or place. */
+#stage.style-night-line .t-vote.rev .tal{display:flex!important;visibility:hidden}
+
+/* No drawings: heading and counter stay together in the middle of the card. */
+.vo.na{justify-content:center}
+.vo.na .bar{display:none;margin-top:24px}
+.rev .vo.na .bar{display:block}
+/* after the result every bar stands at one height, however long the names are */
+.rev .vts .vo.na{justify-content:flex-end;padding-bottom:170px}
+
+/* The result: status line (Example votes, Tie, No votes) above the verdict, clear of the cards. */
+#stage.style-night-line .t-vote .verdict{
+  top:calc(1080px - 292px - var(--foot) + 14px);bottom:auto; /* right under the cards, away from the timeline */
+  font:500 46px/1.2 Outfit,Cairo,sans-serif;
+  opacity:0;transition:opacity .5s .7s;
+}
+#stage.style-night-line .t-vote.rev .verdict{opacity:1}
+[dir="rtl"] .t-vote .verdict{line-height:1.4}
+#stage.style-night-line .t-vote .verdict .vnote{
+  margin-bottom:6px;font-size:26px;font-weight:600;line-height:1.25;color:var(--sub);
+}

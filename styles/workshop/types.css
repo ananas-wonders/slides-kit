@@ -1,0 +1,406 @@
+/* ---------- workshop ---------- */
+
+#stage.style-workshop .t-table .tbl {
+  display: flex;
+  align-items: center;
+  background: var(--panel);
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 18px 40px;
+}
+
+#stage.style-workshop .t-table table {
+  font-family: var(--sans);
+  font-size: 28px;
+  line-height: 1.28;
+}
+
+#stage.style-workshop .t-table thead th {
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--sub);
+  padding: 0 18px 12px;
+  border-bottom: 6px solid var(--ink);
+}
+
+#stage.style-workshop .t-table td,
+  #stage.style-workshop .t-table tbody th {
+  padding: 11px 18px;
+  border-bottom: 2px solid var(--line);
+  vertical-align: middle;
+}
+
+#stage.style-workshop .t-table tbody th {
+  font-weight: 600;
+}
+
+#stage.style-workshop .t-table .num {
+  text-align: end;
+  font-weight: 700;
+  font-size: 30px;
+}
+
+#stage.style-workshop .t-table tr.hi > *,
+  #stage.style-workshop .t-table td.hi,
+  #stage.style-workshop .t-table th.hi {
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+}
+
+#stage.style-workshop .t-table tr.hi > :not(.num),
+#stage.style-workshop .t-table td.hi:not(.num),
+#stage.style-workshop .t-table th.hi:not(.num) {
+  font-weight: 700;
+}
+
+#stage.style-workshop .t-table tr.hi > * {
+  box-shadow: inset 0 4px 0 var(--ink), inset 0 -4px 0 var(--ink);
+}
+
+#stage.style-workshop .t-table td.hi,
+  #stage.style-workshop .t-table th.hi {
+  box-shadow: inset 4px 0 0 var(--ink), inset -4px 0 0 var(--ink);
+}
+
+#stage.style-workshop .t-table tr.hi > td.hi {
+  box-shadow: inset 0 4px 0 var(--ink), inset 0 -4px 0 var(--ink), inset 4px 0 0 var(--ink), inset
+    -4px 0 0 var(--ink);
+}
+
+#stage.style-workshop .t-table tr.hi > :first-child::before {
+  content: "";
+  display: inline-block;
+  width: .72em;
+  height: .72em;
+  margin-inline-end: .3em;
+  background: var(--hit);
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%,
+    21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  vertical-align: -.04em;
+}
+
+#stage.style-workshop .t-quote .quo {
+  gap: 50px;
+  align-items: center;
+}
+
+#stage.style-workshop .t-quote .quo.has-img {
+  align-items: stretch;
+}
+
+#stage.style-workshop .t-quote .quo:not(.has-img) {
+  justify-content: center;
+}
+
+#stage.style-workshop .t-quote .qmain {
+  background: var(--panel);
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 46px 52px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#stage.style-workshop .t-quote .quo.has-img .qmain {
+  flex: 1;
+}
+
+#stage.style-workshop .t-quote .quo:not(.has-img) .qmain {
+  flex: 0 1 auto;
+  width: fit-content;
+  min-width: min(480px, 100%);
+  max-width: 100%;
+}
+
+#stage.style-workshop .t-quote .qtext {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 74px;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  max-height: 520px;
+  --min: .45;
+  color: var(--ink);
+}
+
+#stage.style-workshop .t-quote .quo:not(.has-img) .qtext {
+  font-size: 88px;
+  max-height: 560px;
+}
+
+#stage.style-workshop .t-quote .qm {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 1.25em;
+  vertical-align: -.12em;
+}
+
+#stage.style-workshop .t-quote .qwho {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 4px solid var(--line);
+  font-size: 32px;
+}
+
+#stage.style-workshop .t-quote .qwho cite {
+  font-weight: 800;
+}
+
+#stage.style-workshop .t-quote .qrole {
+  color: var(--sub);
+}
+
+#stage.style-workshop .t-quote .qfig {
+  width: 540px;
+  height: 660px;
+  border: 6px solid var(--ink);
+  border-radius: 40px;
+  box-shadow: 0 14px 0 var(--ink);
+  background: var(--panel);
+}
+
+#stage.style-workshop .t-quote .qfig .photo.fit-contain {
+  background: var(--panel);
+}
+
+#stage.style-workshop .t-break .brk {
+  gap: 54px;
+  align-items: stretch;
+}
+
+#stage.style-workshop .t-break .bclock {
+  min-width: 580px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 40px 50px;
+}
+
+#stage.style-workshop .t-break .clock {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 230px;
+  line-height: .9;
+  letter-spacing: -.04em;
+}
+
+#stage.style-workshop .t-break .state {
+  margin-top: 14px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+#stage.style-workshop .t-break .bside {
+  background: var(--panel);
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 44px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#stage.style-workshop .t-break .btext {
+  font-size: 42px;
+  line-height: 1.28;
+  font-weight: 600;
+}
+
+#stage.style-workshop .t-break .cont {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 4px solid var(--line);
+  font-size: 32px;
+  color: var(--sub);
+}
+
+#stage.style-workshop .t-break .cont .at {
+  font-weight: 800;
+  font-size: 42px;
+  color: var(--b-ink, var(--bl));
+  margin-inline-start: 8px;
+}
+
+#stage.style-workshop .t-break .bbtns {
+  margin-top: 32px;
+  gap: 20px;
+}
+
+#stage.style-workshop .t-break button {
+  min-height: 76px;
+  padding: 0 30px;
+  border: 6px solid var(--ink);
+  border-radius: 28px;
+  box-shadow: 0 8px 0 var(--ink);
+  font-size: 32px;
+  font-weight: 700;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+#stage.style-workshop .t-break .go {
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+}
+
+#stage.style-workshop .t-break.done .bclock {
+  background: var(--ink);
+  color: var(--b-lit, var(--panel));
+}
+
+#stage.style-workshop .t-code .codewrap {
+  padding-top: 46px;
+}
+
+#stage.style-workshop .t-code .clang {
+  top: 0;
+  inset-inline-end: 0;
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+  border-radius: 999px;
+  padding: 4px 20px 6px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+#stage.style-workshop .t-code .code {
+  background: var(--panel);
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 32px 40px;
+  color: var(--ink);
+}
+
+#stage.style-workshop .t-code .no {
+  color: var(--sub);
+}
+
+#stage.style-workshop .t-code .ln .kw {
+  color: var(--b-ink, var(--bl));
+}
+
+#stage.style-workshop .t-code .ln {
+  padding: 0 12px;
+}
+
+#stage.style-workshop .t-code .ln.hl {
+  background: color-mix(in srgb, var(--hi) 20%, transparent);
+  font-weight: 700;
+  box-shadow: inset 0 3px 0 var(--hi), inset 0 -3px 0 var(--hi);
+}
+
+#stage.style-workshop .t-callouts .cal {
+  gap: 32px;
+}
+
+#stage.style-workshop .t-callouts .cal-fig {
+  background: var(--panel);
+  border-radius: 44px;
+  box-shadow: 0 14px 0 var(--ink);
+  padding: 26px 30px;
+}
+
+#stage.style-workshop .t-callouts .frame {
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+#stage.style-workshop .t-callouts .pin {
+  width: 64px;
+  height: 64px;
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+  border: 6px solid var(--ink);
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 32px;
+  box-shadow: 0 0 0 4px var(--panel);
+}
+
+#stage.style-workshop .t-callouts .cal-list {
+  gap: 6px;
+}
+
+#stage.style-workshop .t-callouts .citem {
+  align-items: center;
+  gap: 16px;
+  background: var(--panel);
+  border-radius: 26px;
+  box-shadow: 0 8px 0 var(--ink);
+  padding: 8px 14px;
+}
+
+#stage.style-workshop .t-callouts .cn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--bl);
+  color: var(--b-on, var(--panel));
+  font-weight: 800;
+  font-size: 27px;
+}
+
+#stage.style-workshop .t-callouts .ctext {
+  font-size: 29px;
+  line-height: 1.25;
+  font-weight: 500;
+}
+
+#stage.style-workshop .t-cover:has(.photo) .art,
+  #stage.style-workshop .t-thanks:has(.photo) .art {
+  inset-inline-start: auto;
+  inset-inline-end: 100px;
+  top: 390px;
+  bottom: auto;
+  width: 540px;
+  height: 440px;
+  border: 8px solid var(--ink);
+  border-radius: 36px;
+  box-shadow: 0 14px 0 var(--ink);
+  overflow: hidden;
+  background: var(--panel);
+}
+
+#stage.style-workshop .t-cover:has(.photo) h1,
+  #stage.style-workshop .t-thanks:has(.photo) h1 {
+  width: 1040px;
+}
+
+#stage.style-workshop .t-statement .art .photo {
+  border: 8px solid var(--ink);
+  border-radius: 36px;
+  box-shadow: 0 14px 0 var(--ink);
+}
+
+#stage.style-workshop .t-picture .pic:has(.photo) .photo {
+  border-radius: 28px;
+}
+
+#stage.style-workshop .t-table table {
+  font-size: var(--ts, 30px);
+}
+
+#stage.style-workshop .t-table thead th {
+  font-size: max(26px, calc(var(--ts, 30px) * .88));
+  padding: 0 .6em .45em;
+}
+
+#stage.style-workshop .t-table td,
+#stage.style-workshop .t-table tbody th {
+  padding: .4em .6em;
+}
+
+#stage.style-workshop .t-table .num {
+  font-size: calc(var(--ts, 30px) * 1.04);
+}
+
+html:is([dir="rtl"],[lang^="ar"]) #stage.style-workshop .t-table td,
+html:is([dir="rtl"],[lang^="ar"]) #stage.style-workshop .t-table tbody th {
+  padding-block: .27em;
+}

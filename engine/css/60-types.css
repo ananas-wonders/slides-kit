@@ -1,0 +1,316 @@
+/* Extra slide types: table, quote, break, code, callouts and photos.
+   Shared structure first, then each style's own look under #stage.style-<name>. */
+
+/* table */
+
+#stage .tbl {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage .tbl table {
+  border-collapse: collapse;
+  width: auto;
+  max-width: 100%;
+  table-layout: auto;
+}
+
+#stage .tbl tr.fx {
+  transform: none;
+}
+
+#stage .tbl td,
+#stage .tbl th {
+  overflow-wrap: break-word;
+}
+
+#stage .tbl th {
+  text-align: start;
+  vertical-align: bottom;
+}
+
+#stage .tbl th.numh {
+  text-align: end;
+}
+
+#stage .tbl .nv {
+  display: inline-grid;
+  align-items: baseline;
+  white-space: nowrap;
+  grid-template-columns: var(--w, calc(var(--iw, 1) * 1ch)) var(--f, calc(var(--fw, 0) * 1ch)) auto;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+#stage .tbl .nv > span {
+  min-width: 0;
+}
+
+#stage .tbl .whole {
+  text-align: end;
+}
+
+#stage .tbl .frac {
+  text-align: start;
+}
+
+#stage .tbl .tail {
+  text-align: start;
+}
+
+/* A table of a few cells is a small card centred on its own content. */
+#stage .slide .b.tbl.small {
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  max-width: 86%;
+  max-height: 68%;
+}
+
+/* quote */
+
+#stage .quo {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+#stage .quo .qmain {
+  flex: 1;
+  min-width: 0;
+}
+
+#stage .quo .qbody {
+  margin: 0;
+  padding: 0;
+}
+
+#stage .quo .qtext {
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+#stage .quo .qm {
+  display: inline-block;
+  line-height: 0;
+  color: var(--hit);
+}
+
+#stage .quo .qfig {
+  margin: 0;
+  padding: 0;
+  flex: none;
+  overflow: hidden;
+}
+
+#stage .quo .qfig .photo {
+  width: 100%;
+  height: 100%;
+}
+
+#stage .quo .qwho {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+#stage .quo .qwho cite {
+  font-style: normal;
+}
+
+/* break */
+
+#stage .brk {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+#stage .brk .bclock {
+  flex: 0 0 auto;
+}
+
+#stage .brk .clock {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+#stage .brk .state {
+  margin: 0;
+}
+
+#stage .brk .bside {
+  flex: 1;
+  min-width: 0;
+}
+
+#stage .brk .btext {
+  margin: 0;
+}
+
+#stage .brk .cont {
+  margin: 0;
+}
+
+#stage .brk .cont .at {
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+
+#stage .brk .bbtns {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#stage .brk button {
+  cursor: pointer;
+}
+
+/* code */
+
+#stage .codewrap {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+#stage .codewrap .clang {
+  position: absolute;
+  z-index: 1;
+  margin: 0;
+}
+
+#stage .code {
+  margin: 0;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  white-space: pre;
+  font-family: var(--mono, var(--sans));
+  font-size: var(--cs, 27px);
+  line-height: 1.45;
+  tab-size: 2;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+
+#stage .code code {
+  display: block;
+  font-family: inherit;
+}
+
+#stage .code .lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#stage .code .ln {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  white-space: pre;
+}
+
+#stage .code .ln .no {
+  flex: none;
+  width: 2.2em;
+  font-size: max(26px, .72em);
+  text-align: end;
+  user-select: none;
+}
+
+#stage .code .ln .mk {
+  flex: none;
+  width: 1.2em;
+  height: 1em;
+  position: relative;
+  align-self: center;
+}
+
+#stage .code .ln .tx {
+  flex: 1;
+  min-width: 0;
+}
+
+#stage .code .ln .kw {
+  color: var(--hit);
+  font-weight: 700;
+}
+
+#stage .code .ln.hl .mk::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 0;
+  height: 0;
+  margin-top: -7px;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 10px solid var(--hit);
+}
+
+/* Short code is a small card centred on its own lines. */
+#stage .slide .b.codewrap.small {
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  max-width: 88%;
+  max-height: 68%;
+}
+
+#stage .slide .b.codewrap.small .code {
+  flex: none;
+}
+
+/* bare custom slide: a card as large as its content with larger type */
+#stage .slide .b.cus.bare {
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  max-width: 84%;
+  max-height: 70%;
+  font-size: 84px;
+  line-height: 1.12;
+  text-align: center;
+}
+
+/* Looser Arabic leading for the new types */
+
+html:is([dir="rtl"], [lang="ar"]) :is(#stage.style-bureau, #stage.style-editorial,
+  #stage.style-night-line, #stage.style-stage, #stage.style-workshop, #stage.style-control-room)
+  :is(.quo .qtext, .quo .qwho, .brk .btext, .brk .cont, .cal .ctext) {
+  line-height: 1.55;
+}
+
+/* Arabic table cells keep a shorter leading so 8 rows of 6 columns fit at 30px. */
+
+html:is([dir="rtl"], [lang="ar"]) :is(#stage.style-bureau, #stage.style-editorial,
+  #stage.style-night-line, #stage.style-stage, #stage.style-workshop, #stage.style-control-room)
+  :is(.t-table td, .t-table th) {
+  line-height: 1.38;
+}
+
+html:is([dir="rtl"], [lang="ar"]) :is(#stage.style-bureau, #stage.style-editorial,
+  #stage.style-night-line, #stage.style-stage, #stage.style-workshop, #stage.style-control-room)
+  .t-quote .qtext {
+  line-height: 1.34;
+}
+
+html:is([dir="rtl"], [lang="ar"]) :is(#stage.style-bureau, #stage.style-editorial,
+  #stage.style-night-line, #stage.style-stage, #stage.style-workshop, #stage.style-control-room)
+  .t-quote .qwho {
+  line-height: 1.5;
+}

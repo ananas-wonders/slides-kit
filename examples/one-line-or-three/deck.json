@@ -1,0 +1,349 @@
+{
+ "title": "One line\nor three?",
+ "subtitle": "Same staff, same customers. One small change saves everyone about {{saved}} minutes.",
+ "event": "Sample talk",
+ "names": [
+  "Alex Morgan",
+  "Sam Okafor"
+ ],
+ "style": "bureau",
+ "lang": "en",
+ "sections": [
+  {
+   "title": "The question",
+   "speaker": "Alex Morgan",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "right": "10 minutes",
+     "notes": "Hello everyone. Think about the last time you picked the slow queue. Today we look at one small change that fixes it, and it costs nothing."
+    },
+    {
+     "id": "guess",
+     "type": "vote",
+     "title": "Which queue would you join?",
+     "options": [
+      {
+       "head": "Three lines",
+       "art": "threeLines"
+      },
+      {
+       "head": "One shared line",
+       "art": "oneLine"
+      }
+     ],
+     "example": [
+      14,
+      6
+     ],
+     "verdict": "Most people pick three lines, because each one looks shorter.",
+     "notes": "Hands up for three lines. Now hands up for one shared line. Count roughly and press plus. If you skip the count, just press next and the example numbers appear."
+    }
+   ],
+   "handover_line": "So most of us trust the short line. Sam will show us why that is a mistake."
+  },
+  {
+   "title": "Two ways to queue",
+   "speaker": "Sam Okafor",
+   "slides": [
+    {
+     "id": "compare",
+     "type": "compare",
+     "title": "Sharing the line cuts the wait by {{cut}}",
+     "a": {
+      "head": "Three lines",
+      "value": "{{wait3}}",
+      "unit": "min",
+      "text": "Average wait when counters are {{busy}} busy"
+     },
+     "b": {
+      "head": "One shared line",
+      "value": "{{wait1}}",
+      "unit": "min",
+      "text": "Same three counters, same customers"
+     },
+     "verdict": "Nobody works faster. People simply stop getting stuck.",
+     "source": "Queue model: random arrivals, 3 minutes per customer, nobody switches lines",
+     "notes": "With three lines you wait 27 minutes on average. With one shared line you wait 8. Same staff, same customers."
+    },
+    {
+     "id": "explore",
+     "type": "explore",
+     "title": "The busier it gets, the more sharing pays",
+     "caption": "Average wait in minutes",
+     "x": {
+      "label": "Counters are",
+      "min": 50,
+      "max": 95,
+      "start": 55,
+      "end": 90,
+      "step": 1,
+      "unit": "%"
+     },
+     "series": [
+      {
+       "name": "Three lines",
+       "expr": "3*(x/100)/(1-x/100)"
+      },
+      {
+       "name": "One line",
+       "let": {
+        "r": "x/100",
+        "a": "3*r",
+        "l": "a*a*a/6/(1-r)"
+       },
+       "expr": "3*(l/(1+a+a*a/2+l))/(3*(1-r))"
+      }
+     ],
+     "say": "When counters are {x} busy, three lines cost {a} minutes. One shared line costs {b}.",
+     "source": "Queue model: random arrivals, 3 minutes per customer, nobody switches lines",
+     "notes": "Watch the gap. When it is quiet, both ways are fine. When it gets busy, three lines explode. You can drag the handle, or press plus and minus.",
+     "lint_ok": [
+      "1",
+      "2",
+      "3",
+      "6"
+     ]
+    },
+    {
+     "id": "picture",
+     "type": "picture",
+     "title": "One slow customer blocks a whole line",
+     "art": "stuck",
+     "say": "In a shared line, the next free counter takes the next person.",
+     "notes": "In three lines, one slow customer traps everyone behind them. In one line, the others keep moving."
+    }
+   ],
+   "handover_line": "Now you know what happens. Alex explains why it works."
+  },
+  {
+   "title": "Why it works",
+   "speaker": "Alex Morgan",
+   "slides": [
+    {
+     "id": "why",
+     "type": "points",
+     "title": "Three reasons sharing wins",
+     "items": [
+      {
+       "icon": "shuffle",
+       "head": "No bad luck",
+       "text": "A slow customer delays one counter, not one unlucky line."
+      },
+      {
+       "icon": "users",
+       "head": "No idle staff",
+       "text": "A counter never sits empty while others have people waiting."
+      },
+      {
+       "icon": "scale",
+       "head": "Fair order",
+       "text": "First to arrive is first to be served, every time."
+      }
+     ],
+     "notes": "Three reasons. Bad luck is shared, no counter sits empty, and it is fair."
+    },
+    {
+     "id": "number",
+     "type": "number",
+     "title": "What a busy day gives back",
+     "number": "{{hours}}",
+     "unit": "hours",
+     "text": "of customer time saved in one 8-hour day, with three counters that are {{busy}} busy",
+     "source": "Queue model: {{rate}} customers an hour, each saving {{saved}} minutes",
+     "notes": "Add up everyone's saved minutes over one busy day and you get 136 hours back."
+    },
+    {
+     "id": "chart",
+     "type": "chart",
+     "title": "Every extra counter helps the shared line more",
+     "caption": "Average wait in minutes, one shared line, counters {{busy}} busy",
+     "unit": "",
+     "data": [
+      {
+       "label": "1 counter",
+       "value": 27,
+       "show": "27"
+      },
+      {
+       "label": "2",
+       "value": "{{wait2}}"
+      },
+      {
+       "label": "3",
+       "value": 8.17,
+       "show": "8",
+       "hi": true
+      },
+      {
+       "label": "4",
+       "value": "{{wait4}}"
+      },
+      {
+       "label": "5",
+       "value": "{{wait5}}"
+      }
+     ],
+     "say": "With three separate lines, it would stay at {{wait3}} minutes however many you open.",
+     "source": "Queue model: customers grow with the number of counters",
+     "notes": "This is the surprising part. Big banks and airports gain the most."
+    },
+    {
+     "id": "quiz",
+     "type": "quiz",
+     "question": "A shop has three counters. What makes the shared line faster?",
+     "options": [
+      "The staff work faster under pressure",
+      "No counter is idle while someone waits",
+      "Fewer customers decide to come in",
+      "Each customer needs less time"
+     ],
+     "answer": 1,
+     "seconds": 15,
+     "why": "The work is the same. The waiting is shared, so no counter is wasted.",
+     "notes": "Read the question. Take hands for A, B, C and D. The answer is B."
+    }
+   ],
+   "handover_line": "Sam closes with what to do on Monday."
+  },
+  {
+   "title": "Your turn",
+   "speaker": "Sam Okafor",
+   "slides": [
+    {
+     "id": "steps",
+     "type": "steps",
+     "title": "Switch in one afternoon",
+     "items": [
+      {
+       "head": "Mark one entry",
+       "text": "Put a single clear start point where people walk in."
+      },
+      {
+       "head": "Guide the line",
+       "text": "Use rope or floor tape so the line cannot split."
+      },
+      {
+       "head": "Call the next",
+       "text": "A light or a raised hand shows the free counter."
+      },
+      {
+       "head": "Measure a week",
+       "text": "Time ten people a day, before and after."
+      }
+     ],
+     "notes": "Four steps, one afternoon. The last one matters: measure it, so people believe it."
+    },
+    {
+     "id": "close",
+     "type": "statement",
+     "text": "Don't add a counter. Remove two lines.",
+     "sub": "Same staff, same customers, {{saved}} minutes back for everyone.",
+     "notes": "If you remember one sentence, remember this one."
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Thank you",
+     "text": "Questions?",
+     "notes": "Thank you. We are happy to take questions."
+    }
+   ]
+  }
+ ],
+ "backup": [
+  {
+   "id": "b-lines",
+   "type": "chart",
+   "title": "Backup: the numbers behind the curve",
+   "caption": "Average wait in minutes, by how busy the counters are",
+   "xunit": "%",
+   "series": [
+    {
+     "name": "Three lines",
+     "points": [
+      [
+       50,
+       3
+      ],
+      [
+       60,
+       4.5
+      ],
+      [
+       70,
+       7
+      ],
+      [
+       80,
+       12
+      ],
+      [
+       90,
+       27
+      ],
+      [
+       95,
+       57
+      ]
+     ]
+    },
+    {
+     "name": "One line",
+     "points": [
+      [
+       50,
+       0.47
+      ],
+      [
+       60,
+       0.89
+      ],
+      [
+       70,
+       1.64
+      ],
+      [
+       80,
+       3.24
+      ],
+      [
+       90,
+       8.17
+      ],
+      [
+       95,
+       18.14
+      ]
+     ]
+    }
+   ],
+   "source": "Queue model: random arrivals, 3 minutes per customer, nobody switches lines",
+   "notes": "Use this if someone asks where the numbers come from.",
+   "lint_ok": [
+    "4.5",
+    "57",
+    "0.47",
+    "0.89",
+    "1.64",
+    "3.24",
+    "18.14",
+    "7",
+    "12"
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Doesn't one long line scare people away?",
+   "a": "It can look long, but it moves quickly. A sign with the expected wait helps."
+  },
+  {
+   "q": "What if people have different needs?",
+   "a": "Keep a separate counter for very different jobs, such as returns. Share the line for everything else."
+  }
+ ],
+ "notes_style": "cues",
+ "minutes": 10
+}

@@ -1,0 +1,403 @@
+/* ---------- editorial ---------- */
+
+#stage.style-editorial :is(.t-table, .t-code, .t-callouts) .h {
+  inset-inline-start: 96px;
+  inset-inline-end: 96px;
+  top: 152px;
+  width: auto;
+}
+
+#stage.style-editorial :is(.t-table, .t-code, .t-callouts) .h h2 {
+  font-size: 74px;
+  line-height: 1;
+  max-height: 100px;
+  width: 100%;
+}
+
+#stage.style-editorial :is(.t-table, .t-code, .t-callouts) .b {
+  inset-inline-start: 96px;
+  inset-inline-end: 96px;
+  top: 268px;
+  bottom: 116px;
+}
+
+#stage.style-editorial .t-table table {
+  font-family: var(--sans);
+  font-size: 29px;
+  line-height: 1.32;
+}
+
+#stage.style-editorial .t-table thead th {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 29px;
+  color: var(--sub);
+  padding: 0 18px 14px;
+  border-bottom: 3px solid var(--ink);
+}
+
+#stage.style-editorial .t-table td,
+  #stage.style-editorial .t-table tbody th {
+  padding: .34em .65em;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+#stage.style-editorial .t-table tbody th {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 31px;
+}
+
+#stage.style-editorial .t-table .num {
+  text-align: end;
+  font-family: var(--serif);
+  font-size: 32px;
+}
+
+#stage.style-editorial .t-table tr.hi > *,
+  #stage.style-editorial .t-table td.hi,
+  #stage.style-editorial .t-table th.hi {
+  background: var(--hi-soft, color-mix(in srgb, var(--hi) 40%, var(--bg)));
+  color: var(--ink);
+}
+
+#stage.style-editorial .t-table tr.hi > :not(.num),
+#stage.style-editorial .t-table td.hi:not(.num),
+#stage.style-editorial .t-table th.hi:not(.num) {
+  font-weight: 600;
+}
+
+#stage.style-editorial .t-table tr.hi > * {
+  box-shadow: inset 0 3px 0 var(--hit), inset 0 -3px 0 var(--hit);
+}
+
+#stage.style-editorial .t-table td.hi,
+  #stage.style-editorial .t-table th.hi {
+  box-shadow: inset 3px 0 0 var(--hit), inset -3px 0 0 var(--hit);
+}
+
+#stage.style-editorial .t-table tr.hi > td.hi {
+  box-shadow: inset 0 3px 0 var(--hit), inset 0 -3px 0 var(--hit), inset 3px 0 0 var(--hit), inset
+    -3px 0 0 var(--hit);
+}
+
+#stage.style-editorial .t-quote .b {
+  inset-inline-start: 96px;
+  inset-inline-end: 96px;
+  top: 150px;
+  bottom: 96px;
+}
+
+#stage.style-editorial .t-quote .quo {
+  gap: 70px;
+}
+
+#stage.style-editorial .t-quote .qtext {
+  font-family: var(--serif);
+  font-variation-settings: "opsz" 72;
+  font-weight: 500;
+  font-size: 86px;
+  line-height: 1.04;
+  letter-spacing: -.03em;
+  max-height: 560px;
+  --min: .5;
+  color: var(--ink);
+}
+
+#stage.style-editorial .t-quote .quo:not(.has-img) .qtext {
+  font-size: 108px;
+  max-height: 560px;
+}
+
+#stage.style-editorial .t-quote .qm {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1.3em;
+  vertical-align: -.16em;
+}
+
+#stage.style-editorial .t-quote .qwho {
+  margin-top: 34px;
+  padding-block: 20px 10px;
+  border-top: 3px solid var(--ink);
+  font-size: 30px;
+  color: var(--sub);
+}
+
+#stage.style-editorial .t-quote .qwho cite {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 36px;
+  color: var(--ink);
+}
+
+#stage.style-editorial .t-quote .qfig {
+  width: 620px;
+  height: 780px;
+  background: var(--plate, color-mix(in srgb, var(--line) 50%, var(--bg)));
+}
+
+#stage.style-editorial .t-quote .qfig .photo.fit-contain {
+  background: var(--plate, color-mix(in srgb, var(--line) 50%, var(--bg)));
+}
+
+#stage.style-editorial .t-break .b {
+  inset-inline-start: 830px;
+  inset-inline-end: 0;
+  top: 140px;
+  bottom: 0;
+  background: var(--gr);
+  color: var(--bg);
+  padding-block: 70px 100px;
+  padding-inline: 96px 100px;
+  display: flex;
+  align-items: center;
+}
+
+#stage.style-editorial .t-break .brk {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 34px;
+}
+
+#stage.style-editorial .t-break .bside {
+  flex: none;
+  width: 100%;
+}
+
+#stage.style-editorial .t-break .clock {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 230px;
+  line-height: .86;
+  color: color-mix(in srgb, var(--lit, var(--hi)) 84%, var(--bg));
+}
+
+#stage.style-editorial .t-break .state {
+  font-size: 32px;
+  color: var(--gr-mist, var(--bg));
+}
+
+#stage.style-editorial .t-break .btext {
+  font-size: 42px;
+  line-height: 1.32;
+  color: var(--bg);
+  margin-bottom: 26px;
+}
+
+#stage.style-editorial .t-break .cont {
+  padding-top: 22px;
+  border-top: 2px solid var(--gr-mist, var(--bg));
+  font-size: 30px;
+  color: var(--gr-mist, var(--bg));
+}
+
+#stage.style-editorial .t-break .cont .at {
+  font-family: var(--serif);
+  font-size: 40px;
+  color: var(--bg);
+  margin-inline-start: 8px;
+}
+
+#stage.style-editorial .t-break .brk.no-title {
+  flex-direction: row;
+  align-items: center;
+  gap: 110px;
+}
+
+#stage.style-editorial .slide.t-break .b.brk.no-title {
+  top: 144px;
+}
+
+#stage.style-editorial .t-break .brk.no-title .bside {
+  flex: 1;
+  min-width: 0;
+  width: auto;
+}
+
+#stage.style-editorial .t-break .bbtns {
+  margin-top: 26px;
+  gap: 20px;
+}
+
+#stage.style-editorial .t-break button {
+  min-height: 72px;
+  padding: 0 30px;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 30px;
+  border: 2px solid var(--bg);
+  background: none;
+  color: var(--bg);
+}
+
+#stage.style-editorial .t-break .go {
+  background: var(--hi);
+  border-color: var(--bg);
+  color: var(--onhi);
+}
+
+#stage.style-editorial .t-break .plus {
+  border-color: var(--bg);
+  color: var(--bg);
+}
+
+#stage.style-editorial .t-break.done .state {
+  color: var(--bg);
+  font-weight: 600;
+}
+
+#stage.style-editorial .t-break .src {
+  inset-inline-start: 96px;
+  bottom: 44px;
+}
+
+#stage.style-editorial .t-code .codewrap {
+  border-top: 3px solid var(--ink);
+  padding-top: 36px;
+}
+
+#stage.style-editorial .t-code .clang {
+  top: 10px;
+  inset-inline-end: 0;
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1;
+  color: var(--sub);
+}
+
+#stage.style-editorial .t-code .code {
+  background: var(--plate, color-mix(in srgb, var(--line) 50%, var(--bg)));
+  color: var(--ink);
+  padding: 26px 36px;
+}
+
+#stage.style-editorial .t-code .no {
+  color: var(--sub);
+}
+
+#stage.style-editorial .t-code .ln {
+  padding: 0 12px;
+}
+
+#stage.style-editorial .t-code .ln.hl {
+  background: var(--hi-soft, color-mix(in srgb, var(--hi) 40%, var(--bg)));
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--hit), inset -3px 0 0 var(--hit);
+}
+
+#stage.style-editorial .t-code .ln.hl .no {
+  color: var(--ink);
+  opacity: .85;
+}
+
+#stage.style-editorial .t-callouts .cal {
+  gap: 70px;
+}
+
+#stage.style-editorial .t-callouts .cal-fig {
+  background: var(--plate, color-mix(in srgb, var(--line) 50%, var(--bg)));
+  padding: 40px 48px;
+}
+
+#stage.style-editorial .t-callouts .frame {
+  background: var(--bg);
+}
+
+#stage.style-editorial .t-callouts .pin {
+  width: 64px;
+  height: 64px;
+  background: var(--hi);
+  color: var(--onhi);
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 34px;
+  box-shadow: 0 0 0 4px var(--ink);
+}
+
+#stage.style-editorial .t-callouts .cal-list {
+  gap: 20px;
+}
+
+#stage.style-editorial .t-callouts .citem {
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+  padding-bottom: 4px;
+  gap: 18px;
+}
+
+#stage.style-editorial .t-callouts .cal:has(.citem:nth-child(3):last-child) .ctext {
+  font-size: 38px;
+}
+
+#stage.style-editorial .t-callouts .cal:has(.citem:nth-child(4):last-child) .ctext {
+  font-size: 35px;
+}
+
+#stage.style-editorial .t-callouts .cal:has(.citem:nth-child(5):last-child) .ctext {
+  font-size: 33px;
+}
+
+#stage.style-editorial .t-callouts .cn {
+  width: 40px;
+  height: 40px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 32px;
+  color: var(--hit);
+}
+
+#stage.style-editorial .t-callouts .ctext {
+  font-size: 30px;
+  line-height: 1.36;
+}
+
+#stage.style-editorial .t-cover .art .photo.fit-contain,
+  #stage.style-editorial .t-thanks .art .photo.fit-contain,
+  #stage.style-editorial .t-statement .art .photo.fit-contain {
+  background: var(--plate, color-mix(in srgb, var(--line) 50%, var(--bg)));
+}
+
+#stage.style-editorial .t-picture .pic:has(.photo) .photo.fit-contain {
+  background: var(--bg);
+}
+
+#stage.style-editorial .t-table table {
+  font-size: var(--ts, 30px);
+}
+
+#stage.style-editorial .t-table .b:not(.small) table {
+  width: 100%;
+}
+
+#stage.style-editorial .t-table .b:not(.small):not(:has(tbody tr:nth-child(5))) table {
+  font-size: calc(var(--ts, 48px) * 1.1);
+}
+
+#stage.style-editorial .t-table thead th {
+  font-size: max(26px, calc(var(--ts, 30px) * .92));
+  padding: .18em .65em .44em;
+}
+
+#stage.style-editorial .t-table .b:not(.small):not(:has(tbody tr:nth-child(5))) thead th {
+  font-size: max(26px, calc(var(--ts, 48px) * 1.1 * .92));
+}
+
+#stage.style-editorial .t-table tbody th {
+  font-size: calc(var(--ts, 30px) * 1.03);
+}
+
+#stage.style-editorial .t-table .num {
+  font-size: calc(var(--ts, 30px) * 1.04);
+}
+
+#stage.style-editorial .t-table .b:not(.small):not(:has(tbody tr:nth-child(5))) tbody th {
+  font-size: min(54px, calc(var(--ts, 48px) * 1.1 * 1.03));
+}
+
+#stage.style-editorial .t-table .b:not(.small):not(:has(tbody tr:nth-child(5))) .num {
+  font-size: min(54px, calc(var(--ts, 48px) * 1.1 * 1.04));
+}

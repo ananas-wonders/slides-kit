@@ -1,0 +1,39 @@
+{
+ "wait": {
+  "value": 27,
+  "show": "27",
+  "source": "Invented source",
+  "status": "checked"
+ },
+ "wait1": {
+  "value": 8.17,
+  "show": "8",
+  "source": "Invented source",
+  "status": "checked"
+ },
+ "saved": {
+  "value": 18.83,
+  "show": "19",
+  "source": "Invented source",
+  "status": "checked"
+ },
+ "cut": {
+  "value": 69.7,
+  "show": "70%",
+  "source": "Invented source",
+  "status": "checked",
+  "calc": "1 - {{wait1}} / {{wait}}"
+ },
+ "rate": {
+  "value": 6,
+  "show": "6",
+  "source": "Invented source",
+  "status": "checked"
+ },
+ "neg": {
+  "value": -8,
+  "show": "-8",
+  "source": "Invented source",
+  "status": "checked"
+ }
+}

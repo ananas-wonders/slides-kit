@@ -1,0 +1,145 @@
+{
+  "title": "Numbers that look wrong but are fine",
+  "subtitle": "One checklist",
+  "event": "Team day 2026",
+  "names": [
+    "Alex Morgan"
+  ],
+  "style": "bureau",
+  "lang": "en",
+  "locale": "en-US",
+  "notes_style": "cues",
+  "brand": {
+    "footer": "Corner Shop",
+    "logo_alt": "The shop logo"
+  },
+  "sections": [
+    {
+      "title": "Plan",
+      "speaker": "Alex Morgan",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Welcome to the team day."
+        },
+        {
+          "id": "facts",
+          "type": "statement",
+          "text": "We sold {{units}} units and need {{need}} euros.",
+          "notes": "We sold nine thousand units in 2026 and it costs €9,000, or 9000 EUR. Version 2.1.0 shipped at 14:30 on 12 March 2026. Call +1 555 0143 from 10 Downing Street or 221B Baker Street. Slide 3 of 4, page 4, 1st place, 21st place. Chapter 4, figure 2. 24/7 support. Three reasons, twelve months, 3 counters, 5 minutes."
+        },
+        {
+          "id": "table",
+          "type": "table",
+          "title": "Scores",
+          "columns": [
+            "Team",
+            "Score"
+          ],
+          "rows": [
+            [
+              "A",
+              "{{units}}"
+            ]
+          ],
+          "hi": {
+            "row": 0
+          },
+          "source": "Team log",
+          "notes": "One row is enough here."
+        },
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "Time is money.",
+          "who": "Someone Wise",
+          "role": "Writer",
+          "notes": "Read the quotation slowly."
+        },
+        {
+          "id": "steps",
+          "type": "steps",
+          "title": "Plan the work",
+          "items": [
+            {
+              "when": "March",
+              "head": "Start",
+              "text": "Spend {{need}} euros."
+            },
+            {
+              "when": "April",
+              "head": "Check",
+              "text": "Count {{units}} units."
+            }
+          ],
+          "notes": "Start in March and check in April."
+        },
+        {
+          "id": "break",
+          "type": "break",
+          "title": "Break",
+          "minutes": 5,
+          "text": "Stretch and breathe.",
+          "notes": "Five minutes to stretch."
+        },
+        {
+          "id": "code",
+          "type": "code",
+          "title": "Example",
+          "language": "python",
+          "code": "print(9000)\n# 54 customers",
+          "lines": [
+            1
+          ],
+          "notes": "Look at line one."
+        },
+        {
+          "id": "explore",
+          "type": "explore",
+          "title": "Costs over time",
+          "caption": "Euros",
+          "x": {
+            "label": "Members",
+            "min": 0,
+            "max": 100,
+            "start": 10,
+            "end": 50,
+            "step": 10
+          },
+          "series": [
+            {
+              "name": "Income",
+              "expr": "6*x"
+            }
+          ],
+          "say": "At {x} we take {a}.",
+          "source": "Model",
+          "notes": "Drag the handle to see.",
+          "lint_ok": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Close",
+      "speaker": "Alex Morgan ",
+      "slides": [
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Thank you",
+          "text": "Questions?",
+          "notes": "Thank you for listening."
+        }
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "What does it cost?",
+      "a": "About {{need}} euros."
+    }
+  ]
+}

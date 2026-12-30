@@ -1,0 +1,74 @@
+/* Help card layout: large key rows on one side and the clicker test on the other. */
+.panel-card-help { width: min(1680px, 100%); }
+.help-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 430px;
+  gap: 28px 48px;
+  margin-top: 14px;
+  min-height: 0;
+}
+.key-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.key-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: 30px;
+  line-height: 1.2;
+}
+.key-row.on {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+  background: color-mix(in srgb, var(--ink) 14%, transparent);
+}
+.key-caps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  flex: none;
+  width: 560px;
+}
+.key-caps kbd {
+  display: inline-block;
+  padding: 1px 10px;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--ink);
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+}
+.key-what { flex: 1; min-width: 0; font-weight: 600; }
+.clicker {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  padding: 24px 26px 26px;
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  border: 3px solid var(--line);
+  border-radius: 14px;
+}
+#panel .clicker h3 { font-size: 32px; line-height: 1.2; }
+#panel .clicker-result {
+  margin: 18px 0 0;
+  min-height: 4.4em;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-card-help, .key-row { transition: none !important; }
+}
+@media (forced-colors: active) {
+  .key-row.on { outline: 3px solid Highlight; }
+}

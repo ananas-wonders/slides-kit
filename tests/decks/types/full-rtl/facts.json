@@ -1,0 +1,32 @@
+{
+ "members": {
+  "value": 212,
+  "show": "٢١٢",
+  "source": "سجل عضوية المكتبة، بيانات تجريبية",
+  "status": "sample"
+ },
+ "loans": {
+  "value": 1240,
+  "show": "١٢٤٠",
+  "source": "سجل الإعارات، بيانات تجريبية",
+  "status": "sample"
+ },
+ "tools": {
+  "value": 38,
+  "show": "٣٨",
+  "source": "جرد الأدوات، بيانات تجريبية",
+  "status": "sample"
+ },
+ "cost": {
+  "value": 140,
+  "show": "١٤٠",
+  "source": "مسح أسعار المحلات، بيانات تجريبية",
+  "status": "sample"
+ },
+ "cost_shed": {
+  "value": 12,
+  "show": "١٢",
+  "source": "حسابات مكتبة الأدوات، بيانات تجريبية",
+  "status": "sample"
+ }
+}

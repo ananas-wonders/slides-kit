@@ -1,0 +1,32 @@
+{
+ "wait": {
+  "value": 1234.5,
+  "show": "١٬٢٣٤٫٥",
+  "source": "مخترع",
+  "status": "checked"
+ },
+ "wait1": {
+  "value": 8.17,
+  "show": "٨",
+  "source": "مخترع",
+  "status": "checked"
+ },
+ "saved": {
+  "value": 18.83,
+  "show": "١٩",
+  "source": "مخترع",
+  "status": "checked"
+ },
+ "cut": {
+  "value": 69.7,
+  "show": "٧٠٪",
+  "source": "مخترع",
+  "status": "checked"
+ },
+ "rate": {
+  "value": 6,
+  "show": "٦",
+  "source": "مخترع",
+  "status": "checked"
+ }
+}

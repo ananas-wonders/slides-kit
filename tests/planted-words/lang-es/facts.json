@@ -1,0 +1,14 @@
+{
+  "wait": {
+    "value": 4.4,
+    "source": "Encuesta",
+    "status": "checked",
+    "show": "4.4"
+  },
+  "need": {
+    "value": 9000,
+    "source": "Informe",
+    "status": "checked",
+    "show": "8.500"
+  }
+}

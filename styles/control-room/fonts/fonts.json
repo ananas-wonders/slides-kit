@@ -1,0 +1,31 @@
+[
+ {
+  "file": "ibm-plex-sans-condensed-latin-400-normal.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weight": "400",
+  "ext": "ibm-plex-sans-condensed-latin-ext-400-normal.woff2"
+ },
+ {
+  "file": "ibm-plex-sans-condensed-latin-500-normal.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weight": "500",
+  "ext": "ibm-plex-sans-condensed-latin-ext-500-normal.woff2"
+ },
+ {
+  "file": "ibm-plex-sans-condensed-latin-600-normal.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weight": "600",
+  "ext": "ibm-plex-sans-condensed-latin-ext-600-normal.woff2"
+ },
+ {
+  "file": "ibm-plex-sans-condensed-latin-700-normal.woff2",
+  "family": "IBM Plex Sans Condensed",
+  "weight": "700",
+  "ext": "ibm-plex-sans-condensed-latin-ext-700-normal.woff2"
+ },
+ {
+  "file": "noto-sans-mono-regular.woff2",
+  "family": "Noto Sans Mono",
+  "weight": "400"
+ }
+]

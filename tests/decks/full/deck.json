@@ -1,0 +1,705 @@
+{
+ "title": "The long and careful\nplan to bring the old\ntram line back",
+ "subtitle": "Nine years, four public votes and one very patient engineer: how a seaside town rebuilt a route it had almost forgotten.",
+ "event": "Coastal transport conference, autumn session",
+ "names": [
+  "Alexandra Montgomery-Fitzgerald",
+  "Bartholomew Okonkwo-Hughes",
+  "Cecilia Van Der Berg",
+  "Dmitri Alexandrovich Sokolov",
+  "Evangeline Featherstonehaugh",
+  "Fernando de la Cruz Villanueva"
+ ],
+ "style": "bureau",
+ "lang": "en",
+ "locale": "en-US",
+ "minutes": 18,
+ "notes_style": "cues",
+ "brand": "brand.json",
+ "sections": [
+  {
+   "title": "Before the first streetcar\nwas ever built here",
+   "speaker": "Alexandra Montgomery-Fitzgerald",
+   "short": "Before",
+   "handover_line": "Bartholomew will walk us through the route and the people who shaped it.",
+   "slides": [
+    {
+     "id": "c-cover",
+     "type": "cover",
+     "right": "Eighteen minutes",
+     "notes": "Welcome. This is the long version of the route story, with plenty of numbers for the discussion afterwards."
+    },
+    {
+     "id": "c-statement",
+     "type": "statement",
+     "text": "A town can forget a route it never meant to lose, and then spend a decade finding it again.",
+     "sub": "The old tram ran from the harbour to the hill for sixty-two years. When the rails came up, the street kept the stop names.",
+     "notes": "Pause after the first sentence. The point of the talk is not nostalgia; it is how hard a familiar route is to rebuild."
+    },
+    {
+     "id": "c-points",
+     "type": "points",
+     "title": "Six reasons the old\nroute was harder to replace\nthan anyone expected",
+     "items": [
+      {
+       "icon": "route",
+       "head": "Every stop had a name people still used",
+       "text": "The old stop names survived in shop signs and street directions long after the rails were lifted."
+      },
+      {
+       "icon": "building",
+       "head": "Two narrow corners could not take a modern tram",
+       "text": "The survey team found that a longer vehicle would clip both corners unless the pavement moved."
+      },
+      {
+       "icon": "coins",
+       "head": "The funding arrived in three separate grants",
+       "text": "Each grant had its own deadline, its own audit and a different rule about what counted as a track."
+      },
+      {
+       "icon": "users",
+       "head": "Shops on the high street feared the work",
+       "text": "Traders remembered eight months of digging and asked for a plan that kept their doors open."
+      },
+      {
+       "icon": "leaf",
+       "head": "The seafront road is protected for birds",
+       "text": "A winter roost on the old pier means no noisy night work between November and February."
+      },
+      {
+       "icon": "hammer",
+       "head": "The depot had to move twice before it fit",
+       "text": "The first yard flooded, the second was too short, and the third needed a new turning circle."
+      }
+     ],
+     "notes": "Six reasons, from names to funding to the birds on the pier. Do not read every word; point at the headings."
+    },
+    {
+     "id": "c-number-huge",
+     "type": "number",
+     "title": "Passenger journeys the new line expects each year",
+     "number": "128,904,375",
+     "unit": "passenger journeys a year across the whole valley",
+     "text": "That is more than three times the number of cars using the seafront road today.",
+     "source": "Demand model with 2024 census, invented sample data",
+     "notes": "A very large number. Let it sit for a moment before explaining that most of those journeys are short local hops."
+    },
+    {
+     "id": "c-number-tiny",
+     "type": "number",
+     "title": "Share of late-night trips that miss a connection after midnight",
+     "number": "0.00042",
+     "unit": "of 18.6 million trips a year",
+     "text": "Small enough to hide in a yearly total, and large enough to strand about 7,800 people.",
+     "source": "Timetable model, invented sample data",
+     "notes": "This is the tiny number that matters for the night shift. The annual total hides the people it strands."
+    },
+    {
+     "id": "c-compare",
+     "type": "compare",
+     "title": "One new tram line replaces a lot of car journeys, but not all of them",
+     "a": {
+      "head": "Cars taken off the seafront road",
+      "value": "8,940",
+      "unit": "a day",
+      "text": "Morning commuters and shoppers who said they would switch"
+     },
+     "b": {
+      "head": "Cars still using the same road",
+      "value": "21,060",
+      "unit": "a day",
+      "text": "Through traffic and deliveries with no reasonable alternative"
+     },
+     "verdict": "The tram does not empty the road. It makes room for the buses that stay.",
+     "source": "Traffic model, invented sample data",
+     "notes": "Do not promise an empty road. The gain is room for buses, walking and deliveries at the kerb."
+    },
+    {
+     "id": "c-bars",
+     "type": "chart",
+     "title": "Seven districts, seven very different ideas of a busy day",
+     "caption": "Boardings a day by district, modelled for 2032",
+     "unit": "boardings a day",
+     "data": [
+      {
+       "label": "Harbour Point",
+       "value": 18420,
+       "hi": true
+      },
+      {
+       "label": "Old Fish Market",
+       "value": 9260
+      },
+      {
+       "label": "Station Approach",
+       "value": 14780
+      },
+      {
+       "label": "Museum Gardens",
+       "value": 6120
+      },
+      {
+       "label": "Hilltop Hospital",
+       "value": 11350
+      },
+      {
+       "label": "University Gate",
+       "value": 8040
+      },
+      {
+       "label": "East Marina",
+       "value": 4770
+      }
+     ],
+     "say": "Harbour Point carries more passengers before nine than the whole hill line carries all day.",
+     "source": "Demand model, invented sample data",
+     "notes": "With seven districts the chart turns sideways. Point to Harbour Point, then the hospital, then East Marina."
+    }
+   ]
+  },
+  {
+   "title": "Finding the route\nthrough a crowded town",
+   "speaker": "Bartholomew Okonkwo-Hughes",
+   "short": "Route",
+   "handover_line": "Cecilia has the bill, and the promises attached to it.",
+   "slides": [
+    {
+     "id": "c-section",
+     "type": "section",
+     "title": "Finding the route through a crowded town",
+     "speaker": "Bartholomew Okonkwo-Hughes",
+     "notes": "A short pause before the route story begins."
+    },
+    {
+     "id": "c-lines",
+     "type": "chart",
+     "title": "Four forecasts, all pointing the same way",
+     "caption": "Weekday boardings, thousands a day",
+     "series": [
+      {
+       "name": "Official plan",
+       "hi": true,
+       "points": [
+        [
+         2027,
+         24
+        ],
+        [
+         2029,
+         41
+        ],
+        [
+         2031,
+         59
+        ],
+        [
+         2033,
+         77
+        ],
+        [
+         2035,
+         92
+        ]
+       ]
+      },
+      {
+       "name": "Optimistic growth",
+       "points": [
+        [
+         2027,
+         28
+        ],
+        [
+         2029,
+         50
+        ],
+        [
+         2031,
+         73
+        ],
+        [
+         2033,
+         94
+        ],
+        [
+         2035,
+         106
+        ]
+       ]
+      },
+      {
+       "name": "Slow recovery",
+       "points": [
+        [
+         2027,
+         18
+        ],
+        [
+         2029,
+         29
+        ],
+        [
+         2031,
+         42
+        ],
+        [
+         2033,
+         55
+        ],
+        [
+         2035,
+         68
+        ]
+       ]
+      },
+      {
+       "name": "Delayed opening",
+       "points": [
+        [
+         2027,
+         14
+        ],
+        [
+         2029,
+         24
+        ],
+        [
+         2031,
+         39
+        ],
+        [
+         2033,
+         61
+        ],
+        [
+         2035,
+         81
+        ]
+       ]
+      }
+     ],
+     "max": 120,
+     "xunit": "",
+     "xlabels": [
+      [
+       2027,
+       "2027"
+      ],
+      [
+       2031,
+       "2031"
+      ],
+      [
+       2035,
+       "2035"
+      ]
+     ],
+     "say": "Even the slow recovery passes the old bus figure by 2031.",
+     "source": "Four planning scenarios, invented sample data",
+     "notes": "All four lines start at different heights and end close together. The message is the direction, not the exact year."
+    },
+    {
+     "id": "c-explore",
+     "type": "explore",
+     "title": "More trams on the hill section change the whole timetable",
+     "caption": "Capacity in hundreds of seats an hour",
+     "x": {
+      "label": "Trams per hour on the hill section",
+      "min": 4,
+      "max": 16,
+      "start": 4,
+      "end": 16,
+      "step": 1,
+      "unit": ""
+     },
+     "series": [
+      {
+       "name": "Official timetable",
+       "expr": "8 + 5.5*x",
+       "hi": true
+      },
+      {
+       "name": "Wet weather plan",
+       "expr": "6 + 4.8*x"
+      },
+      {
+       "name": "Summer visitors",
+       "expr": "7 + 6*x"
+      },
+      {
+       "name": "Late-night service",
+       "expr": "2 + 3.2*x"
+      }
+     ],
+     "say": "At {x} trams an hour, the official plan moves {a} seats and the wet-weather plan moves {b} seats.",
+     "source": "Timetable model, invented sample data",
+     "notes": "Four lines on one chart. Drag the handle and watch the gap between the official plan and the wet-weather plan widen."
+    },
+    {
+     "id": "c-vote",
+     "type": "vote",
+     "title": "Which part of the plan should the council pay for first?",
+     "options": [
+      {
+       "head": "Rebuild the harbour stop and sea wall",
+       "art": "harbour"
+      },
+      {
+       "head": "Dig the tunnel under the hospital hill",
+       "art": "hill"
+      },
+      {
+       "head": "Build a new depot at East Marina",
+       "art": "depot"
+      },
+      {
+       "head": "Open the seafront path to the ferry",
+       "art": "seafront"
+      }
+     ],
+     "example": [
+      12,
+      19,
+      7,
+      15
+     ],
+     "verdict": "Most people choose the hospital tunnel first, but the harbour stop unlocks the most early journeys.",
+     "notes": "Count four options carefully. The counts and bars appear when you press next, and the drawings step back."
+    },
+    {
+     "id": "c-picture-wide",
+     "type": "picture",
+     "image": "images/wide.png",
+     "image_alt": "A row of covered market stalls opens onto a quiet street in the early morning",
+     "title": "The seafront road on a quiet Tuesday morning",
+     "say": "Today the road carries buses, deliveries and a steady stream of cars past the old market.",
+     "notes": "A wide picture shows the whole street and the space a stop would take. Point at the pavement on the right."
+    },
+    {
+     "id": "c-picture-tall",
+     "type": "picture",
+     "image": "images/tall.png",
+     "image_fit": "contain",
+     "image_alt": "A tall harbour clock tower stands above the water with a small boat and gulls",
+     "title": "The old signal box that will become the first stop",
+     "say": "The tower is too tall to crop, so this picture is shown whole with space around it.",
+     "notes": "A tall picture tests the contain setting. The whole tower should stay visible, including the lamp at the top."
+    },
+    {
+     "id": "c-steps",
+     "type": "steps",
+     "title": "Six steps from the first survey to the first tram",
+     "items": [
+      {
+       "when": 1,
+       "head": "Survey every corner and kerb",
+       "text": "Measure the turning circle at each junction and photograph the pavement."
+      },
+      {
+       "when": 2,
+       "head": "Ask residents what they need",
+       "text": "Hold six evening sessions and map every request to a stop or a crossing."
+      },
+      {
+       "when": 3,
+       "head": "Test the route with a bus",
+       "text": "Drive the whole line at walking pace with cones and stopwatch."
+      },
+      {
+       "when": 4,
+       "head": "Fix the cost before the grant",
+       "text": "Price the track, the depot and the signals before asking for money."
+      },
+      {
+       "when": 5,
+       "head": "Agree the first year timetable",
+       "text": "Publish the early, late and Sunday times beside every stop."
+      },
+      {
+       "when": 6,
+       "head": "Open one section at a time",
+       "text": "Run the harbour to the museum first, then extend to the hospital."
+      }
+     ],
+     "notes": "Six steps along one line. Do not read the small text; use the headings as the roadmap and stop at the last step."
+    },
+    {
+     "id": "c-quote",
+     "type": "quote",
+     "text": "We spent nine years arguing about a line that already had a name, a route and a queue of people who missed it. The day the first tram moved, nobody cheered. They simply stepped aboard and looked out of the window at the street they thought they knew.",
+     "who": "Dr. Penelope Hawthorne-Villanueva",
+     "role": "Chief engineer, Harbourline Transit Authority, 2031 to 2036",
+     "image": "images/tall.png",
+     "image_alt": "A tall harbour clock tower beside the water",
+     "notes": "A long quote with a portrait beside it. Read the last line slowly: that is the moment the route became ordinary again."
+    },
+    {
+     "id": "c-break",
+     "type": "break",
+     "title": "Twenty minutes: walk to the harbour stop and look at the new platform",
+     "minutes": 20,
+     "text": "Take a partner. Find one thing on the platform that would be hard to use with a pram or a wheelchair.",
+     "notes": "Start the timer and send people outside. Ask them to bring back one concrete obstacle, not a general opinion."
+    },
+    {
+     "id": "c-quiz",
+     "type": "quiz",
+     "question": "Which change would cut the most car trips in the hill section in year one?",
+     "options": [
+      "Opening the hospital tunnel before the eastern branch",
+      "Adding a second tram every hour on the harbour track",
+      "Moving the museum stop closer to the market entrance",
+      "Lowering the Sunday fare for families and students"
+     ],
+     "answer": 0,
+     "seconds": 15,
+     "why": "The tunnel carries through traffic off the hill road from the first morning, while the other changes only help at the edges.",
+     "notes": "Four long options. Read the question, take hands for A to D, then reveal the answer and the short explanation."
+    }
+   ]
+  },
+  {
+   "title": "What it cost, and what it gave",
+   "speaker": "Cecilia Van Der Berg",
+   "short": "Cost",
+   "slides": [
+    {
+     "id": "c-table",
+     "type": "table",
+     "title": "The full cost, by package and by source of money",
+     "columns": [
+      "Package",
+      "Capital cost",
+      "Annual upkeep",
+      "Grant",
+      "Council loan",
+      "Private gift"
+     ],
+     "rows": [
+      [
+       "Harbour Point interchange",
+       "12,480,000",
+       "410,000",
+       "5,200,000",
+       "6,100,000",
+       "1,180,000"
+      ],
+      [
+       "Old Fish Market stop",
+       "3,960,500",
+       "128,400",
+       "1,500,000",
+       "2,000,000",
+       "460,500"
+      ],
+      [
+       "Station Approach bridge",
+       "8,275,000",
+       "240,000",
+       "3,000,000",
+       "4,275,000",
+       "1,000,000"
+      ],
+      [
+       "Museum Gardens track",
+       "7,840,250",
+       "195,750",
+       "2,400,000",
+       "4,100,000",
+       "1,340,250"
+      ],
+      [
+       "Hilltop Hospital tunnel",
+       "21,630,000",
+       "512,000",
+       "8,000,000",
+       "11,630,000",
+       "2,000,000"
+      ],
+      [
+       "University Gate stop",
+       "4,125,750",
+       "142,000",
+       "1,600,000",
+       "2,125,750",
+       "400,000"
+      ],
+      [
+       "East Marina depot",
+       "9,870,000",
+       "460,000",
+       "3,400,000",
+       "5,270,000",
+       "1,200,000"
+      ],
+      [
+       "Signals and control system",
+       "6,212,400",
+       "388,600",
+       "2,000,000",
+       "3,812,400",
+       "400,000"
+      ]
+     ],
+     "hi": {
+      "row": 4
+     },
+     "source": "Cost plan, invented sample data",
+     "notes": "The highlighted row is the hospital tunnel, the one package that cannot be staged later."
+    },
+    {
+     "id": "c-code",
+     "type": "code",
+     "title": "The forecast is one loop, three variables and a clear assumption",
+     "language": "python",
+     "lines": [
+      9,
+      10,
+      11
+     ],
+     "code": "def forecast_boardings(areas, growth, first_year, last_year):\n    \"\"\"Return weekday boardings for each area and year in the plan.\"\"\"\n    rows = {}\n    for name, area in areas.items():\n        base = area[\"weekday_trips\"]\n        start = area.get(\"opening_year\", first_year)\n        for year in range(first_year, last_year + 1):\n            years_open = max(0, year - start)\n            factor = (1 + growth) ** years_open\n            total = base * factor\n            rows[(name, year)] = round(total)\n    ordered = dict(sorted(rows.items(), key=lambda item: item[0][1]))\n    return ordered\nprint(forecast_boardings(AREAS, 0.021, 2027, 2045))",
+     "notes": "Fourteen lines. The highlighted calculation is the only place where growth compounds, so every forecast uses the same rule."
+    },
+    {
+     "id": "c-callouts",
+     "type": "callouts",
+     "title": "Six places where the new\nline meets the old town\nand changes the walk",
+     "image": "images/callouts.png",
+     "image_alt": "A wayfinding board for the old town with six marked places: ticket window, clock, crane, bike racks, tram shelter and ferry steps",
+     "items": [
+      {
+       "x": 18,
+       "y": 22,
+       "text": "Ticket window and real-time departure board share one opening on the square."
+      },
+      {
+       "x": 49,
+       "y": 18,
+       "text": "The old clock tower keeps the central stop where passengers already wait."
+      },
+      {
+       "x": 80,
+       "y": 24,
+       "text": "Harbour crane marks the freight spur that will only run before seven in the morning."
+      },
+      {
+       "x": 22,
+       "y": 76,
+       "text": "Bike racks replace two car bays beside the market entrance and stay free of charge."
+      },
+      {
+       "x": 51,
+       "y": 62,
+       "text": "Tram shelter uses the kiosk roofline and gives a wide dry platform for wheelchairs."
+      },
+      {
+       "x": 82,
+       "y": 78,
+       "text": "Ferry steps connect the stop with the summer boat without a road crossing."
+      }
+     ],
+     "notes": "Six callouts, one at each place on the board. Point to the number on the map before reading its sentence."
+    },
+    {
+     "id": "c-custom",
+     "type": "custom",
+     "title": "A card the town can keep\non the fridge door\nthrough the next vote",
+     "html": "<div style=\"height:100%;display:flex;flex-direction:column;justify-content:center;gap:28px\"><p style=\"margin:0;font-size:50px;line-height:1.08;font-weight:700\">Three promises that survive the next election.</p><div style=\"display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px\"><div style=\"border-top:8px solid var(--ink);padding-top:18px\"><b style=\"font-size:74px;line-height:.9;display:block\">1</b><span style=\"font-size:32px;line-height:1.25;display:block\">No stop moves after the first tram runs.</span></div><div style=\"border-top:8px solid var(--ink);padding-top:18px\"><b style=\"font-size:74px;line-height:.9;display:block\">2</b><span style=\"font-size:32px;line-height:1.25;display:block\">The hospital stop opens in the first year.</span></div><div style=\"border-top:8px solid var(--ink);padding-top:18px\"><b style=\"font-size:74px;line-height:.9;display:block\">3</b><span style=\"font-size:32px;line-height:1.25;display:block\">Every delay goes on the same public board.</span></div></div></div>",
+     "notes": "This is a custom slide made from simple HTML. It is deliberately plain so the three promises stay easy to read."
+    },
+    {
+     "id": "c-thanks",
+     "type": "thanks",
+     "title": "Thank you. The first tram leaves in 2031.",
+     "text": "Questions, objections and route ideas are welcome. The full plan is on the table at the back.",
+     "notes": "Thank you. Take objections first, then route ideas; the plan on the back table has space for notes."
+    }
+   ]
+  }
+ ],
+ "backup": [
+  {
+   "id": "c-backup-riders",
+   "type": "chart",
+   "title": "Backup: weekday riders by stop in the first full year",
+   "caption": "Average weekday boardings, first full year",
+   "unit": "",
+   "data": [
+    {
+     "label": "Harbour Point",
+     "value": 4820,
+     "hi": true
+    },
+    {
+     "label": "Museum Gardens",
+     "value": 1160
+    },
+    {
+     "label": "Hospital",
+     "value": 2240
+    },
+    {
+     "label": "East Marina",
+     "value": 740
+    }
+   ],
+   "source": "First-year model, invented sample data",
+   "notes": "Use this if someone asks which stop carries the first-year load."
+  },
+  {
+   "id": "c-backup-cost",
+   "type": "table",
+   "title": "Backup: annual upkeep by package",
+   "columns": [
+    "Package",
+    "Staff",
+    "Power",
+    "Parts",
+    "Total"
+   ],
+   "rows": [
+    [
+     "Harbour Point",
+     "120,000",
+     "160,000",
+     "130,000",
+     "410,000"
+    ],
+    [
+     "Old Fish Market",
+     "42,000",
+     "48,400",
+     "38,000",
+     "128,400"
+    ],
+    [
+     "Hilltop Hospital",
+     "160,000",
+     "212,000",
+     "140,000",
+     "512,000"
+    ],
+    [
+     "East Marina depot",
+     "180,000",
+     "130,000",
+     "150,000",
+     "460,000"
+    ]
+   ],
+   "source": "Cost plan, invented sample data",
+   "notes": "Upkeep is easier to defend when it is split into staff, power and parts."
+  }
+ ],
+ "qa": [
+  {
+   "q": "Why not simply run more buses?",
+   "a": "Buses were already at capacity on the hill; a tram carries three times the passengers with the same driver."
+  },
+  {
+   "q": "What happens if the last grant is cut?",
+   "a": "The hospital tunnel waits a year and the eastern section opens first with the money already committed."
+  }
+ ],
+ "dir": "ltr"
+}

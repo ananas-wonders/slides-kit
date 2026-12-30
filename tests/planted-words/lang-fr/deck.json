@@ -1,0 +1,50 @@
+{
+  "title": "Point d'équipe",
+  "event": "Journée 2026",
+  "names": [
+    "Votre nom"
+  ],
+  "style": "bureau",
+  "lang": "fr",
+  "locale": "fr-FR",
+  "notes_style": "cues",
+  "sections": [
+    {
+      "title": "Texte ici",
+      "speaker": "Camille Martin",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Bonjour à tous, merci d’être venus aujourd’hui."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "Attente",
+          "data": [
+            {
+              "label": "A",
+              "value": "{{wait}}",
+              "show": "94 %"
+            }
+          ],
+          "source": "Enquête",
+          "notes": "L’attente est passée à 4,4 minutes."
+        },
+        {
+          "id": "frenchwrong",
+          "type": "statement",
+          "text": "Cela coûte 7 000 euros par an.",
+          "notes": "7 000 euros, c’est trop cher pour nous."
+        },
+        {
+          "id": "budget",
+          "type": "statement",
+          "text": "Il faut {{need}}.",
+          "notes": "Neuf mille euros suffisent."
+        }
+      ]
+    }
+  ]
+}

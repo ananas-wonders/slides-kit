@@ -1,0 +1,53 @@
+{
+  "title": "Cifras que parecen errores pero están bien",
+  "event": "Día del equipo 2026",
+  "names": [
+    "Lucía García"
+  ],
+  "style": "bureau",
+  "lang": "es",
+  "locale": "es-ES",
+  "notes_style": "cues",
+  "brand": {
+    "footer": "Taller del barrio"
+  },
+  "sections": [
+    {
+      "title": "Plan",
+      "speaker": "Lucía García",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Hola a todos, gracias por venir hoy."
+        },
+        {
+          "id": "money",
+          "type": "statement",
+          "text": "Todo el mundo paga {{need}} euros.",
+          "notes": "Todo el mundo paga 9.000 euros. El 12 de marzo de 2026 a las 14:30, en la Calle Mayor 12. Versión 2.1.0. 3 de 4 personas, 1.º lugar, 21.º puesto. Tres razones."
+        },
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "Menos es más.",
+          "who": "Mies van der Rohe",
+          "role": "Arquitecto",
+          "notes": "Lea la cita despacio."
+        }
+      ]
+    },
+    {
+      "title": "Cierre",
+      "speaker": " Lucía García ",
+      "slides": [
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Gracias",
+          "notes": "Gracias por escuchar esta charla."
+        }
+      ]
+    }
+  ]
+}

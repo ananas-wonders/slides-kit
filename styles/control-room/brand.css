@@ -1,0 +1,130 @@
+/* Control Room: hero in its own place above the title; footer in its own reserved band. */
+
+#stage.style-control-room {
+  --hi: var(--brand-mark-control-room, var(--brand, #D97800));
+  --hit: var(--brand-ink-control-room, var(--brand-ink, #B05A00));
+  --onhi: var(--brand-mark-ink-control-room, var(--brand-on, #0D2A2E));
+  --brand-btn: var(--brand-btn-control-room, var(--brand, var(--hi)));
+  --brand-btn-ink:
+    var(--brand-btn-ink-control-room, var(--brand-on, var(--onhi, #FFFFFF)));
+}
+
+#stage.style-control-room .brand-logo-hero {
+  inset-inline-start: 120px;
+  top: 120px;
+  height: 112px;
+  max-width: 420px;
+}
+
+/* with a hero logo the meta line, title, subtitle and names flow so long meta cannot reach the title */
+#stage.style-control-room .t-cover:has(.brand-logo-hero),
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-block: 356px 84px;
+  padding-inline: 88px 0;
+}
+
+#stage.style-control-room .t-cover:has(.brand-logo-hero) :is(.top, h1, .sub, .names),
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) :is(.top, h1, .sub, .names) {
+  position: relative;
+  inset: auto;
+  z-index: 1;
+  flex: none;
+}
+
+#stage.style-control-room .t-cover:has(.brand-logo-hero) .top,
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) .top {
+  width: 800px;
+  margin-inline-start: 4px;
+  gap: 16px;
+  font-size: 28px;
+}
+
+#stage.style-control-room .t-cover:has(.brand-logo-hero) h1,
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) h1 {
+  width: 790px;
+  max-height: 240px;
+  margin-top: 24px;
+}
+
+#stage.style-control-room .t-cover:has(.brand-logo-hero) .sub,
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) .sub {
+  width: 740px;
+  margin-top: 24px;
+  margin-inline-start: 4px;
+}
+
+#stage.style-control-room .t-cover:has(.brand-logo-hero) .names,
+#stage.style-control-room .t-thanks:has(.brand-logo-hero) .names {
+  width: 760px;
+  margin-top: auto;
+  margin-inline-start: 4px;
+}
+
+#stage.style-control-room .brand-corner {
+  inset-inline: 76px;
+  bottom: 14px;
+  max-width: none;
+}
+
+#stage.style-control-room .brand-logo-mini {
+  height: 40px;
+  max-width: 280px;
+}
+
+#stage.style-control-room .t-section .brand-corner {
+  inset-inline-start: auto;
+  inset-inline-end: 96px;
+  bottom: 104px;
+  top: auto;
+}
+
+#stage.style-control-room.has-brand-foot .b,
+#stage.style-control-room.has-brand-foot .verdict,
+#stage.style-control-room.has-brand-foot .ans,
+#stage.style-control-room.has-brand-foot .fig~.say,
+#stage.style-control-room.has-brand-foot .sl,
+#stage.style-control-room.has-brand-foot .pic~.say,
+#stage.style-control-room.has-brand-foot .t-quote .b {
+  bottom: calc(110px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .b.cmp,
+#stage.style-control-room.has-brand-foot .b.opts {
+  bottom: calc(280px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .b.vts {
+  bottom: calc(290px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-chart:has(> .fig + .say) {
+  padding-bottom: calc(110px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-explore .b.fig,
+#stage.style-control-room.has-brand-foot .t-explore .say {
+  bottom: calc(240px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .src {
+  bottom: calc(56px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-statement::before {
+  bottom: calc(40px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-statement .src {
+  bottom: calc(50px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-statement .sub {
+  bottom: calc(112px + var(--foot));
+}
+
+#stage.style-control-room.has-brand-foot .t-picture .pic:not(:last-child) {
+  bottom: calc(240px + var(--foot));
+}

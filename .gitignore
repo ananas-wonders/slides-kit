@@ -1,0 +1,7 @@
+__pycache__/
+out/
+shots/
+style-picker/
+*.pyc
+.DS_Store
+*.skill

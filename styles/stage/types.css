@@ -1,0 +1,413 @@
+/* ---------- stage ---------- */
+
+#stage.style-stage .t-table .tbl {
+  padding-top: 4px;
+}
+
+#stage.style-stage .t-table .tbl.small {
+  --ts: 60px;
+}
+
+#stage.style-stage .t-table table {
+  font-family: var(--f-body);
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+#stage.style-stage .t-table thead th {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 26px;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  padding: 6px 16px 12px;
+  border-bottom: 8px solid var(--ink);
+}
+
+#stage.style-stage .t-table td,
+  #stage.style-stage .t-table tbody th {
+  padding: 9px 16px;
+  border-bottom: 3px solid var(--line);
+  vertical-align: middle;
+}
+
+#stage.style-stage .t-table tbody th {
+  font-weight: 700;
+}
+
+#stage.style-stage .t-table .num {
+  text-align: end;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 32px;
+}
+
+#stage.style-stage .t-table tr.hi > *,
+  #stage.style-stage .t-table td.hi,
+  #stage.style-stage .t-table th.hi {
+  background: var(--hi);
+  color: var(--onhi);
+}
+
+#stage.style-stage .t-table tr.hi > :not(.num),
+#stage.style-stage .t-table td.hi:not(.num),
+#stage.style-stage .t-table th.hi:not(.num) {
+  font-weight: 700;
+}
+
+#stage.style-stage .t-table tr.hi > * {
+  box-shadow: inset 0 5px 0 var(--ink), inset 0 -5px 0 var(--ink);
+}
+
+#stage.style-stage .t-table td.hi,
+  #stage.style-stage .t-table th.hi {
+  box-shadow: inset 5px 0 0 var(--ink), inset -5px 0 0 var(--ink);
+}
+
+#stage.style-stage .t-table tr.hi > td.hi {
+  box-shadow: inset 0 5px 0 var(--ink), inset 0 -5px 0 var(--ink), inset 5px 0 0 var(--ink), inset
+    -5px 0 0 var(--ink);
+}
+
+html:is([dir="rtl"], [lang="ar"]) #stage.style-stage .cus :is(p, span) {
+  line-height: 1.5 !important;
+}
+
+#stage.style-stage .t-quote .b {
+  top: 260px;
+  bottom: calc(110px + var(--foot));
+}
+
+#stage.style-stage .t-quote .quo {
+  gap: 50px;
+}
+
+#stage.style-stage .t-quote .qtext {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 132px;
+  line-height: .9;
+  letter-spacing: -.015em;
+  text-transform: uppercase;
+  font-variation-settings: "wdth" 86;
+  max-height: 640px;
+  --min: .42;
+  color: var(--ink);
+}
+
+#stage.style-stage .t-quote .quo:not(.has-img) .qtext {
+  font-size: 168px;
+}
+
+#stage.style-stage .t-quote .qm {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 1.25em;
+  vertical-align: -.1em;
+}
+
+#stage.style-stage .t-quote .qwho {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 8px solid var(--ink);
+  font-size: 38px;
+  font-weight: 700;
+}
+
+#stage.style-stage .t-quote .qwho cite {
+  font-weight: 700;
+}
+
+#stage.style-stage .t-quote .qrole {
+  color: var(--sub);
+}
+
+#stage.style-stage .t-quote .qfig {
+  width: 620px;
+  height: 620px;
+  border: 8px solid var(--ink);
+}
+
+#stage.style-stage .t-quote .qfig .photo.fit-contain {
+  background: var(--bg);
+}
+
+#stage.style-stage .t-break .brk {
+  gap: 70px;
+  align-items: stretch;
+}
+
+#stage.style-stage .t-break .bclock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px 50px 40px;
+  background: var(--ink);
+  color: var(--bg);
+}
+
+#stage.style-stage .t-break .clock {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 260px;
+  line-height: .82;
+  letter-spacing: -.03em;
+  color: var(--bg);
+}
+
+#stage.style-stage .t-break .state {
+  margin-top: 18px;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 38px;
+  text-transform: uppercase;
+  color: var(--bg);
+}
+
+#stage.style-stage .t-break .bside {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+#stage.style-stage .t-break .btext {
+  font-size: 46px;
+  line-height: 1.22;
+  font-weight: 700;
+}
+
+#stage.style-stage .t-break .cont {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 8px solid var(--ink);
+  font-size: 36px;
+  font-weight: 700;
+}
+
+#stage.style-stage .t-break .cont .at {
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 52px;
+}
+
+#stage.style-stage .t-break .bbtns {
+  margin-top: 34px;
+  gap: 18px;
+}
+
+#stage.style-stage .t-break button {
+  min-height: 82px;
+  padding: 0 34px;
+  border: 8px solid var(--ink);
+  background: none;
+  color: var(--ink);
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+
+#stage.style-stage .t-break .go {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+#stage.style-stage .t-break .plus {
+  background: var(--bg);
+}
+
+#stage.style-stage .t-break.done .bclock {
+  background: var(--hi);
+  color: var(--onhi);
+}
+
+#stage.style-stage .t-break.done .clock,
+  #stage.style-stage .t-break.done .state {
+  color: var(--onhi);
+}
+
+#stage.style-stage .t-code .codewrap {
+  padding-top: 28px;
+}
+
+#stage.style-stage .t-code .clang {
+  top: 0;
+  inset-inline-end: 0;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 26px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+#stage.style-stage .t-code .code {
+  background: none;
+  border: 8px solid var(--ink);
+  color: var(--ink);
+  padding: 10px 24px;
+  line-height: 1.42;
+}
+
+#stage.style-stage .t-code .no {
+  color: var(--ink);
+  opacity: .85;
+}
+
+#stage.style-stage .t-code .ln {
+  padding: 0 12px;
+}
+
+#stage.style-stage .t-code .ln .kw {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+
+#stage.style-stage .t-code .ln.hl {
+  background: var(--hi);
+  color: var(--onhi);
+  font-weight: 700;
+}
+
+#stage.style-stage .t-code .ln.hl .no {
+  color: var(--onhi);
+  opacity: 1;
+}
+
+#stage.style-stage .t-code .ln.hl .mk::before {
+  border-left-color: var(--onhi);
+}
+
+#stage.style-stage .t-callouts .cal {
+  gap: 40px;
+}
+
+#stage.style-stage .t-callouts .cal-fig {
+  padding: 8px;
+  border: none;
+}
+
+#stage.style-stage .t-callouts .frame {
+  box-shadow: 0 0 0 8px var(--ink);
+}
+
+#stage.style-stage .t-callouts .pin {
+  width: 68px;
+  height: 68px;
+  background: var(--hi);
+  color: var(--onhi);
+  border-radius: 0;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 38px;
+  box-shadow: 0 0 0 5px var(--ink);
+}
+
+#stage.style-stage .t-callouts .cal-list {
+  gap: 18px;
+}
+
+#stage.style-stage .t-callouts .citem {
+  align-items: center;
+  gap: 20px;
+}
+
+#stage.style-stage .t-callouts .cn {
+  width: 58px;
+  height: 58px;
+  border-radius: 0;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 34px;
+}
+
+#stage.style-stage .t-callouts .ctext {
+  font-size: 36px;
+  line-height: 1.22;
+  font-weight: 700;
+}
+
+/* Stage hides art on cover/thanks; with a photo the words sit on the free side instead. */
+
+#stage.style-stage .t-cover:has(.photo) .art,
+  #stage.style-stage .t-thanks:has(.photo) .art {
+  display: block;
+  inset-inline-start: auto;
+  inset-inline-end: 72px;
+  top: 150px;
+  bottom: 150px;
+  width: 620px;
+  height: auto;
+  border: 8px solid var(--ink);
+}
+
+#stage.style-stage .t-cover:has(.photo) h1,
+  #stage.style-stage .t-thanks:has(.photo) h1 {
+  display: block;
+  font-family: var(--f-head);
+  font-weight: 900;
+  font-size: 126px;
+  line-height: .9;
+  width: 1100px;
+  max-height: 760px;
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+  letter-spacing: -.01em;
+}
+
+#stage.style-stage .t-cover:has(.photo) .sub,
+  #stage.style-stage .t-thanks:has(.photo) .sub {
+  width: 1040px;
+  bottom: 236px;
+}
+
+#stage.style-stage .t-cover:has(.photo) .names,
+  #stage.style-stage .t-thanks:has(.photo) .names {
+  inset-inline-start: 80px;
+  inset-inline-end: auto;
+  text-align: start;
+  width: 1040px;
+}
+
+#stage.style-stage .t-picture .pic:has(.photo) {
+  border: 8px solid var(--ink);
+  background: color-mix(in srgb, var(--ink) 12%, var(--bg));
+}
+
+#stage.style-stage .t-picture .pic:has(.photo.fit-contain) {
+  border: none;
+  background: none;
+}
+
+#stage.style-stage .t-picture .photo.fit-contain {
+  border: 8px solid var(--ink);
+  background: var(--bg);
+}
+
+#stage.style-stage .t-table table {
+  font-size: var(--ts, 30px);
+}
+
+#stage.style-stage .t-table thead th {
+  font-size: max(26px, calc(var(--ts, 30px) * .86));
+  padding: 6px .55em .45em;
+}
+
+#stage.style-stage .t-table td,
+#stage.style-stage .t-table tbody th {
+  padding: .32em .55em;
+}
+
+#stage.style-stage .t-table .num {
+  font-size: calc(var(--ts, 30px) * 1.04);
+}
+
+html:is([dir="rtl"], [lang="ar"]) #stage.style-stage .t-quote .qtext {
+  line-height: 1.4;
+}

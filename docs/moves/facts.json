@@ -1,0 +1,23 @@
+{
+ "wait": {
+  "value": 27,
+  "show": "27",
+  "claim": "Average wait before, minutes",
+  "source": "Invented for this demo",
+  "status": "sample"
+ },
+ "now": {
+  "value": 8,
+  "show": "8",
+  "claim": "Average wait after, minutes",
+  "source": "Invented for this demo",
+  "status": "sample"
+ },
+ "happy": {
+  "value": 94,
+  "show": "94%",
+  "claim": "Visitors who would come again",
+  "source": "Invented for this demo",
+  "status": "sample"
+ }
+}

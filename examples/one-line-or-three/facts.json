@@ -1,0 +1,75 @@
+{
+ "busy": {
+  "value": 90,
+  "show": "90%",
+  "claim": "How busy the three counters are in the main example",
+  "source": "Chosen for the example",
+  "status": "given"
+ },
+ "wait3": {
+  "value": 27.0,
+  "show": "27",
+  "claim": "Average wait with three separate lines, minutes",
+  "source": "Queue formula M/M/1: 3 x 0.9 / (1 - 0.9)",
+  "status": "checked"
+ },
+ "wait1": {
+  "value": 8.17,
+  "show": "8",
+  "claim": "Average wait with one shared line, minutes",
+  "source": "Queue formula M/M/3 (Erlang C)",
+  "status": "checked"
+ },
+ "saved": {
+  "value": 18.83,
+  "show": "19",
+  "claim": "Minutes saved per person",
+  "source": "27.0 - 8.17",
+  "status": "checked",
+  "calc": "{{wait3}} - {{wait1}}"
+ },
+ "cut": {
+  "value": 69.7,
+  "show": "70%",
+  "claim": "Cut in waiting time",
+  "source": "1 - 8.17 / 27.0",
+  "status": "checked",
+  "calc": "1 - {{wait1}} / {{wait3}}"
+ },
+ "hours": {
+  "value": 135.6,
+  "show": "136",
+  "claim": "Customer hours saved in an 8-hour day",
+  "source": "54 customers an hour x 8 hours x 18.83 minutes / 60",
+  "status": "checked",
+  "calc": "{{rate}} * 8 * {{saved}} / 60"
+ },
+ "rate": {
+  "value": 54,
+  "show": "54",
+  "claim": "Customers arriving each hour",
+  "source": "Queue model: 90% busy, 3 minutes a customer",
+  "status": "checked"
+ },
+ "wait2": {
+  "value": 12.79,
+  "show": "13",
+  "claim": "Average wait with one shared line and 2 counters, minutes",
+  "source": "Queue formula M/M/2 (Erlang C)",
+  "status": "checked"
+ },
+ "wait4": {
+  "value": 5.91,
+  "show": "6",
+  "claim": "Average wait with one shared line and 4 counters, minutes",
+  "source": "Queue formula M/M/4 (Erlang C)",
+  "status": "checked"
+ },
+ "wait5": {
+  "value": 4.57,
+  "show": "5",
+  "claim": "Average wait with one shared line and 5 counters, minutes",
+  "source": "Queue formula M/M/5 (Erlang C)",
+  "status": "checked"
+ }
+}

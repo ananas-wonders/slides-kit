@@ -1,0 +1,72 @@
+/* Layout rules shared by every style: vote bars without art, many names, drawn statements,
+   empty boxes, big word values. */
+.vo.na .bar { margin-top: auto; }
+.names.many { font-size: 24px !important; }
+/* a statement with its own drawing: words on one side, the drawing on the other, in every style */
+.slide.drawn .say { width: 1010px; max-height: 660px; }
+.slide.drawn .sub { width: 960px; }
+#stage .slide.drawn .art {
+  display: block;
+  top: 190px;
+  bottom: auto;
+  inset-inline-start: auto;
+  inset-inline-end: 110px;
+  width: 640px;
+  height: 700px;
+  background: none;
+}
+/* nothing to say: no empty box */
+.slide .sub:empty, .slide .names:empty, .slide .say:empty, .slide .verdict:empty {
+  display: none !important;
+}
+/* a word instead of a number needs room for the tails of its letters */
+#stage:not(.style-stage) .val.word b { line-height: 1.25 !important; letter-spacing: -.03em !important; }
+#stage .nw { white-space: nowrap; }
+/* cards and their text shrink to the column instead of stretching on a long word */
+#stage :is(.pts > li, .stp > li, .vts > .vo, .opts > li),
+#stage :is(.pts > li > div, .stp > li > div),
+#stage :is(.pts h3, .pts p, .stp h3, .stp p, .vts > .vo > h3, .opts > li > .t) {
+  min-width: 0;
+  max-width: 100%;
+}
+/* numbers and units: keep short units whole, put a long unit under the number */
+#stage .one .big span {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+#stage .one:not(.long) .big,
+#stage .one:not(.long) .big span {
+  white-space: nowrap;
+}
+#stage .one.long .big {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .2em;
+  white-space: normal;
+}
+#stage .one.long .big b {
+  white-space: nowrap;
+}
+#stage .one.long .big span {
+  position: static;
+  inset: auto;
+  display: block;
+  margin-inline-start: 0;
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.15;
+}
+#stage:not(.style-stage) .one.long .big span {
+  font-size: max(26px, .5em);
+}
+/* Five points leave no empty cell: three above and two wide below;
+   in Editorial's two columns the last one is wide. */
+#stage:is(.style-bureau, .style-workshop) .pts.n5 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-flow: row;
+}
+#stage:is(.style-bureau, .style-workshop) .pts.n5 > li { grid-column: span 2; }
+#stage:is(.style-bureau, .style-workshop) .pts.n5 > li:nth-child(n+4) { grid-column: span 3; }
+#stage.style-editorial .pts.n5 > li:last-child { grid-column: 1 / -1; }

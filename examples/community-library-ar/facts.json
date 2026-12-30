@@ -1,0 +1,40 @@
+{
+ "members": {
+  "value": 48,
+  "show": "٤٨",
+  "source": "سجل المكتبة، بيانات تجريبية",
+  "status": "sample"
+ },
+ "novels": {
+  "value": 60,
+  "show": "٦٠",
+  "source": "سجل المكتبة، بيانات تجريبية",
+  "status": "sample"
+ },
+ "children": {
+  "value": 44,
+  "show": "٤٤",
+  "source": "سجل المكتبة، بيانات تجريبية",
+  "status": "sample"
+ },
+ "reference": {
+  "value": 40,
+  "show": "٤٠",
+  "source": "سجل المكتبة، بيانات تجريبية",
+  "status": "sample"
+ },
+ "books": {
+  "value": 144,
+  "show": "١٤٤",
+  "calc": "{{novels}} + {{children}} + {{reference}}",
+  "source": "مجموع الأقسام الثلاثة",
+  "status": "sample"
+ },
+ "per_member": {
+  "value": 3,
+  "show": "٣",
+  "calc": "{{books}} / {{members}}",
+  "source": "الكتب مقسومة على الأعضاء",
+  "status": "sample"
+ }
+}

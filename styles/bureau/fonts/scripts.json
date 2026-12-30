@@ -1,0 +1,32 @@
+{
+ "arabic": [
+  {
+   "file": "ibm-plex-sans-arabic-400-normal.woff2",
+   "family": "IBM Plex Sans Arabic",
+   "weight": "400",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF"
+  },
+  {
+   "file": "ibm-plex-sans-arabic-500-normal.woff2",
+   "family": "IBM Plex Sans Arabic",
+   "weight": "500",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF"
+  },
+  {
+   "file": "ibm-plex-sans-arabic-600-normal.woff2",
+   "family": "IBM Plex Sans Arabic",
+   "weight": "600",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF"
+  },
+  {
+   "file": "ibm-plex-sans-arabic-700-normal.woff2",
+   "family": "IBM Plex Sans Arabic",
+   "weight": "700",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF"
+  }
+ ]
+}

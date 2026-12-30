@@ -1,0 +1,80 @@
+/* A broken slide shows its own words in the style's base type and colours: a plain slide, no error card. */
+#stage .slide.broken::before,
+#stage .slide.broken::after { display: none; }
+#stage .slide.broken .plain {
+  position: absolute;
+  inset: 0;
+  padding: 110px 120px 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  overflow: hidden;
+  color: inherit;
+  font-family: inherit;
+  text-align: start;
+}
+#stage .slide.broken .pn-title {
+  position: static;
+  inset: auto;
+  display: block;
+  flex: none;
+  width: auto;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  padding: 0 0 22px;
+  border: 0;
+  border-bottom: 4px solid var(--hi);
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font-size: 72px;
+  line-height: 1.08;
+  letter-spacing: normal;
+  font-variation-settings: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  flex-direction: row;
+  gap: 0;
+}
+#stage .slide.broken .pn-long .pn-title { font-size: 52px; }
+#stage .slide.broken .pn-body {
+  position: static;
+  inset: auto;
+  flex: 1;
+  min-height: 0;
+  width: auto;
+  height: auto;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  overflow: hidden;
+  color: inherit;
+  font-family: inherit;
+  font-size: 36px;
+  font-weight: inherit;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: normal;
+}
+#stage .slide.broken .pn-many .pn-body { font-size: 27px; line-height: 1.32; }
+#stage .slide.broken .pn-line {
+  position: static;
+  inset: auto;
+  display: block;
+  width: auto;
+  max-height: none;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  text-transform: none;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#stage .slide.broken .pn-body b { font-weight: 700; }

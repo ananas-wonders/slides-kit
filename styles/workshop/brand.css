@@ -1,0 +1,39 @@
+/* Workshop: hero in the top right corner; footer opposite the source line
+   with a logo as tall as the band allows. */
+
+#stage.style-workshop .brand-logo-hero {
+  inset-inline-end: 112px;
+  top: 112px;
+  height: 112px;
+  max-width: 420px;
+}
+
+#stage.style-workshop .t-cover:has(.brand-logo-hero) .sub,
+#stage.style-workshop .t-thanks:has(.brand-logo-hero) .sub {
+  top: 340px;
+}
+
+#stage.style-workshop .brand-corner {
+  inset-inline: 100px;
+  bottom: 14px;
+  max-width: none;
+  justify-content: flex-end;
+}
+
+#stage.style-workshop .brand-foot {
+  flex: 0 1 auto;
+  max-width: 100%;
+  text-align: end;
+}
+
+#stage.style-workshop .brand-logo-mini {
+  height: 40px;
+  max-width: 240px;
+}
+
+#stage.style-workshop .t-section .brand-corner {
+  inset-inline-start: auto;
+  inset-inline-end: 104px;
+  top: 104px;
+  bottom: auto;
+}
