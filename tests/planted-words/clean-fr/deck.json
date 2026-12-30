@@ -1,0 +1,70 @@
+{
+  "title": "Chiffres qui semblent faux mais qui sont justes",
+  "event": "Journée d'équipe 2026",
+  "names": [
+    "Camille Martin"
+  ],
+  "style": "bureau",
+  "lang": "fr",
+  "locale": "fr-FR",
+  "notes_style": "cues",
+  "brand": {
+    "footer": "Atelier du coin"
+  },
+  "sections": [
+    {
+      "title": "Plan",
+      "speaker": "Camille Martin",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Bonjour à tous, merci d’être venus aujourd’hui."
+        },
+        {
+          "id": "money",
+          "type": "statement",
+          "text": "Cela coûte {{need}} euros.",
+          "notes": "— Bonjour à tous : 9 000 euros exactement. Le 12 mars 2026 à 14h30, rue de la Paix 4. Version 2.1.0. 3 personnes sur 4, 1er prix, 21e place."
+        },
+        {
+          "id": "table",
+          "type": "table",
+          "title": "Montants",
+          "columns": [
+            "Équipe",
+            "Montant"
+          ],
+          "rows": [
+            [
+              "A",
+              "{{need}}"
+            ]
+          ],
+          "source": "Registre",
+          "notes": "Une ligne suffit ici."
+        },
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "Moins, c’est plus.",
+          "who": "Mies van der Rohe",
+          "role": "Architecte",
+          "notes": "Lisez la citation lentement."
+        }
+      ]
+    },
+    {
+      "title": "Fin",
+      "speaker": "Camille Martin ",
+      "slides": [
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Merci",
+          "notes": "Merci de votre attention aujourd’hui."
+        }
+      ]
+    }
+  ]
+}

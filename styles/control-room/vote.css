@@ -1,0 +1,17 @@
+/* Control Room vote notes: the winner word sits under the heading, and the status
+   line stays inside the verdict where the engine places it. */
+
+#stage.style-control-room .t-vote .vwin {
+  margin-block: 10px 0;
+  padding: 2px 14px 3px;
+  font-size: 28px;
+  line-height: 1.15;
+  background: var(--panel);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+#stage.style-control-room .t-vote .verdict .vnote {
+  margin-bottom: 4px;
+  font-size: 26px;
+}

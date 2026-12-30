@@ -1,0 +1,168 @@
+{
+  "title": "Everything\nat once",
+  "subtitle": "One short talk with **awkward** content from Łukasz and Ayşe, about {{cut}} less waiting.",
+  "event": "Team day & review",
+  "names": ["Łukasz Żółć", "Ayşe Çelik", "Alexandra Montgomery-Hughes"],
+  "style": "bureau",
+  "lang": "en",
+  "sections": [
+    {
+      "title": "First\npart",
+      "speaker": "Łukasz Żółć",
+      "handover_line": "The second half starts now.",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "right": "Ten minutes",
+          "notes": "Hello everyone and welcome to this awkward fixture talk."
+        },
+        {
+          "id": "statement",
+          "type": "statement",
+          "text": "Don't add a counter.\nRemove two lines.",
+          "sub": "Same staff, same customers, {{cut}} minutes back for everyone.",
+          "art": "badge",
+          "notes": "Say the sentence slowly and then pause for a breath."
+        },
+        {
+          "id": "points",
+          "type": "points",
+          "title": "Four things that changed",
+          "items": [
+            {"icon": "clock", "head": "Łukasz starts early", "text": "Morning calls begin one hour sooner."},
+            {"icon": "coins", "head": "Ayşe saves more", "text": "The budget stays below the planned limit."},
+            {"icon": "users", "head": "Crews stay small", "text": "Two people work on each route."},
+            {"icon": "map-pin", "head": "Stops are grouped", "text": "Villages now share a single stop."}
+          ],
+          "notes": "Four short points with accented names in the headings."
+        },
+        {
+          "id": "number",
+          "type": "number",
+          "title": "Water across the city",
+          "number": "{{hours}}",
+          "unit": "thousand cubic metres of water a day across the whole city",
+          "text": "every week in the dry season, without asking anyone to use less",
+          "source": "Fixture note",
+          "notes": "One large number with a very long unit line."
+        },
+        {
+          "id": "compare",
+          "type": "compare",
+          "title": "Buy or borrow a drill",
+          "a": {"head": "Buying a drill", "value": "{{cut}}", "unit": "", "text": "More than people expect for a tool used twice."},
+          "b": {"head": "Borrowing a drill", "value": "Cheaper", "text": "One shelf for the whole street, shared."},
+          "verdict": "Sharing costs less than owning for almost everyone in the street.",
+          "source": "Fixture data, not a real source",
+          "notes": "One side has a number and the other has a word."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "A normal bar chart",
+          "caption": "Share of deliveries that arrived on time",
+          "unit": "%",
+          "data": [
+            {"label": "Harbour", "value": 88, "hi": true},
+            {"label": "Old town", "value": 84},
+            {"label": "Airport", "value": 79},
+            {"label": "Lakes", "value": 71}
+          ],
+          "source": "Fixture data, not a real source",
+          "notes": "Four bars with one highlighted category."
+        }
+      ]
+    },
+    {
+      "title": "Second half",
+      "speaker": "Ayşe Çelik",
+      "slides": [
+        {
+          "id": "explore",
+          "type": "explore",
+          "title": "A slider with awkward steps",
+          "caption": "Values by members",
+          "x": {"label": "Members", "min": 0, "max": 5, "start": 0, "end": 2.325, "step": 0.1},
+          "series": [
+            {"name": "Double", "expr": "2*x", "hi": true},
+            {"name": "Third", "expr": "x/3"}
+          ],
+          "say": "At {x}: first is {a}, second is {b}.",
+          "source": "Fixture data, not a real source",
+          "notes": "Drag the handle and compare the numbers in the sentence."
+        },
+        {
+          "id": "quiz",
+          "type": "quiz",
+          "question": "What keeps a shared line fair?",
+          "options": [
+            "The staff work faster under pressure",
+            "Every counter is always open",
+            "First to arrive is served first",
+            "Each person needs less time"
+          ],
+          "answer": 2,
+          "seconds": 15,
+          "why": "The order never changes, so nobody can jump ahead.",
+          "notes": "Read the question and wait for hands before revealing."
+        },
+        {
+          "id": "vote",
+          "type": "vote",
+          "title": "Which one comes first?",
+          "options": ["The short queue", "The long queue", "The shared queue"],
+          "example": [5, 5, 5],
+          "verdict": "A tie in the example makes the percentages interesting.",
+          "notes": "Count hands for each option or use the example result."
+        },
+        {
+          "id": "steps",
+          "type": "steps",
+          "title": "Switch in one afternoon",
+          "items": [
+            {"when": "First", "head": "Mark one entry", "text": "Put a single clear start point by the door."},
+            {"when": "Then", "head": "Guide the line", "text": "Use rope so the line cannot split."},
+            {"when": "Next", "head": "Call the next", "text": "A raised hand shows the free counter."},
+            {"when": "Last", "head": "Measure a week", "text": "Time ten people every day and compare."}
+          ],
+          "notes": "Four steps with words in the time column."
+        },
+        {
+          "id": "picture",
+          "type": "picture",
+          "title": "A small drawing from custom.js",
+          "art": "badge",
+          "say": "The drawing is a plain circle with two letters.",
+          "notes": "The fixture supplies its own drawing in custom.js."
+        },
+        {
+          "id": "custom",
+          "type": "custom",
+          "title": "A live button",
+          "html": "<button class=\"tap\" data-live>Pressed 0 times</button>",
+          "part": "tap",
+          "notes": "Click the button and watch the count change."
+        },
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Thank you for staying",
+          "text": "Questions are welcome.",
+          "notes": "Thank the room and open the questions."
+        }
+      ]
+    }
+  ],
+  "backup": [
+    {
+      "id": "backup",
+      "type": "statement",
+      "text": "Backup slide if time allows.",
+      "notes": "Only open this slide during questions."
+    }
+  ],
+  "qa": [
+    {"q": "Where did the numbers come from?", "a": "Fixture facts, not real data."}
+  ]
+}

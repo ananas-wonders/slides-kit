@@ -1,0 +1,210 @@
+{
+ "title": "A short talk",
+ "subtitle": "One small change",
+ "style": "bureau",
+ "lang": "en",
+ "sections": [
+  {
+   "title": "Talk",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "notes": "Welcome to this short talk about waiting."
+    },
+    {
+     "id": "statement",
+     "type": "statement",
+     "text": "We cut the wait by {{cut}} for {{wait}} people.",
+     "notes": "Say the cut clearly and slowly.",
+     "source": "Invented source"
+    },
+    {
+     "id": "words",
+     "type": "statement",
+     "text": "There were {{big}} visits.",
+     "notes": "Say the big number slowly.",
+     "source": "Invented source"
+    },
+    {
+     "id": "number",
+     "type": "number",
+     "title": "The saving",
+     "number": "{{saved}}",
+     "unit": "minutes",
+     "text": "saved for each person",
+     "notes": "Read the number and explain it.",
+     "source": "Invented source"
+    },
+    {
+     "id": "bigbar",
+     "type": "chart",
+     "title": "Big bar",
+     "data": [
+      {
+       "label": "One",
+       "value": 7000000000,
+       "show": "7 billion"
+      }
+     ],
+     "notes": "Read the big label aloud.",
+     "source": "Invented source"
+    },
+    {
+     "id": "compare",
+     "type": "compare",
+     "title": "Before and after",
+     "a": {
+      "head": "Before",
+      "value": "{{wait}}",
+      "unit": "min",
+      "text": "Three lines"
+     },
+     "b": {
+      "head": "After",
+      "value": "{{wait1}}",
+      "unit": "min",
+      "text": "One line"
+     },
+     "verdict": "The change is shared waiting.",
+     "notes": "Compare the two sides calmly.",
+     "source": "Invented source"
+    },
+    {
+     "id": "bar",
+     "type": "chart",
+     "title": "Saving by site",
+     "unit": "min",
+     "data": [
+      {
+       "label": "North",
+       "value": "{{wait}}",
+       "hi": true
+      },
+      {
+       "label": "South",
+       "value": "{{saved}}"
+      },
+      {
+       "label": "Zero",
+       "value": 0
+      }
+     ],
+     "say": "The change helps everywhere.",
+     "notes": "Point to the highlighted bar.",
+     "source": "Invented source"
+    },
+    {
+     "id": "line",
+     "type": "chart",
+     "title": "Delay by year",
+     "caption": "Minutes waited",
+     "target": {
+      "value": "{{wait}}",
+      "label": "Target"
+     },
+     "series": [
+      {
+       "name": "This year",
+       "points": [
+        [
+         2020,
+         "{{wait}}"
+        ],
+        [
+         2021,
+         "{{saved}}"
+        ]
+       ]
+      }
+     ],
+     "notes": "Show the target line and the points.",
+     "source": "Invented source"
+    },
+    {
+     "id": "explore",
+     "type": "explore",
+     "title": "More people",
+     "caption": "Minutes",
+     "x": {
+      "label": "People",
+      "min": 0,
+      "max": 100,
+      "start": 10,
+      "end": 60,
+      "step": 10
+     },
+     "series": [
+      {
+       "name": "Saved",
+       "expr": "{{rate}}*x",
+       "hi": true
+      }
+     ],
+     "say": "With {x} people we save {a} minutes.",
+     "notes": "Move the slider and read it.",
+     "source": "Invented source"
+    },
+    {
+     "id": "table",
+     "type": "table",
+     "title": "Numbers at a glance",
+     "columns": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Wait",
+       "{{wait}}"
+      ],
+      [
+       "Saved",
+       "{{saved}}"
+      ]
+     ],
+     "notes": "Read each row of the table.",
+     "source": "Invented source"
+    },
+    {
+     "id": "quiz",
+     "type": "quiz",
+     "question": "Which change helps waiting?",
+     "options": [
+      "More staff",
+      "Shared line",
+      "Less work"
+     ],
+     "answer": 1,
+     "seconds": 10,
+     "why": "The shared line keeps counters busy.",
+     "notes": "Ask every person in the room.",
+     "source": "Invented source"
+    },
+    {
+     "id": "vote",
+     "type": "vote",
+     "title": "Which do you prefer?",
+     "options": [
+      "Three lines",
+      "One line"
+     ],
+     "example": [
+      14,
+      6
+     ],
+     "verdict": "Most people prefer one line.",
+     "notes": "Ask the room and reveal.",
+     "source": "Invented source"
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Thank you",
+     "text": "Questions?",
+     "notes": "Thank everyone and take questions."
+    }
+   ]
+  }
+ ]
+}

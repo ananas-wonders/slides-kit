@@ -1,0 +1,182 @@
+{
+  "title": "A calmer weekly review",
+  "subtitle": "Five slide shapes for a room that has to decide something",
+  "event": "Team day 2026",
+  "names": ["Maya Haddad", "Tom Becker"],
+  "style": "bureau",
+  "lang": "en",
+  "minutes": 12,
+  "sections": [
+    {
+      "title": "The shapes",
+      "speaker": "Maya Haddad",
+      "handover_line": "Tom will show the room and the timer.",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "right": "Ten minutes",
+          "image": "images/wide.png",
+          "image_alt": "A flat drawing of a room with a round window, a board and a table",
+          "image_fit": "cover",
+          "notes": "Welcome everyone. Today we try a shorter review with five new slide shapes."
+        },
+        {
+          "id": "statement",
+          "type": "statement",
+          "text": "Fewer slides.\nBetter decisions.",
+          "sub": "A weekly review should fit on one page and still tell the truth.",
+          "image": "images/tall.png",
+          "image_alt": "A tall drawing of a reading corner with a lamp, books and a plant",
+          "image_fit": "cover",
+          "notes": "Say the line slowly. Then point at the reading corner and pause."
+        },
+        {
+          "id": "table-main",
+          "type": "table",
+          "title": "Time saved each week, in minutes",
+          "columns": ["Team", "Before", "After", "Saved"],
+          "rows": [
+            ["Delivery", "184.5", "162.25", "22.25"],
+            ["Support", "96", "88.5", "7.5"],
+            ["Research", "42.25", "38", "4.25"],
+            ["Total", "322.75", "288.75", "{{saved}}"]
+          ],
+          "hi": {"column": 3},
+          "source": "Team log, sample data",
+          "notes": "Point at the saved column. Delivery gave back the most minutes."
+        },
+        {
+          "id": "table-one-row",
+          "type": "table",
+          "title": "One row is enough for this decision",
+          "columns": ["Item", "Owner", "Cost"],
+          "rows": [
+            ["Refreshments and Verantwortungsbereichsübergabe contract", "Facilities", "48.50"]
+          ],
+          "hi": {"row": 0},
+          "source": "Sample quote",
+          "notes": "A one-row table works when there is one thing to approve."
+        },
+        {
+          "id": "table-eight",
+          "type": "table",
+          "title": "Six measures across eight weeks",
+          "columns": ["Week", "Focus", "Done", "Planned", "Gap", "Owner"],
+          "rows": [
+            ["Week 1", "Agenda", "12", "12.0", "0.0", "Maya"],
+            ["Week 2", "Notes", "10.5", "11.0", "-0.5", "Tom"],
+            ["Week 3", "Decisions", "8.25", "9.0", "-0.75", "Maya"],
+            ["Week 4", "Owners", "14", "13.5", "0.5", "Rob"],
+            ["Week 5", "Timing", "9.75", "10.0", "-0.25", "Tom"],
+            ["Week 6", "Verantwortungsübergabe", "11", "11.0", "0.0", "Ana"],
+            ["Week 7", "Follow-up", "13.25", "12.5", "0.75", "Maya"],
+            ["Week 8", "Total", "79.25", "79.0", "0.25", "All"]
+          ],
+          "hi": {"row": 7},
+          "source": "Team log, sample data",
+          "notes": "Eight rows fit at a readable size. The total row is marked."
+        },
+        {
+          "id": "quote-text",
+          "type": "quote",
+          "text": "A calm process leaves room for the hard question.",
+          "who": "Maren Holt",
+          "role": "Workshop designer",
+          "notes": "Read the quotation and let the room sit with it for a moment."
+        },
+        {
+          "id": "quote-image",
+          "type": "quote",
+          "text": "Every meeting is a promise about attention. Keep the promise short.",
+          "who": "Tobias Rendell",
+          "role": "Team coach",
+          "image": "images/tall.png",
+          "image_alt": "A reading corner with a lamp and books",
+          "image_fit": "cover",
+          "notes": "With a photo beside it, the quotation still leads the slide."
+        },
+        {
+          "id": "break",
+          "type": "break",
+          "title": "Five minutes to reset",
+          "minutes": 5,
+          "text": "Stretch, refill your bottle, and come back ready to decide.",
+          "notes": "Press once to start the timer. Pause or add a minute with the buttons."
+        },
+        {
+          "id": "code",
+          "type": "code",
+          "title": "The weekly total is one short function",
+          "language": "python",
+          "lines": [4, 5],
+          "code": "def weekly_total(rows):\n    total = 0.0\n    for row in rows:\n        if row[\"done\"]:\n            total += row[\"minutes\"]\n    return round(total, 2)\n\nreview = weekly_total(rows)\nprint(review)",
+          "notes": "Highlighted lines do the real work: they check done and add the minutes."
+        },
+        {
+          "id": "callouts-wide",
+          "type": "callouts",
+          "title": "Four things in the room",
+          "image": "images/wide.png",
+          "image_alt": "A wide room drawing with a window, a board, a table and a plant",
+          "items": [
+            {"x": 18, "y": 28, "text": "Round window: the only daylight in the room"},
+            {"x": 66, "y": 26, "text": "Board with three questions, not a list"},
+            {"x": 50, "y": 74, "text": "One table and no screens"},
+            {"x": 12, "y": 72, "text": "The plant survives every workshop"}
+          ],
+          "notes": "Each number stays on its point in the drawing as the picture resizes."
+        },
+        {
+          "id": "callouts-tall",
+          "type": "callouts",
+          "title": "A tall picture holds its points",
+          "image": "images/tall.png",
+          "image_alt": "A tall reading corner drawing with a lamp, shelf and plant",
+          "items": [
+            {"x": 69, "y": 19, "text": "Evening light from the window"},
+            {"x": 35, "y": 61, "text": "Books at eye level"},
+            {"x": 67, "y": 68, "text": "Lamp within reach"}
+          ],
+          "notes": "The marks follow the tall image, not the shape of the box."
+        }
+      ]
+    },
+    {
+      "title": "Even pieces",
+      "speaker": "Tom Becker",
+      "slides": [
+        {
+          "id": "picture-wide",
+          "type": "picture",
+          "title": "The room we borrowed",
+          "image": "images/wide.png",
+          "image_alt": "A wide drawing of the room with a table and a board",
+          "image_fit": "cover",
+          "say": "One table, a board and enough daylight.",
+          "notes": "A wide picture fills its frame and keeps the caption under it."
+        },
+        {
+          "id": "picture-tall",
+          "type": "picture",
+          "title": "The reading corner",
+          "image": "images/tall.png",
+          "image_alt": "A tall drawing of a reading corner with a lamp and shelves",
+          "image_fit": "contain",
+          "say": "A tall picture keeps its whole frame.",
+          "notes": "Contain shows the whole picture instead of cropping the top and bottom."
+        },
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Take one idea back",
+          "text": "Try a calmer review next week.",
+          "image": "images/wide.png",
+          "image_alt": "The room drawing with a round window and a table",
+          "image_fit": "cover",
+          "notes": "Thank the room and remind them which shape they can try first."
+        }
+      ]
+    }
+  ]
+}

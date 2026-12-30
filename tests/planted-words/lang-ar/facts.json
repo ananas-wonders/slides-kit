@@ -1,0 +1,14 @@
+{
+  "wait": {
+    "value": 4.4,
+    "source": "بيانات",
+    "status": "checked",
+    "show": "٤٫٤"
+  },
+  "need": {
+    "value": 9000,
+    "source": "بيانات",
+    "status": "checked",
+    "show": "٩٬٥٠٠"
+  }
+}

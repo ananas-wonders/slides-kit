@@ -1,0 +1,11 @@
+{
+ "arabic": [
+  {
+   "file": "cairo-wght-normal.woff2",
+   "family": "Cairo",
+   "weight": "200 1000",
+   "style": "normal",
+   "range": "U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF"
+  }
+ ]
+}

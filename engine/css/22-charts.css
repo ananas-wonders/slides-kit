@@ -1,0 +1,38 @@
+/* Charts: text direction is fixed so anchors and numbers read the same in RTL decks;
+   the engine mirrors positions itself. The hidden data table lives outside the slide. */
+.cht { direction: ltr; }
+.cht text { unicode-bidi: isolate; }
+.cht .gy.neg { transform-origin: 50% 0; }
+.cht .gx.neg { transform-origin: 100% 50%; }
+.cht .tg, .cht .mkline, .cht .tgbg { pointer-events: none; }
+
+@media (forced-colors: active) {
+  .cht text { fill: CanvasText !important; }
+  .cht path { stroke: CanvasText !important; }
+  .cht path.tgbg { fill: Canvas !important; stroke: none !important; }
+  .cht path.dr[stroke="var(--hi)"] { stroke: Highlight !important; }
+  .cht path.tg, .cht path.mkline { stroke: GrayText !important; }
+  .cht rect { fill: CanvasText !important; stroke: CanvasText !important; }
+  .cht rect[fill^="url("], .cht rect[fill="var(--hi)"] {
+    fill: Highlight !important;
+    stroke: HighlightText !important;
+  }
+  .cht circle, .cht .pm { fill: CanvasText !important; stroke: Canvas !important; }
+  .cht circle[fill="var(--hi)"], .cht .pm[fill="var(--hi)"] {
+    fill: Highlight !important;
+    stroke: Canvas !important;
+  }
+}
+
+.chart-data {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

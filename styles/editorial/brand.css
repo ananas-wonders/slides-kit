@@ -1,0 +1,112 @@
+/* Editorial: hero top-left; footer in its own reserved band; readable brand tints. */
+
+#stage.style-editorial {
+  --hi: var(--brand-mark-editorial, var(--brand, #E2A72E));
+  --hit: var(--brand-ink-editorial, var(--brand-ink, #8A5A00));
+  --onhi: var(--brand-mark-ink-editorial, var(--brand-on, #101512));
+  --hi-soft: var(--brand-soft-editorial, color-mix(in srgb, var(--hi) 62%, var(--tint)));
+  --lit: var(--brand-lit-editorial, var(--brand-lit, #F3C04B));
+  --brand-btn: var(--brand-btn-editorial, var(--brand, var(--hi)));
+  --brand-btn-ink: var(--brand-btn-ink-editorial, var(--brand-on, var(--onhi, #FFFFFF)));
+}
+
+#stage.style-editorial .brand-logo-hero {
+  inset-inline-start: 112px;
+  top: 112px;
+  height: 112px;
+  max-width: 420px;
+}
+
+#stage.style-editorial .brand-logo-mini {
+  height: 40px;
+  max-width: 280px;
+}
+
+#stage.style-editorial .t-section .brand-corner {
+  inset-inline-start: 96px;
+  inset-inline-end: auto;
+  bottom: 14px;
+  top: auto;
+}
+
+#stage.style-editorial .t-cover:has(.brand-logo-hero) .top,
+#stage.style-editorial .t-thanks:has(.brand-logo-hero) .top {
+  top: 340px;
+}
+
+#stage.style-editorial .t-cover:has(.brand-logo-hero) h1,
+#stage.style-editorial .t-thanks:has(.brand-logo-hero) h1 {
+  top: 360px;
+  max-height: 225px;
+}
+
+#stage.style-editorial .t-cover:has(.brand-logo-hero) .sub,
+#stage.style-editorial .t-thanks:has(.brand-logo-hero) .sub {
+  top: 655px;
+}
+
+#stage.style-editorial .brand-corner {
+  inset-inline: 96px;
+  bottom: 14px;
+  max-width: none;
+}
+
+#stage.style-editorial.has-brand-foot .t-break .b,
+#stage.style-editorial.has-brand-foot .b.one,
+#stage.style-editorial.has-brand-foot .b.cmp {
+  bottom: calc(0px + var(--foot));
+}
+
+#stage.style-editorial .t-code .ln.hl .kw {
+  color: var(--brand-soft-ink, var(--hi-deep));
+}
+
+#stage.style-editorial .t-code .ln.hl .no {
+  opacity: 1;
+}
+
+#stage.style-editorial.has-brand-foot .b,
+#stage.style-editorial.has-brand-foot .t-quote .b,
+#stage.style-editorial.has-brand-foot .ans {
+  bottom: calc(96px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .t-table .b,
+#stage.style-editorial.has-brand-foot .t-code .b,
+#stage.style-editorial.has-brand-foot .t-callouts .b {
+  bottom: calc(116px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .b.opts {
+  bottom: calc(300px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .src {
+  bottom: calc(60px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .t-break .src {
+  bottom: calc(44px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .verdict,
+#stage.style-editorial.has-brand-foot .fig~.say {
+  bottom: calc(150px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .t-statement .sub,
+#stage.style-editorial.has-brand-foot .t-statement .art {
+  bottom: calc(110px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .t-explore .b.fig {
+  bottom: calc(210px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .sl {
+  bottom: calc(104px + var(--foot));
+}
+
+#stage.style-editorial.has-brand-foot .cd {
+  bottom: calc(96px + var(--foot));
+}

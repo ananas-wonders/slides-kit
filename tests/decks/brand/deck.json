@@ -1,0 +1,356 @@
+{
+  "title": "Halcyon Works\nannual review\nand the year ahead",
+  "subtitle": "One shared brand for every talk, team and region across the year.",
+  "event": "Halcyon Works annual conference, autumn session",
+  "names": [
+    "Alexandra Montgomery-Fitzgerald",
+    "Bartholomew Okonkwo-Hughes",
+    "Cecilia Van Der Berg",
+    "Dmitri Alexandrovich Sokolov",
+    "Evangeline Featherstonehaugh",
+    "Fernando de la Cruz Villanueva"
+  ],
+  "style": "bureau",
+  "brand": "shared/brand.json",
+  "sections": [
+    {
+      "title": "The year",
+      "short": "Year",
+      "speaker": "Nora Vale",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "right": "Ten minutes",
+          "notes": "Welcome to the annual review."
+        },
+        {
+          "id": "statement",
+          "type": "statement",
+          "text": "Made in one place,\nshared everywhere.",
+          "sub": "One brand for every talk.",
+          "source": "Halcyon Works design",
+          "notes": "Say the sentence and pause."
+        },
+        {
+          "id": "points",
+          "type": "points",
+          "title": "Three things that held",
+          "items": [
+            {
+              "icon": "clock",
+              "head": "Fewer late nights",
+              "text": "The same deck builds in one step."
+            },
+            {
+              "icon": "users",
+              "head": "One look",
+              "text": "Every team keeps its own colour."
+            },
+            {
+              "icon": "check",
+              "head": "Nothing broke",
+              "text": "Old decks still look the same."
+            }
+          ],
+          "notes": "Three short points."
+        },
+        {
+          "id": "number",
+          "type": "number",
+          "title": "Teams using the kit",
+          "number": "{{teams}}",
+          "unit": "teams",
+          "text": "in their own weekly reviews",
+          "source": "Halcyon Works survey",
+          "notes": "One number with a short unit."
+        },
+        {
+          "id": "compare",
+          "type": "compare",
+          "title": "Before and after",
+          "a": {
+            "head": "Before",
+            "value": "12",
+            "unit": "min",
+            "text": "to change one footer."
+          },
+          "b": {
+            "head": "After",
+            "value": "1",
+            "unit": "min",
+            "text": "with one shared brand file."
+          },
+          "verdict": "One shared change reaches every deck.",
+          "source": "Halcyon Works survey",
+          "notes": "Compare the two sides."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "Time saved each week",
+          "caption": "Hours back per team",
+          "unit": " h",
+          "data": [
+            {
+              "label": "Reports",
+              "value": 8,
+              "hi": true
+            },
+            {
+              "label": "Pitches",
+              "value": 6
+            },
+            {
+              "label": "Training",
+              "value": 5
+            },
+            {
+              "label": "Reviews",
+              "value": 4
+            }
+          ],
+          "source": "Halcyon Works survey",
+          "notes": "One highlighted bar."
+        },
+        {
+          "id": "explore",
+          "type": "explore",
+          "title": "How the saving grows",
+          "caption": "Hours per week",
+          "x": {
+            "label": "Decks",
+            "min": 0,
+            "max": 10,
+            "start": 4,
+            "step": 1
+          },
+          "series": [
+            {
+              "name": "Shared brand",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  20
+                ]
+              ],
+              "hi": true
+            },
+            {
+              "name": "Old way",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  8
+                ]
+              ]
+            }
+          ],
+          "say": "At {x}: shared saves {a} hours against {b}.",
+          "source": "Halcyon Works survey",
+          "notes": "Drag the slider to see the saving."
+        }
+      ]
+    },
+    {
+      "title": "Next steps",
+      "short": "Next",
+      "speaker": "Idris Bell",
+      "slides": [
+        {
+          "id": "quiz",
+          "type": "quiz",
+          "question": "What makes a deck look like ours?",
+          "options": [
+            "The colour",
+            "The logo",
+            "The footer",
+            "All three"
+          ],
+          "answer": 3,
+          "seconds": 15,
+          "why": "Colour, logo and footer travel together.",
+          "notes": "Wait for hands before revealing."
+        },
+        {
+          "id": "picture",
+          "type": "picture",
+          "title": "One shared picture",
+          "art": "block",
+          "say": "Every deck carries the same mark.",
+          "notes": "A simple placeholder drawing."
+        },
+        {
+          "id": "vote",
+          "type": "vote",
+          "title": "Which slide is most useful?",
+          "options": [
+            "Cover",
+            "Chart",
+            "Thanks"
+          ],
+          "example": [
+            6,
+            8,
+            4
+          ],
+          "verdict": "The middle one wins.",
+          "notes": "Count hands or use the example."
+        },
+        {
+          "id": "steps",
+          "type": "steps",
+          "title": "How to adopt it",
+          "items": [
+            {
+              "when": "1",
+              "head": "Pick a colour",
+              "text": "Set accent once in brand.json."
+            },
+            {
+              "when": "2",
+              "head": "Add a logo",
+              "text": "Use a clear file for light and dark grounds."
+            },
+            {
+              "when": "3",
+              "head": "Write a footer",
+              "text": "Keep it to one short line."
+            }
+          ],
+          "source": "Halcyon Works guide",
+          "notes": "Walk through the three steps."
+        },
+        {
+          "id": "table",
+          "type": "table",
+          "title": "Where the work happens",
+          "columns": [
+            "Place",
+            "Before",
+            "After",
+            "Saved"
+          ],
+          "rows": [
+            [
+              "Design",
+              "180",
+              "150",
+              "30"
+            ],
+            [
+              "Build",
+              "240",
+              "228",
+              "12"
+            ],
+            [
+              "Review",
+              "60",
+              "51",
+              "9"
+            ]
+          ],
+          "hi": {
+            "column": 3
+          },
+          "source": "Halcyon Works survey",
+          "notes": "Read the saved column."
+        },
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "One shared file keeps every talk the same.",
+          "who": "Nora Vale",
+          "role": "Design lead",
+          "image": "images/scene.svg",
+          "image_alt": "A simple invented scene",
+          "source": "Halcyon Works",
+          "notes": "Pause after the quote."
+        },
+        {
+          "id": "break",
+          "type": "break",
+          "title": "Tea break",
+          "minutes": 5,
+          "text": "Stretch, refill your cup, and come back when the clock ends.",
+          "notes": "Press once to start the timer."
+        },
+        {
+          "id": "code",
+          "type": "code",
+          "title": "One shared brand change",
+          "language": "python",
+          "lines": [
+            2
+          ],
+          "code": "def apply_brand(deck, brand):\n    deck['brand'] = brand\n    return deck",
+          "source": "Halcyon Works guide",
+          "notes": "The highlighted line does the work."
+        },
+        {
+          "id": "callouts",
+          "type": "callouts",
+          "title": "Four parts of the mark",
+          "image": "images/scene.svg",
+          "image_alt": "A simple invented scene",
+          "items": [
+            {
+              "x": 24,
+              "y": 30,
+              "text": "The square holds the letter."
+            },
+            {
+              "x": 70,
+              "y": 26,
+              "text": "The wordmark stays whole."
+            },
+            {
+              "x": 34,
+              "y": 72,
+              "text": "One colour sets the tone."
+            },
+            {
+              "x": 78,
+              "y": 70,
+              "text": "A short footer names the event."
+            }
+          ],
+          "notes": "Point to each mark."
+        },
+        {
+          "id": "custom",
+          "type": "custom",
+          "title": "A short custom part",
+          "html": "<p class=\"note\">One custom line of text.</p>",
+          "source": "Halcyon Works guide",
+          "notes": "A small custom block."
+        },
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Thank you",
+          "text": "Questions are welcome.",
+          "notes": "Invite questions."
+        }
+      ]
+    }
+  ],
+  "backup": [
+    {
+      "id": "backup",
+      "type": "statement",
+      "text": "Backup slide.",
+      "source": "Halcyon Works",
+      "notes": "Use if someone asks for more detail."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+/* Vote labels, the editable count field, the winner mark and percentage placement.
+   Styles set the colours: .bar b sits beside the fill, .bar b.on-fill on it. */
+
+#stage .t-vote [hidden] {
+  display: none !important;
+}
+
+#stage .t-vote.ex::after {
+  content: none !important;
+}
+
+#stage .t-vote.rev .tal {
+  display: none !important;
+}
+
+#stage .t-vote .vo {
+  position: relative;
+  min-height: 0;
+}
+
+/* The status line (Example votes, Tie, No votes counted) sits inside the verdict,
+   so it never lies on the source line. */
+#stage .t-vote .verdict {
+  flex-wrap: wrap;
+  align-content: center;
+}
+
+#stage .t-vote .verdict .vnote {
+  position: static;
+  inset: auto;
+  display: block;
+  flex: 0 0 100%;
+  justify-content: flex-start;
+  margin: 0 0 6px;
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.vnote span:empty {
+  display: none;
+}
+
+/* One neutral mark for the winner in every style: a word, not a tick or a star.
+   It sits in the option card after the heading, so styles can place it. */
+#stage .t-vote .vwin {
+  display: none;
+  position: relative;
+  z-index: 3;
+  align-self: flex-start;
+  justify-self: start;
+  margin-block: 8px 0;
+  padding: 2px 12px 3px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: inherit;
+  background: var(--bg, transparent);
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+#stage .t-vote.rev .vo.win .vwin {
+  display: inline-flex;
+}
+
+/* No votes: no empty bars, no dashes, just the sentence. */
+#stage .t-vote.novotes .vo .bar {
+  display: none !important;
+}
+
+.tal .cnt {
+  display: inline-block;
+  min-width: 2ch;
+  padding: 0 .15em;
+  border-bottom: 2px solid var(--line, currentColor);
+  text-align: center;
+  cursor: text;
+  white-space: nowrap;
+}
+
+.tal .cnt:focus {
+  border-bottom-color: var(--ink);
+}

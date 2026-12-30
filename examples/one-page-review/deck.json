@@ -1,0 +1,145 @@
+{
+ "title": "Our weekly review\nfits on one page",
+ "subtitle": "One page, one owner per line, and a decision before Friday",
+ "event": "Operations team day",
+ "names": [
+  "Nora Whitfield",
+  "Elias Brandt"
+ ],
+ "style": "editorial",
+ "lang": "en",
+ "minutes": 8,
+ "notes_style": "cues",
+ "sections": [
+  {
+   "title": "The review",
+   "speaker": "Nora Whitfield",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "right": "Eight minutes",
+     "notes": "Welcome. We cut our weekly review from eighty minutes to thirty by putting it on one page. Today I show how, and what it gave back."
+    },
+    {
+     "id": "table",
+     "type": "table",
+     "title": "The old review cost {{total_before}} minutes; now it takes {{total_now}}",
+     "columns": [
+      "Part of the review",
+      "Before",
+      "Now",
+      "Given back"
+     ],
+     "rows": [
+      [
+       "Status reports",
+       "{{status_before}}",
+       "{{status_now}}",
+       "{{status_saved}}"
+      ],
+      [
+       "Blockers and issues",
+       "{{issues_before}}",
+       "{{issues_now}}",
+       "{{issues_saved}}"
+      ],
+      [
+       "Decisions",
+       "{{decisions_before}}",
+       "{{decisions_now}}",
+       "{{decisions_saved}}"
+      ],
+      [
+       "Total",
+       "{{total_before}}",
+       "{{total_now}}",
+       "{{total_saved}}"
+      ]
+     ],
+     "hi": {
+      "column": 3
+     },
+     "source": "Team log, invented sample data",
+     "notes": "Point at the last column. Status reports gave back the most, and the whole review gave back fifty minutes every week."
+    },
+    {
+     "id": "quote",
+     "type": "quote",
+     "text": "I stopped bringing a status deck. The page told me what changed before I walked in.",
+     "who": "Priya Raman",
+     "role": "Support lead",
+     "notes": "Priya said this in the third week. Read it slowly and let it land."
+    },
+    {
+     "id": "callouts",
+     "type": "callouts",
+     "title": "The page has three parts",
+     "image": "images/page.png",
+     "image_alt": "A flat drawing of a single page with three coloured sections: top, middle and bottom",
+     "items": [
+      {
+       "x": 50,
+       "y": 25,
+       "text": "What changed since last week"
+      },
+      {
+       "x": 50,
+       "y": 55,
+       "text": "What we decide in this meeting"
+      },
+      {
+       "x": 50,
+       "y": 84,
+       "text": "Who does what, by when"
+      }
+     ],
+     "notes": "Point at each part in order. Every line has one owner and one date."
+    },
+    {
+     "id": "code",
+     "type": "code",
+     "title": "The same rows calculate the total",
+     "language": "python",
+     "lines": [
+      4,
+      5
+     ],
+     "code": "def given_back(rows):\n    before = sum(r[\"before\"] for r in rows)\n    now = sum(r[\"now\"] for r in rows)\n    saved = before - now\n    assert saved == sum(r[\"given_back\"] for r in rows)\n    return saved\n\nprint(given_back(rows))",
+     "notes": "The assert catches any row where the saved column does not agree with before minus now."
+    },
+    {
+     "id": "break",
+     "type": "break",
+     "title": "Three minutes: write your own one page",
+     "minutes": 3,
+     "text": "Write three lines: what changed, what to decide, who owns what by when.",
+     "notes": "Start the timer and let everyone write. Do not fill the silence."
+    },
+    {
+     "id": "picture",
+     "type": "picture",
+     "title": "The page was on the wall before we met",
+     "image": "images/wall.png",
+     "image_alt": "A flat drawing of the one-page review pinned to a whiteboard on a wall, with a clock beside it and two mugs below",
+     "image_fit": "contain",
+     "say": "Everyone read it on the way in.",
+     "notes": "This is the wall outside our room. Nobody opens a laptop to find out what changed."
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Name an owner for every line by Friday",
+     "text": "One month. One page. One owner per line.",
+     "notes": "Ask for the decision: one owner per open line by Friday. Then thank the room."
+    }
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Do people still bring laptops?",
+   "a": "Only to look up a number someone asks about. The page does the rest."
+  }
+ ]
+}

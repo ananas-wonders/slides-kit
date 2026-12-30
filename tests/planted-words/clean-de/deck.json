@@ -1,0 +1,79 @@
+{
+  "title": "Ein langer deutscher Titel über Zahlen, die auf den ersten Blick falsch wirken, aber völlig richtig sind",
+  "subtitle": "Kurze Übersicht",
+  "event": "Teamtag 2026",
+  "names": [
+    "Anna Müller"
+  ],
+  "style": "bureau",
+  "lang": "de",
+  "locale": "de-DE",
+  "notes_style": "cues",
+  "brand": {
+    "footer": "Werkstatt Nord"
+  },
+  "sections": [
+    {
+      "title": "Überblick",
+      "speaker": "Anna Müller",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Willkommen zu unserem kurzen Teamtag heute."
+        },
+        {
+          "id": "money",
+          "type": "statement",
+          "text": "Wir brauchen {{need}} Euro.",
+          "notes": "Das sind 9.000 Euro im Jahr 2026. Am 3. Oktober 2026 treffen wir uns um 14.30 Uhr in der Hauptstraße 12. Drei Gründe, zwölf Monate. Version 2.1.0."
+        },
+        {
+          "id": "table",
+          "type": "table",
+          "title": "Kosten",
+          "columns": [
+            "Team",
+            "Betrag"
+          ],
+          "rows": [
+            [
+              "A",
+              "{{need}}"
+            ]
+          ],
+          "source": "Liste",
+          "notes": "Eine Zeile genügt hier."
+        },
+        {
+          "id": "quote",
+          "type": "quote",
+          "text": "Weniger ist mehr.",
+          "who": "Mies van der Rohe",
+          "role": "Architekt",
+          "notes": "Lesen Sie das Zitat langsam."
+        },
+        {
+          "id": "break",
+          "type": "break",
+          "title": "Pause",
+          "minutes": 5,
+          "text": "Kurz durchatmen.",
+          "notes": "Fünf Minuten Pause für alle."
+        }
+      ]
+    },
+    {
+      "title": "Schluss",
+      "speaker": " Anna Müller ",
+      "slides": [
+        {
+          "id": "thanks",
+          "type": "thanks",
+          "title": "Danke",
+          "notes": "Vielen Dank für Ihre Aufmerksamkeit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "file": "outfit-latin-wght-normal.woff2",
+  "family": "Outfit",
+  "weight": "100 900",
+  "ext": "outfit-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "figtree-latin-wght-normal.woff2",
+  "family": "Figtree",
+  "weight": "300 900",
+  "ext": "figtree-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "noto-sans-mono-regular.woff2",
+  "family": "Noto Sans Mono",
+  "weight": "400"
+ }
+]

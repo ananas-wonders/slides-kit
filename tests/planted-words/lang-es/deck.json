@@ -1,0 +1,50 @@
+{
+  "title": "Reunión de equipo",
+  "event": "Día 2026",
+  "names": [
+    "Su nombre"
+  ],
+  "style": "bureau",
+  "lang": "es",
+  "locale": "es-ES",
+  "notes_style": "cues",
+  "sections": [
+    {
+      "title": "Texto aquí",
+      "speaker": "Lucía García",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Hola a todos, gracias por venir hoy."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "Espera",
+          "data": [
+            {
+              "label": "A",
+              "value": "{{wait}}",
+              "show": "94 %"
+            }
+          ],
+          "source": "Encuesta",
+          "notes": "La espera bajó a 4,4 minutos."
+        },
+        {
+          "id": "spanishwrong",
+          "type": "statement",
+          "text": "Cuesta 8.000 euros al año.",
+          "notes": "Son 8.000 euros cada año."
+        },
+        {
+          "id": "budget",
+          "type": "statement",
+          "text": "Necesitamos {{need}}.",
+          "notes": "Nueve mil euros bastan."
+        }
+      ]
+    }
+  ]
+}

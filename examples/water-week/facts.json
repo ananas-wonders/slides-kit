@@ -1,0 +1,52 @@
+{
+ "leak": {
+  "value": 31,
+  "show": "31%",
+  "source": "Invented for this sample",
+  "date": "Week 48",
+  "status": "sample"
+ },
+ "before": {
+  "value": 412,
+  "show": "412",
+  "source": "Invented for this sample",
+  "date": "Week 40",
+  "status": "sample"
+ },
+ "after": {
+  "value": 284,
+  "show": "284",
+  "source": "Invented for this sample",
+  "date": "Week 48",
+  "status": "sample"
+ },
+ "litres": {
+  "value": 128,
+  "show": "128",
+  "source": "{{before}} minus {{after}}",
+  "date": "Week 48",
+  "status": "sample",
+  "calc": "{{valve}} + {{timer}} + {{taps}}"
+ },
+ "valve": {
+  "value": 71,
+  "show": "71",
+  "source": "Invented readings for this sample deck",
+  "date": "Week 48",
+  "status": "sample"
+ },
+ "timer": {
+  "value": 39,
+  "show": "39",
+  "source": "Invented readings for this sample deck",
+  "date": "Week 48",
+  "status": "sample"
+ },
+ "taps": {
+  "value": 18,
+  "show": "18",
+  "source": "Invented readings for this sample deck",
+  "date": "Week 48",
+  "status": "sample"
+ }
+}

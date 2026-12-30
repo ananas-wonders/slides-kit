@@ -1,0 +1,37 @@
+/* Motion for revealed parts and chart marks; styles set --t (time) and --e (curve).
+   An element with class fx appears at its step (data-s) and is silent until then. */
+.fx {
+  opacity: 0;
+  transition: opacity var(--t, .5s) ease var(--d, 0s),
+    transform var(--t, .6s) var(--e, cubic-bezier(.2, .8, .2, 1)) var(--d, 0s);
+}
+/* hidden only while its slide is on, so a hidden slide never inherits a visible child */
+.slide.on .fx { visibility: hidden; }
+.slide.on .fx.in { opacity: var(--o, 1); visibility: visible; transform: none; }
+.dr {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.4s cubic-bezier(.4, .1, .2, 1) var(--d, 0s);
+}
+.in .dr, .in.dr { stroke-dashoffset: 0; }
+.gy {
+  transform: scaleY(0);
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  transition: transform .8s cubic-bezier(.2, .8, .2, 1) var(--d, 0s);
+}
+.gx {
+  transform: scaleX(0);
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  transition: transform .8s cubic-bezier(.2, .8, .2, 1) var(--d, 0s);
+}
+/* a growing bar starts at the inline edge: left in LTR, right in RTL */
+html[dir="rtl"] .gx { transform-origin: 100% 50%; }
+.in .gy, .in .gx { transform: none; }
+.la { opacity: 0; transition: opacity .5s ease calc(var(--d, 0s) + .5s); }
+.in .la { opacity: 1; }
+.still, .still * { transition: none !important; animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

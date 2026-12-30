@@ -1,0 +1,130 @@
+/* Stage brand rules: brand tokens, the logo strip, and the cover/thanks band
+   when the logo is beside the words. */
+
+#stage.style-stage {
+  --brand-btn: var(--brand-btn-stage, var(--brand, var(--hi)));
+  --brand-btn-ink: var(--brand-btn-ink-stage, var(--brand-on, var(--onhi, #FFFFFF)));
+}
+
+#stage.style-stage .slide.g0 {
+  --hi: var(--ink);
+  --hit: var(--ink);
+  --onhi: var(--bg);
+  --bar: color-mix(in srgb, var(--ink) 75%, var(--bg));
+  --c1: #062B33;
+  --ct1: #062B33;
+  --c2: #2E1F14;
+  --ct2: #2E1F14;
+  --c3: #1A1B5C;
+  --ct3: #1A1B5C;
+  --c4: #4B0B42;
+  --ct4: #4B0B42;
+}
+
+#stage.style-stage .slide.g0[data-tone="dark"] {
+  --hi: var(--ink);
+  --hit: var(--ink);
+  --onhi: var(--bg);
+  --bar: color-mix(in srgb, var(--ink) 75%, var(--bg));
+  --c1: #A6E3A1;
+  --ct1: #E2FFE0;
+  --c2: #E0C9AE;
+  --ct2: #FFF5DF;
+  --c3: #8FA4FF;
+  --ct3: #EEF6FF;
+  --c4: #F09AE0;
+  --ct4: #FFF0F6;
+}
+
+#stage.style-stage .brand-logo-hero {
+  inset-inline-start: 112px;
+  bottom: 112px;
+  height: 112px;
+  max-width: 420px;
+}
+
+/* A light logo on a dark brand ground sits on an ink plate so its own colours stay apart. */
+#stage.style-stage .slide.g0.brand-on-dark .brand-logo-hero:not(.brand-plate) {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #0B0A09;
+}
+#stage.style-stage .slide.g0.brand-on-dark .brand-logo-mini:not(.brand-plate) {
+  padding: 4px 6px;
+  border-radius: 7px;
+  background: #0B0A09;
+}
+
+/* With the logo on the cover, the title gives up height so the message and
+   names keep a real size in the band beside the logo. */
+#stage.style-stage .t-cover:has(.brand-logo-hero) .sub,
+#stage.style-stage .t-thanks:has(.brand-logo-hero) .sub {
+  inset-inline-start: 600px;
+  inset-inline-end: 80px;
+  width: auto;
+  top: 640px;
+  bottom: auto;
+  font-size: 46px;
+  line-height: 1.2;
+}
+
+#stage.style-stage .t-cover:has(.brand-logo-hero) .names,
+#stage.style-stage .t-thanks:has(.brand-logo-hero) .names {
+  inset-inline-start: 600px;
+  inset-inline-end: 80px;
+  bottom: 124px;
+  width: auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 8px 32px;
+  text-align: start;
+  font-size: 34px;
+  line-height: 1.25;
+}
+
+#stage.style-stage .t-cover:has(.brand-logo-hero) .names.many,
+#stage.style-stage .t-thanks:has(.brand-logo-hero) .names.many {
+  font-size: 34px !important;
+}
+
+#stage.style-stage .t-cover:has(.brand-logo-hero) .top,
+#stage.style-stage .t-thanks:has(.brand-logo-hero) .top {
+  inset-inline-start: 600px;
+  bottom: 44px;
+}
+
+/* footer strip: the logo grows to the height the strip allows */
+#stage.style-stage .brand-corner {
+  inset-inline: 80px;
+  bottom: 8px;
+  max-width: none;
+}
+
+#stage.style-stage .brand-logo-mini {
+  height: 40px;
+  max-width: 300px;
+}
+
+#stage.style-stage .t-section .brand-corner {
+  inset-inline-start: auto;
+  inset-inline-end: 80px;
+  bottom: 36px;
+  top: auto;
+}
+
+/* Edit panel sits on the brand ground; washes would lower contrast. */
+#stage.style-stage #panel .jump-num {
+  opacity: 1;
+}
+#stage.style-stage #panel .clicker,
+#stage.style-stage #panel .edit-text,
+#stage.style-stage #panel .edit-fact-input,
+#stage.style-stage #panel .edit-fact-editor,
+#stage.style-stage #panel .edit-status,
+#stage.style-stage #panel .edit-warning,
+#stage.style-stage #panel .key-row.on,
+#stage.style-stage #panel .jump-row:hover {
+  background: transparent;
+}

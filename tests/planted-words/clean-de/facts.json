@@ -1,0 +1,8 @@
+{
+  "need": {
+    "value": 9000,
+    "source": "Testquelle",
+    "status": "checked",
+    "show": "9.000 €"
+  }
+}

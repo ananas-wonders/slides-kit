@@ -1,0 +1,218 @@
+{
+ "title": "Less",
+ "names": [
+  "Ana Ruiz"
+ ],
+ "style": "bureau",
+ "lang": "en",
+ "locale": "en-US",
+ "minutes": 5,
+ "notes_style": "cues",
+ "sections": [
+  {
+   "title": "One",
+   "slides": [
+    {
+     "id": "b-cover",
+     "type": "cover",
+     "title": "Less",
+     "notes": "Open quietly."
+    },
+    {
+     "id": "b-section",
+     "type": "section",
+     "title": "A",
+     "notes": "Pause."
+    },
+    {
+     "id": "b-statement",
+     "type": "statement",
+     "text": "Stop leaks.",
+     "notes": "One short line."
+    },
+    {
+     "id": "b-points",
+     "type": "points",
+     "title": "Plan",
+     "items": [
+      {
+       "head": "Stop"
+      },
+      {
+       "head": "Fix"
+      }
+     ],
+     "notes": "Two choices only."
+    },
+    {
+     "id": "b-number",
+     "type": "number",
+     "number": "3",
+     "notes": "One small number."
+    },
+    {
+     "id": "b-compare",
+     "type": "compare",
+     "title": "Now",
+     "a": {
+      "head": "Old",
+      "value": "9"
+     },
+     "b": {
+      "head": "New",
+      "value": "1"
+     },
+     "notes": "Old and new."
+    },
+    {
+     "id": "b-chart",
+     "type": "chart",
+     "title": "Bars",
+     "data": [
+      {
+       "label": "A",
+       "value": 1
+      }
+     ],
+     "notes": "One single bar."
+    },
+    {
+     "id": "b-explore",
+     "type": "explore",
+     "title": "Slide",
+     "x": {
+      "min": 0,
+      "max": 1
+     },
+     "series": [
+      {
+       "name": "A",
+       "expr": "x"
+      }
+     ],
+     "say": "x {x} a {a}",
+     "notes": "Drag the handle."
+    },
+    {
+     "id": "b-quiz",
+     "type": "quiz",
+     "question": "Which?",
+     "options": [
+      "A",
+      "B"
+     ],
+     "answer": 0,
+     "why": "A.",
+     "seconds": 0,
+     "notes": "Wait for the answer."
+    },
+    {
+     "id": "b-vote",
+     "type": "vote",
+     "title": "Pick",
+     "options": [
+      "A",
+      "B"
+     ],
+     "verdict": "A.",
+     "notes": "Take two hands."
+    }
+   ]
+  },
+  {
+   "title": "Two",
+   "slides": [
+    {
+     "id": "b-steps",
+     "type": "steps",
+     "title": "Do",
+     "items": [
+      {
+       "head": "One"
+      },
+      {
+       "head": "Two"
+      }
+     ],
+     "notes": "Two short steps."
+    },
+    {
+     "id": "b-picture",
+     "type": "picture",
+     "title": "See",
+     "image": "images/wide.png",
+     "image_alt": "A row of market stalls opens onto a quiet street.",
+     "notes": "Show the wide picture."
+    },
+    {
+     "id": "b-table",
+     "type": "table",
+     "title": "Table",
+     "columns": [
+      "A"
+     ],
+     "rows": [
+      [
+       "1"
+      ]
+     ],
+     "notes": "One cell only."
+    },
+    {
+     "id": "b-quote",
+     "type": "quote",
+     "text": "Hi.",
+     "who": "A.",
+     "notes": "One short quote."
+    },
+    {
+     "id": "b-break",
+     "type": "break",
+     "minutes": 5,
+     "text": "Rest.",
+     "notes": "Start the break timer."
+    },
+    {
+     "id": "b-code",
+     "type": "code",
+     "code": "x=1",
+     "notes": "One line of code."
+    },
+    {
+     "id": "b-callouts",
+     "type": "callouts",
+     "image": "images/callouts.png",
+     "image_alt": "A wayfinding board for an old town with six marked places.",
+     "items": [
+      {
+       "x": 50,
+       "y": 50,
+       "text": "A"
+      }
+     ],
+     "notes": "Point to the middle."
+    },
+    {
+     "id": "b-custom",
+     "type": "custom",
+     "html": "<p>A</p>",
+     "notes": "A custom box."
+    },
+    {
+     "id": "b-thanks",
+     "type": "thanks",
+     "notes": "End the talk."
+    }
+   ]
+  }
+ ],
+ "dir": "ltr",
+ "backup": [
+  {
+   "id": "b-backup",
+   "type": "statement",
+   "text": "Backup.",
+   "notes": "Only if asked."
+  }
+ ]
+}

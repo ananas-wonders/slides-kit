@@ -1,0 +1,37 @@
+/* Portrait hint for a phone or tablet held upright. Everything else in input is shared blocks. */
+#turn-hint {
+  display: none;
+  position: fixed;
+  inset-inline: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 50;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  background: #111;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  font: 600 17px/1.35 system-ui, sans-serif;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+#turn-hint button {
+  flex: none;
+  min-height: 44px;
+  padding: 8px 16px;
+  font: inherit;
+  background: #fff;
+  color: #111;
+  border: 0;
+  border-radius: 8px;
+}
+@media (orientation: portrait) and (max-width: 900px) {
+  #turn-hint { display: flex; }
+}
+@media print {
+  #turn-hint { display: none !important; }
+}
+
+/* Not on the shared reading page: that copy scrolls as a column. */
+body.reading #turn-hint { display: none !important; }

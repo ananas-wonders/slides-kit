@@ -1,0 +1,80 @@
+{
+ "status_before": {
+  "value": 32,
+  "show": "32",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "status_now": {
+  "value": 10,
+  "show": "10",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "status_saved": {
+  "value": 22,
+  "show": "22",
+  "calc": "{{status_before}} - {{status_now}}",
+  "source": "Before minus now",
+  "status": "sample"
+ },
+ "issues_before": {
+  "value": 28,
+  "show": "28",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "issues_now": {
+  "value": 12,
+  "show": "12",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "issues_saved": {
+  "value": 16,
+  "show": "16",
+  "calc": "{{issues_before}} - {{issues_now}}",
+  "source": "Before minus now",
+  "status": "sample"
+ },
+ "decisions_before": {
+  "value": 20,
+  "show": "20",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "decisions_now": {
+  "value": 8,
+  "show": "8",
+  "source": "Team log, invented sample data",
+  "status": "sample"
+ },
+ "decisions_saved": {
+  "value": 12,
+  "show": "12",
+  "calc": "{{decisions_before}} - {{decisions_now}}",
+  "source": "Before minus now",
+  "status": "sample"
+ },
+ "total_before": {
+  "value": 80,
+  "show": "80",
+  "calc": "{{status_before}} + {{issues_before}} + {{decisions_before}}",
+  "source": "Sum of the parts",
+  "status": "sample"
+ },
+ "total_now": {
+  "value": 30,
+  "show": "30",
+  "calc": "{{status_now}} + {{issues_now}} + {{decisions_now}}",
+  "source": "Sum of the parts",
+  "status": "sample"
+ },
+ "total_saved": {
+  "value": 50,
+  "show": "50",
+  "calc": "{{total_before}} - {{total_now}}",
+  "source": "Total before minus total now",
+  "status": "sample"
+ }
+}

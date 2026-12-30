@@ -1,0 +1,49 @@
+/* Night Line: hero top-left, the strip above the timeline, and the footer band (--foot). */
+
+#stage.style-night-line {
+  --hi: var(--brand-lit-night-line, var(--brand-lit, #FFC845));
+  --hit: var(--brand-lit-night-line, var(--brand-lit, #FFC845));
+  --brand-btn: var(--brand-btn-night-line, var(--brand, var(--hi)));
+  --brand-btn-ink: var(--brand-btn-ink-night-line, var(--brand-on, var(--onhi, #FFFFFF)));
+}
+
+#stage.style-night-line .brand-logo-hero {
+  inset-inline-start: 112px;
+  top: 112px;
+  height: 112px;
+  max-width: 420px;
+}
+
+#stage.style-night-line .brand-logo-mini {
+  height: 40px;
+}
+
+#stage.style-night-line .t-cover:has(.brand-logo-hero) .top,
+#stage.style-night-line .t-thanks:has(.brand-logo-hero) .top {
+  top: 340px;
+  font-size: 26px;
+}
+
+#stage.style-night-line .t-cover:has(.brand-logo-hero) h1,
+#stage.style-night-line .t-thanks:has(.brand-logo-hero) h1 {
+  top: 400px;
+  max-height: 290px;
+}
+
+#stage.style-night-line .t-cover:has(.brand-logo-hero) .sub,
+#stage.style-night-line .t-thanks:has(.brand-logo-hero) .sub {
+  top: 720px;
+}
+
+#stage.style-night-line .brand-corner {
+  inset-inline: 104px;
+  bottom: 14px;
+  max-width: none;
+}
+
+#stage.style-night-line .t-section .brand-corner {
+  inset-inline-start: auto;
+  inset-inline-end: 104px;
+  bottom: 112px;
+  top: auto;
+}

@@ -1,0 +1,493 @@
+{
+ "title": "Planted numbers",
+ "style": "bureau",
+ "lang": "en",
+ "sections": [
+  {
+   "title": "Plants",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "notes": "Welcome to the planted numbers deck."
+    },
+    {
+     "id": "p01",
+     "type": "statement",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "text": "Sharing cuts the wait by 71%."
+    },
+    {
+     "id": "p02",
+     "type": "statement",
+     "notes": "Say the delay was eight point four.",
+     "source": "Invented data",
+     "text": "The delay is 8.4 minutes."
+    },
+    {
+     "id": "p03",
+     "type": "statement",
+     "notes": "We saved 17 minutes in the trial.",
+     "source": "Invented data",
+     "text": "We saved {{saved}} minutes."
+    },
+    {
+     "id": "p04",
+     "type": "statement",
+     "notes": "A study covered the shops.",
+     "source": "Study of 29 shops",
+     "text": "We saved {{saved}} minutes."
+    },
+    {
+     "id": "p05",
+     "type": "compare",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Before and after",
+     "a": {
+      "head": "Before",
+      "value": "21",
+      "unit": "min",
+      "text": "Old wait"
+     },
+     "b": {
+      "head": "After",
+      "value": "{{wait1}}",
+      "unit": "min",
+      "text": "New wait"
+     },
+     "verdict": "Much faster."
+    },
+    {
+     "id": "p06",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Bars with unknown value",
+     "data": [
+      {
+       "label": "A",
+       "value": 33
+      },
+      {
+       "label": "B",
+       "value": 27
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p07",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Bar label disagrees",
+     "data": [
+      {
+       "label": "A",
+       "value": 27,
+       "show": "28"
+      }
+     ],
+     "lint_ok": [
+      "28"
+     ]
+    },
+    {
+     "id": "p08",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Stacked total disagrees",
+     "stack": true,
+     "keys": [
+      "A",
+      "B"
+     ],
+     "data": [
+      {
+       "label": "Row",
+       "values": [
+        10,
+        20
+       ],
+       "show": "99"
+      }
+     ],
+     "lint_ok": [
+      "10",
+      "20",
+      "99"
+     ]
+    },
+    {
+     "id": "p09",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Small bar value",
+     "data": [
+      {
+       "label": "A",
+       "value": 11
+      },
+      {
+       "label": "B",
+       "value": 27
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p10",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Line point unknown",
+     "series": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         13
+        ],
+        [
+         2,
+         27
+        ]
+       ]
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p11",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Small line point",
+     "series": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         5
+        ],
+        [
+         2,
+         27
+        ]
+       ]
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p12",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Target unknown",
+     "target": {
+      "value": 31
+     },
+     "data": [
+      {
+       "label": "A",
+       "value": 27
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p13",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Target label mismatch",
+     "target": {
+      "value": "{{wait}}",
+      "label": "Goal 60"
+     },
+     "series": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         27
+        ],
+        [
+         2,
+         "{{wait}}"
+        ]
+       ]
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p14",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Year labels wrong",
+     "xlabels": [
+      [
+       2020,
+       "2021"
+      ],
+      [
+       2024,
+       "2023"
+      ]
+     ],
+     "series": [
+      {
+       "name": "A",
+       "points": [
+        [
+         2020,
+         "{{wait}}"
+        ],
+        [
+         2024,
+         "{{wait}}"
+        ]
+       ]
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p15",
+     "type": "chart",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Max below data",
+     "max": 20,
+     "series": [
+      {
+       "name": "A",
+       "points": [
+        [
+         1,
+         "{{wait}}"
+        ],
+        [
+         2,
+         "{{wait}}"
+        ]
+       ]
+      }
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p16",
+     "type": "explore",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Formula literal",
+     "caption": "Value",
+     "x": {
+      "label": "X",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "end": 10,
+      "step": 1
+     },
+     "series": [
+      {
+       "name": "L",
+       "expr": "31*x"
+      }
+     ],
+     "say": "At {x} it is {a}.",
+     "lint_ok": []
+    },
+    {
+     "id": "p17",
+     "type": "explore",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Say literal",
+     "caption": "Value",
+     "x": {
+      "label": "X",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "end": 10,
+      "step": 1
+     },
+     "series": [
+      {
+       "name": "L",
+       "expr": "x"
+      }
+     ],
+     "say": "At {x} we get 999.",
+     "lint_ok": []
+    },
+    {
+     "id": "p18",
+     "type": "explore",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Small formula literal",
+     "caption": "Value",
+     "x": {
+      "label": "X",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "end": 10,
+      "step": 1
+     },
+     "series": [
+      {
+       "name": "L",
+       "expr": "5*x"
+      }
+     ],
+     "say": "At {x} it is {a}.",
+     "lint_ok": []
+    },
+    {
+     "id": "p19",
+     "type": "explore",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Expected {{wait}} minutes",
+     "caption": "Value",
+     "x": {
+      "label": "X",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "end": 10,
+      "step": 1
+     },
+     "series": [
+      {
+       "name": "L",
+       "expr": "{{wait}}*2"
+      }
+     ],
+     "say": "At {x} it is {a}.",
+     "lint_ok": []
+    },
+    {
+     "id": "p20",
+     "type": "table",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Table wrong text",
+     "columns": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "A",
+       "31"
+      ],
+      [
+       "B",
+       "ok"
+      ]
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p21",
+     "type": "table",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Table small number",
+     "columns": [
+      "Value"
+     ],
+     "rows": [
+      [
+       5
+      ]
+     ],
+     "lint_ok": []
+    },
+    {
+     "id": "p22",
+     "type": "number",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "title": "Number wrong",
+     "number": "32",
+     "unit": "",
+     "text": "shown here",
+     "lint_ok": []
+    },
+    {
+     "id": "p23",
+     "type": "statement",
+     "notes": "Say the figure from the fact.",
+     "source": "Invented data",
+     "text": "The figure is {{badshow}}."
+    },
+    {
+     "id": "p24",
+     "type": "statement",
+     "notes": "Say the budget from the fact.",
+     "source": "Invented data",
+     "text": "The budget is {{badcalc}}."
+    },
+    {
+     "id": "p25",
+     "type": "statement",
+     "notes": "Say the unchecked count.",
+     "source": "Invented data",
+     "text": "We counted {{uncheckedf}}."
+    },
+    {
+     "id": "p26",
+     "type": "statement",
+     "notes": "Say the conflict count.",
+     "source": "Invented data",
+     "text": "We counted {{conflictf}}."
+    },
+    {
+     "id": "p27",
+     "type": "statement",
+     "notes": "Say the example count.",
+     "source": "Invented data",
+     "text": "The example shows {{samplef}} people."
+    },
+    {
+     "id": "p28",
+     "type": "statement",
+     "notes": "Say the count without source.",
+     "source": "Invented data",
+     "text": "We counted {{nosource}}."
+    },
+    {
+     "id": "p29",
+     "type": "statement",
+     "notes": "Say the unknown count.",
+     "source": "Invented data",
+     "text": "We counted {{ghost}}."
+    },
+    {
+     "id": "p30",
+     "type": "statement",
+     "notes": "These are the notes for the slide.",
+     "source": "Invented data",
+     "text": "We saved twenty-nine minutes."
+    }
+   ]
+  }
+ ]
+}

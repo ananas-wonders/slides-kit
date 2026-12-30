@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "slides-kit facts.json",
+  "description": "Facts used by a slides-kit deck. Keys starting x_ are private.",
+  "type": "object",
+  "propertyNames": {
+    "pattern": "^[A-Za-z0-9_-]+$"
+  },
+  "patternProperties": {
+    "^x_": {}
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "value": {
+        "type": [
+          "number",
+          "string"
+        ]
+      },
+      "show": {
+        "type": [
+          "number",
+          "string"
+        ]
+      },
+      "claim": {
+        "type": "string"
+      },
+      "source": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string"
+      },
+      "date": {
+        "type": "string"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "checked",
+          "given",
+          "unchecked",
+          "conflict",
+          "sample",
+          "background"
+        ]
+      },
+      "calc": {
+        "type": "string"
+      }
+    },
+    "patternProperties": {
+      "^x_": {}
+    },
+    "additionalProperties": false,
+    "anyOf": [
+      {
+        "required": [
+          "value"
+        ]
+      },
+      {
+        "required": [
+          "show"
+        ]
+      }
+    ]
+  }
+}

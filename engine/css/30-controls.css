@@ -1,0 +1,86 @@
+/* Controls shared by every style: explore slider and plain buttons inside custom slides. */
+.sl {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.sl .trk { position: relative; flex: 1; height: 8px; background: var(--line); }
+.sl .hit { position: absolute; inset: -36px -20px; cursor: grab; }
+.sl .fil { position: absolute; inset-block: 0; inset-inline-start: 0; background: var(--ink); }
+.sl .knb {
+  position: absolute;
+  top: 50%;
+  width: 64px;
+  height: 64px;
+  margin-block-start: -32px;
+  margin-inline-start: -32px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ink);
+  padding: 0;
+  touch-action: none;
+}
+.sl .lab { white-space: nowrap; }
+.cus button {
+  background: transparent;
+  border: 5px solid currentColor;
+  border-radius: 14px;
+  padding: .4em .9em;
+  font-weight: 600;
+}
+.cus { font-size: 44px; }
+/* Custom html without styles: readable blocks, zero specificity so custom.css wins. */
+:where(.slide .b.cus:not(.bare):has(> :is(ol, ul, p, h2, h3, table))) {
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+}
+:where(.slide .b.cus) :where(ol, ul) {
+  margin-block: .45em;
+  padding-inline-start: 1.4em;
+}
+:where(.slide .b.cus) :where(ol) { list-style-type: decimal; }
+:where(html[data-digits="arab"] .slide .b.cus) :where(ol) { list-style-type: arabic-indic; }
+:where(.slide .b.cus) :where(ul) { list-style-type: disc; }
+:where(.slide .b.cus) :where(li) {
+  line-height: 1.4;
+  margin-block: .16em;
+}
+:where(.slide .b.cus) :where(li) > :where(ol, ul) { margin-block: .1em; }
+:where(.slide .b.cus) :where(li)::marker { color: var(--sub, currentColor); }
+:where(.slide .b.cus) :where(p) { margin-block: .45em; line-height: 1.4; }
+:where(.slide .b.cus) :where(h2) {
+  margin-block: .35em .25em;
+  font-size: 1.55em;
+  line-height: 1.12;
+}
+:where(.slide .b.cus) :where(h3) {
+  margin-block: .5em .2em;
+  font-size: 1.2em;
+  line-height: 1.2;
+}
+:where(.slide .b.cus) :where(table) {
+  border-collapse: collapse;
+  margin-block: .45em;
+  font-size: .82em;
+  max-width: 100%;
+}
+:where(.slide .b.cus) :where(th, td) {
+  padding: .22em .55em;
+  border-bottom: 2px solid var(--line, currentColor);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+:where(.slide .b.cus) :where(thead th) { border-bottom: 4px solid var(--ink, currentColor); }
+:where(.slide .b.cus) :where(th) { font-weight: 700; }
+:where(.slide .b.cus) > :where(:first-child) { margin-block-start: 0; }
+:where(.slide .b.cus) > :where(:last-child) { margin-block-end: 0; }
+:where(html[dir="rtl"], html[lang="ar"]) :where(.slide .b.cus) :where(li, td, th) {
+  line-height: 1.55;
+}
+

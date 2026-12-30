@@ -1,0 +1,25 @@
+{
+ "arabic": [
+  {
+   "file": "amiri-400-normal.woff2",
+   "family": "Amiri",
+   "weight": "400",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF"
+  },
+  {
+   "file": "amiri-700-normal.woff2",
+   "family": "Amiri",
+   "weight": "700",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF"
+  },
+  {
+   "file": "noto-naskh-arabic-wght-normal.woff2",
+   "family": "Noto Naskh Arabic",
+   "weight": "400 700",
+   "style": "normal",
+   "range": "U+0600-06FF,U+0750-077F,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "drill": {
+  "value": 13,
+  "show": "13",
+  "source": "Invented for this sample",
+  "date": "2026",
+  "status": "sample"
+ },
+ "fee": {
+  "value": 6,
+  "show": "€6",
+  "source": "Invented for this sample",
+  "date": "2026",
+  "status": "sample"
+ },
+ "need": {
+  "value": 9000,
+  "show": "€9,000",
+  "source": "Invented for this sample",
+  "date": "2026",
+  "status": "sample"
+ },
+ "buy": {
+  "value": 310,
+  "show": "€310",
+  "source": "Invented for this sample",
+  "date": "2026",
+  "status": "sample"
+ },
+ "borrow": {
+  "value": 72,
+  "show": "€72",
+  "source": "12 months at 6 euros",
+  "date": "2026",
+  "status": "sample"
+ },
+ "rent": {
+  "value": 720,
+  "show": "720",
+  "source": "Invented figures for this sample deck",
+  "date": "2026",
+  "status": "sample"
+ },
+ "cross": {
+  "value": 180,
+  "show": "180",
+  "calc": "{{rent}} / ({{fee}} - 2)",
+  "source": "Break-even point using rent and fee",
+  "date": "2026",
+  "status": "sample"
+ }
+}

@@ -1,0 +1,108 @@
+/* Brand logo and footer. Styles set positions with logical properties, so RTL mirrors them.
+   The logo keeps its shape; a dark ground swaps to logo_dark or gets a quiet light plate.
+   --foot is the reserved footer band: 0 without a brand footer, 56px for one line,
+   88px for a long footer that may wrap to two lines. Styles add it to their bottom edges. */
+
+#stage {
+  --foot: 0px;
+}
+
+#stage.has-brand-foot {
+  --foot: 56px;
+}
+
+#stage.has-brand-foot-long {
+  --foot: 88px;
+}
+
+.slide.t-cover,
+.slide.t-thanks,
+.slide.t-section {
+  --foot: 0px;
+}
+
+.brand-logo {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.brand-logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.brand-logo.brand-plate {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 8px 12px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08);
+}
+
+.brand-logo-mini.brand-plate {
+  border-radius: 7px;
+  padding: 4px 6px;
+}
+
+.brand-corner {
+  position: absolute;
+  inset-inline: 96px;
+  bottom: 14px;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: inherit;
+}
+
+.brand-corner .brand-logo {
+  position: static;
+  flex: none;
+}
+
+.brand-corner-logo {
+  max-width: 420px;
+}
+
+.brand-logo-mini {
+  height: 34px;
+  max-width: 240px;
+}
+
+.brand-foot {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+
+/* Edit panel controls use the brand button pair: visible on the panel ground and readable. */
+#stage .edit-primary,
+#stage .edit-fact-tag {
+  background: var(--brand-btn, var(--hi));
+  color: var(--brand-btn-ink, var(--onhi, #FFFFFF));
+  border-color: var(--brand-btn, var(--hi));
+}
+
+#stage .edit-dot {
+  background: var(--brand-btn, var(--hi));
+}
+
+#stage .edit-warning {
+  border-inline-start-color: var(--brand-btn, var(--hi));
+}
+
+#stage .panel-card {
+  border-top-color: var(--brand-btn, var(--hi));
+}

@@ -1,0 +1,19 @@
+[
+ {
+  "file": "archivo-latin-wght-normal.woff2",
+  "family": "Archivo",
+  "weight": "100 900",
+  "ext": "archivo-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "inter-latin-wght-normal.woff2",
+  "family": "Inter",
+  "weight": "100 900",
+  "ext": "inter-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "noto-sans-mono-regular.woff2",
+  "family": "Noto Sans Mono",
+  "weight": "400"
+ }
+]

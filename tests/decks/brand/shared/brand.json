@@ -1,0 +1,8 @@
+{
+  "accent": "#0A6E5C",
+  "logo": "../images/logo-wide.svg",
+  "logo_dark": "../images/logo-wide-light.svg",
+  "logo_alt": "Halcyon Works",
+  "footer": "Halcyon Works · 2026",
+  "logo_everywhere": true
+}

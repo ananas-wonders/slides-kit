@@ -1,0 +1,484 @@
+{
+ "title": "A much longer title than anyone should really use, about regional delivery performance",
+ "subtitle": "A second sentence that also runs on for quite a while, because people paste whatever they have into this field",
+ "event": "Quarterly review of the northern region, 2026",
+ "names": [
+  "Alexandra Montgomery-Hughes",
+  "Bartholomew Featherstone",
+  "Christina Papadopoulos",
+  "Dimitri Vandenberghe",
+  "Ekaterina Kuznetsova",
+  "Fernando de Albuquerque"
+ ],
+ "accent": "",
+ "sections": [
+  {
+   "title": "The very long first section title",
+   "speaker": "Alexandra Montgomery-Hughes",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "right": "Version for the board",
+     "notes": "x"
+    },
+    {
+     "id": "p2",
+     "type": "points",
+     "title": "Two things",
+     "items": [
+      {
+       "icon": "clock",
+       "head": "Time is short",
+       "text": "We have six weeks left before the season starts."
+      },
+      {
+       "icon": "coins",
+       "head": "Money is fine",
+       "text": "Nine tenths of the budget is still unspent."
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "p4",
+     "type": "points",
+     "title": "Four things that changed since the last review of the region",
+     "items": [
+      {
+       "icon": "truck",
+       "head": "New lorries",
+       "text": "Eight arrived in March and are all on the road."
+      },
+      {
+       "icon": "users",
+       "head": "Smaller crews",
+       "text": "Two people for each lorry instead of three."
+      },
+      {
+       "icon": "map-pin",
+       "head": "Fewer stops",
+       "text": "Rural stops are now grouped by village."
+      },
+      {
+       "icon": "calendar",
+       "head": "Later starts",
+       "text": "The first run leaves at seven, not at five."
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "p6",
+     "type": "points",
+     "title": "Six things",
+     "items": [
+      {
+       "icon": "truck",
+       "head": "Lorries",
+       "text": "Eight new ones."
+      },
+      {
+       "icon": "users",
+       "head": "Crews",
+       "text": "Two people each."
+      },
+      {
+       "icon": "map-pin",
+       "head": "Stops",
+       "text": "Grouped by village."
+      },
+      {
+       "icon": "calendar",
+       "head": "Starts",
+       "text": "Seven, not five."
+      },
+      {
+       "icon": "clock",
+       "head": "Returns",
+       "text": "Back by three."
+      },
+      {
+       "icon": "coins",
+       "head": "Costs",
+       "text": "Down a little."
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "vote3",
+     "type": "vote",
+     "title": "Which of these three would you cut first if you had to choose?",
+     "options": [
+      "Weekend deliveries",
+      "Rural stops",
+      "The night shift"
+     ],
+     "example": [
+      5,
+      9,
+      6
+     ],
+     "verdict": "Most people protect the weekend and cut the thing they never see.",
+     "notes": "x"
+    }
+   ]
+  },
+  {
+   "title": "Second",
+   "speaker": "Fernando de Albuquerque",
+   "slides": [
+    {
+     "id": "cmpx",
+     "type": "compare",
+     "title": "Costs before and after the change to village routes",
+     "a": {
+      "head": "Before village routes",
+      "value": "1,284,500",
+      "unit": "euros",
+      "text": "Total cost of the northern region in the first half of 2025, fuel included"
+     },
+     "b": {
+      "head": "After",
+      "value": "973,000",
+      "unit": "euros",
+      "text": "Same months of 2026"
+     },
+     "verdict": "The saving comes from distance, not from people, so nobody loses a job over it.",
+     "source": "Invented figures for testing the layout, not from any real company or real region",
+     "notes": "x"
+    },
+    {
+     "id": "word",
+     "type": "compare",
+     "title": "Two ways to save",
+     "a": {
+      "head": "Buy cheaper lorries",
+      "value": "Costly",
+      "text": "New ones need years to pay back"
+     },
+     "b": {
+      "head": "Drive less, by grouping the stops",
+      "value": "Cheaper",
+      "text": "Starts paying back in the first month"
+     },
+     "verdict": "Shorter routes win every time.",
+     "notes": "x"
+    },
+    {
+     "id": "photo",
+     "type": "picture",
+     "title": "A photo in its place",
+     "art": "photo",
+     "say": "Photos are packed into the file.",
+     "notes": "x"
+    },
+    {
+     "id": "part",
+     "type": "custom",
+     "title": "A part made for one deck",
+     "html": "<button class='tap' data-live>Pressed 0 times</button>",
+     "part": "tap",
+     "notes": "x"
+    },
+    {
+     "id": "noscale",
+     "type": "chart",
+     "title": "A drawing without a scale",
+     "caption": "Cost, illustration only",
+     "ticks": false,
+     "series": [
+      {
+       "name": "Before",
+       "points": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         8
+        ]
+       ]
+      },
+      {
+       "name": "After",
+       "hi": true,
+       "points": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2.4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         3,
+         3.4
+        ]
+       ]
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "wide",
+     "type": "chart",
+     "title": "Deliveries that arrived on the promised day, by depot",
+     "caption": "Share of all deliveries, first half of 2026",
+     "unit": "%",
+     "data": [
+      {
+       "label": "Northumberland West",
+       "value": 96
+      },
+      {
+       "label": "Upper Valley",
+       "value": 91
+      },
+      {
+       "label": "Harbour",
+       "value": 88,
+       "hi": true
+      },
+      {
+       "label": "Old Town and Castle Hill",
+       "value": 84
+      },
+      {
+       "label": "Airport",
+       "value": 79
+      },
+      {
+       "label": "Lakes",
+       "value": 71
+      }
+     ],
+     "source": "Invented figures",
+     "notes": "x"
+    },
+    {
+     "id": "l3",
+     "type": "chart",
+     "title": "Fuel, wages and repairs",
+     "caption": "Thousand euros a month",
+     "series": [
+      {
+       "name": "Fuel",
+       "points": [
+        [
+         1,
+         80
+        ],
+        [
+         2,
+         78
+        ],
+        [
+         3,
+         70
+        ],
+        [
+         4,
+         61
+        ],
+        [
+         5,
+         55
+        ],
+        [
+         6,
+         54
+        ]
+       ]
+      },
+      {
+       "name": "Wages",
+       "points": [
+        [
+         1,
+         60
+        ],
+        [
+         2,
+         60
+        ],
+        [
+         3,
+         59
+        ],
+        [
+         4,
+         60
+        ],
+        [
+         5,
+         58
+        ],
+        [
+         6,
+         57
+        ]
+       ]
+      },
+      {
+       "name": "Repairs",
+       "points": [
+        [
+         1,
+         20
+        ],
+        [
+         2,
+         24
+        ],
+        [
+         3,
+         18
+        ],
+        [
+         4,
+         16
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         6,
+         9
+        ]
+       ]
+      }
+     ],
+     "say": "Fuel fell fastest, and that is the village routes.",
+     "notes": "x"
+    },
+    {
+     "id": "numx",
+     "type": "number",
+     "title": "Kilometres we no longer drive",
+     "number": "1,250,000",
+     "unit": "kilometres",
+     "text": "a year, or thirty-one times around the world, without dropping a single delivery",
+     "source": "Invented figure",
+     "notes": "x"
+    },
+    {
+     "id": "num1",
+     "type": "number",
+     "title": "One number",
+     "number": "7",
+     "text": "new depots",
+     "notes": "x"
+    }
+   ]
+  },
+  {
+   "title": "Third one",
+   "speaker": "Christina Papadopoulos",
+   "slides": [
+    {
+     "id": "s6",
+     "type": "steps",
+     "title": "What happens next, month by month",
+     "items": [
+      {
+       "when": "Jan",
+       "head": "Pick routes",
+       "text": "With each depot."
+      },
+      {
+       "when": "Feb",
+       "head": "Train crews",
+       "text": "Half a day each."
+      },
+      {
+       "when": "Mar",
+       "head": "Try two depots",
+       "text": "Harbour and Lakes."
+      },
+      {
+       "when": "Apr",
+       "head": "Measure",
+       "text": "Same numbers as today."
+      },
+      {
+       "when": "May",
+       "head": "Roll out",
+       "text": "All other depots."
+      },
+      {
+       "when": "Jun",
+       "head": "Report",
+       "text": "Back in this room."
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "s3",
+     "type": "steps",
+     "title": "Three steps",
+     "items": [
+      {
+       "head": "Ask",
+       "text": "Talk to the crews first, they know the roads."
+      },
+      {
+       "head": "Try",
+       "text": "Two depots for one month."
+      },
+      {
+       "head": "Decide",
+       "text": "Keep it only if the numbers hold."
+      }
+     ],
+     "notes": "x"
+    },
+    {
+     "id": "qlong",
+     "type": "quiz",
+     "question": "Which change saved the most money in the first six months, according to the depot figures we have just seen together?",
+     "options": [
+      "Grouping rural stops by village so that lorries drive less",
+      "Buying eight new lorries that burn a little less fuel",
+      "Starting the first run at seven instead of five"
+     ],
+     "answer": 0,
+     "seconds": 0,
+     "why": "Shorter routes cut fuel, repairs and overtime at the same time, so they beat every other change.",
+     "notes": "x"
+    },
+    {
+     "id": "state",
+     "type": "statement",
+     "text": "The cheapest kilometre is the one that nobody has to drive, and we found over a million of them",
+     "sub": "That is the whole story of this year.",
+     "notes": "x"
+    },
+    {
+     "id": "thanks",
+     "type": "thanks",
+     "title": "Thank you for listening",
+     "text": "Questions, doubts and better ideas are all welcome.",
+     "notes": "x"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"title":"Planted breakage","sections":[{"title":"One","slides":[
+{"id":"cover","type":"cover","notes":"x"},
+{"id":"tiny","type":"statement","text":"Fine","sub":"This line is far too small","notes":"x"},
+{"id":"pale","type":"statement","text":"Fine","sub":"This line is far too pale","notes":"x"},
+{"id":"clash","type":"statement","text":"This sits exactly here","sub":"And this sits on top","notes":"x"},
+{"id":"out","type":"statement","text":"Fine","sub":"This line leaves the slide","notes":"x"},
+{"id":"noart","type":"picture","title":"Missing drawing","art":"doesNotExist","notes":"x"},
+{"id":"net","type":"custom","title":"Loads from the internet","html":"<img src='https://example.com/x.png' alt=''>","notes":"x"},
+{"id":"stuck","type":"custom","title":"Keeps a secret","html":"<p>Counter</p>","part":"stuck","notes":"x"},
+{"id":"long","type":"points","title":"A heading so long that no size on earth would ever make it fit into the space it has been given, because it goes on, and on, and on, far past the point where anyone in the room is still reading it, and then it adds one more thought, and another one, and a last one, just to be sure","items":[{"icon":"check","head":"A","text":"a"},{"icon":"check","head":"B","text":"b"}],"notes":"x"},
+{"id":"end","type":"thanks","notes":"x"}]}]}

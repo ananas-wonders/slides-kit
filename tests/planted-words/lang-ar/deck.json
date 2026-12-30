@@ -1,0 +1,63 @@
+{
+  "title": "تحديث الفريق",
+  "event": "يوم الفريق ٢٠٢٦",
+  "names": [
+    "ليلى حسن"
+  ],
+  "style": "bureau",
+  "lang": "ar",
+  "dir": "rtl",
+  "locale": "ar-EG",
+  "notes_style": "cues",
+  "sections": [
+    {
+      "title": "عنوان الشريحة",
+      "speaker": "ليلى حسن",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "مرحبًا بكم في يوم الفريق اليوم."
+        },
+        {
+          "id": "chart",
+          "type": "chart",
+          "title": "الانتظار",
+          "data": [
+            {
+              "label": "أ",
+              "value": "{{wait}}",
+              "show": "٩٤٪"
+            }
+          ],
+          "source": "بيانات",
+          "notes": "انخفض الانتظار إلى ٤٫٤ دقيقة."
+        },
+        {
+          "id": "arabicwrong",
+          "type": "statement",
+          "text": "نحتاج ٨٬٠٠٠ جنيه كل سنة.",
+          "notes": "ثمانية آلاف جنيه كل سنة."
+        },
+        {
+          "id": "budget",
+          "type": "statement",
+          "text": "الميزانية {{need}}.",
+          "notes": "الميزانية تسعة آلاف جنيه."
+        },
+        {
+          "id": "yatba",
+          "type": "statement",
+          "text": "يتبع",
+          "notes": "هذه شريحة مؤقتة الآن."
+        },
+        {
+          "id": "note90",
+          "type": "statement",
+          "text": "نسبة النجاح جيدة.",
+          "notes": "نسبة النجاح ٩٠ بالمئة هذا العام."
+        }
+      ]
+    }
+  ]
+}

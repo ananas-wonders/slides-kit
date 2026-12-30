@@ -1,0 +1,13 @@
+[
+ {
+  "file": "rubik-latin-wght-normal.woff2",
+  "family": "Rubik",
+  "weight": "300 900",
+  "ext": "rubik-latin-ext-wght-normal.woff2"
+ },
+ {
+  "file": "noto-sans-mono-regular.woff2",
+  "family": "Noto Sans Mono",
+  "weight": "400"
+ }
+]

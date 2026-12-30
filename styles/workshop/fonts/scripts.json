@@ -1,0 +1,11 @@
+{
+ "arabic": [
+  {
+   "file": "baloo-bhaijaan-2-wght-normal.woff2",
+   "family": "Baloo Bhaijaan 2",
+   "weight": "400 800",
+   "style": "normal",
+   "range": "U+0600-06FF,U+200C-200D,U+FB50-FDFF,U+FE70-FEFF"
+  }
+ ]
+}

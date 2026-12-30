@@ -1,0 +1,19 @@
+{
+  "pots": {
+    "value": 12500,
+    "source": "Club notes 2026, invented sample data",
+    "status": "checked"
+  },
+  "dry": {
+    "value": 50,
+    "show": "50%",
+    "source": "Club notes 2026, invented sample data",
+    "status": "checked"
+  },
+  "grown": {
+    "value": 92,
+    "show": "92%",
+    "source": "Club notes 2026, invented sample data",
+    "status": "checked"
+  }
+}

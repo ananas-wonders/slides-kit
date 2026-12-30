@@ -1,0 +1,25 @@
+{
+  "title": "Should only",
+  "style": "bureau",
+  "lang": "en",
+  "notes_style": "cues",
+  "sections": [
+    {
+      "title": "One",
+      "speaker": "Alex Morgan",
+      "slides": [
+        {
+          "id": "cover",
+          "type": "cover",
+          "notes": "Hello and welcome to this short talk."
+        },
+        {
+          "id": "grow",
+          "type": "statement",
+          "text": "Sales grew 37% last year.",
+          "notes": "Say it slowly and clearly."
+        }
+      ]
+    }
+  ]
+}

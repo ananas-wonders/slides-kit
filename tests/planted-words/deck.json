@@ -1,0 +1,12 @@
+{"title":"Planted mistakes","names":["TBD"],"minutes":60,"sections":[{"title":"One","speaker":"A","slides":[
+{"id":"cover","type":"cover","notes":"Hello and welcome to this talk."},
+{"id":"nofact","type":"statement","text":"Sales grew 37% \u2014 and nobody noticed","notes":"Say it slowly, then wait."},
+{"id":"byhand","type":"number","title":"Share","number":"55%","notes":"Fifty-five percent of them."},
+{"id":"nosource","type":"number","title":"Share","number":"{{share}}","source":"x","notes":"Forty-one percent of them."},
+{"id":"missing","type":"number","title":"Share","number":"{{nothere}}","source":"x","notes":"This one points nowhere."},
+{"id":"tell","type":"quiz","question":"Why?","options":["Cost","Because every single customer has to wait for the one before them to finish","Rain"],"answer":1,"why":"Queues.","notes":"Ask, wait, then press next."},
+{"id":"range","type":"quiz","question":"Which?","options":["One","Two"],"answer":4,"why":"Because.","notes":"Ask, wait, then press next."},
+{"id":"nonotes","type":"points","title":"Points","items":[{"icon":"unicorn","head":"A"}]},
+{"id":"cheesy","type":"statement","text":"Buckle up, this is a game-changer","notes":"Do not say this."},
+{"id":"typo","type":"statment","text":"x","notes":"The type is misspelled."},
+{"id":"cover","type":"statement","text":"Same id twice","notes":"This id is taken already."}]}]}

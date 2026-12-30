@@ -1,0 +1,234 @@
+/* Practice run: the panel, the practice bar, notes under the slide and the summary. */
+.pr-root {
+  box-sizing: border-box;
+  font-size: 26px;
+  line-height: 1.4;
+  color: var(--ink, CanvasText);
+  background: var(--panel, Canvas);
+  border: 2px solid var(--line, GrayText);
+  border-radius: 18px;
+  padding: 28px 36px;
+  width: min(1100px, calc(100vw - 48px));
+  max-height: min(900px, 92vh);
+  overflow: auto;
+  text-align: start;
+}
+#stage .pr-root { max-height: 980px; }
+.pr-root :where(p, h2, h3, ol, ul, li, table, tr, th, td, pre, summary, details, div) {
+  margin: 0;
+  padding: 0;
+}
+.pr-root ul, .pr-root ol { list-style: none; }
+.pr-root .pr-kicker {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--sub, inherit);
+  margin-bottom: 2px;
+}
+.pr-root .pr-title,
+.pr-root .pr-h {
+  font-family: inherit;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--ink, CanvasText);
+}
+.pr-root .pr-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+.pr-root .pr-title {
+  font-size: 40px;
+  line-height: 1.12;
+}
+.pr-root .pr-h {
+  font-size: 27px;
+  line-height: 1.25;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+.pr-root .pr-note, .pr-root .pr-sub {
+  color: var(--sub, inherit);
+  font-size: 22px;
+  line-height: 1.4;
+}
+.pr-root .pr-total {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 4px 0 8px;
+}
+.pr-root .pr-apart { font-size: 23px; color: var(--sub, inherit); }
+.pr-root .pr-list { display: flex; flex-direction: column; gap: 6px; }
+.pr-root .pr-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 18px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--line, GrayText);
+  font-size: 24px;
+}
+.pr-root .pr-row .pr-val { white-space: nowrap; }
+.pr-root .pr-time { font-variant-numeric: tabular-nums; }
+.pr-root .pr-suggestions {
+  list-style: disc;
+  padding-inline-start: 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 24px;
+}
+.pr-root .pr-longs { display: flex; flex-direction: column; gap: 10px; margin: 12px 0; }
+.pr-root .pr-long {
+  padding: 10px 14px;
+  border: 2px solid var(--ink, CanvasText);
+  border-radius: 12px;
+}
+.pr-root .pr-long-q { font-size: 24px; font-weight: 600; }
+.pr-root .pr-state-tag { font-size: 21px; color: var(--sub, inherit); }
+.pr-root .pr-pace {
+  margin-top: 14px;
+  padding-top: 10px;
+  border-top: 2px solid var(--line, GrayText);
+}
+.pr-root .pr-pace-line { font-size: 24px; font-weight: 600; margin-bottom: 2px; }
+.pr-root .pr-details { margin-top: 12px; }
+.pr-root .pr-details summary { cursor: pointer; font-size: 22px; font-weight: 600; }
+.pr-root .pr-plain {
+  margin-top: 10px;
+  padding: 14px;
+  background: var(--bg, Canvas);
+  border: 1px solid var(--line, GrayText);
+  border-radius: 10px;
+  font: 20px/1.4 ui-monospace, monospace;
+  text-align: start;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.pr-root .pr-scroll { overflow-x: auto; }
+.pr-root .pr-table { border-collapse: collapse; width: 100%; font-size: 22px; }
+.pr-root .pr-table th,
+.pr-root .pr-table td {
+  text-align: start;
+  padding-block: 6px;
+  padding-inline: 0 14px;
+  border-bottom: 1px solid var(--line, GrayText);
+  white-space: nowrap;
+}
+.pr-root .pr-table th { font-weight: 700; }
+.pr-root .pr-table td[dir="ltr"] { font-variant-numeric: tabular-nums; }
+.pr-root .pr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+.pr-root .pr-small-actions { margin-top: 6px; }
+.pr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 10px 20px;
+  font: inherit;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink, CanvasText);
+  background: var(--panel, Canvas);
+  border: 3px solid var(--ink, CanvasText);
+  border-radius: 12px;
+  cursor: pointer;
+}
+.pr-btn:hover { text-decoration: underline; }
+.pr-btn.pr-primary,
+.pr-btn.pr-on {
+  background: var(--ink, CanvasText);
+  color: var(--panel, Canvas);
+}
+.pr-btn.pr-quiet { border-color: var(--line, GrayText); }
+.pr-btn.pr-small { min-height: 42px; padding: 6px 14px; font-size: 21px; }
+.pr-btn:focus-visible { outline: 4px solid var(--focus, Highlight); outline-offset: 3px; }
+.pr-root.pr-start { max-width: 860px; }
+.pr-dock {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 35;
+  display: flex;
+  flex-direction: column;
+  max-height: 34vh;
+  color: var(--ink, CanvasText);
+  background: var(--panel, Canvas);
+  border-top: 3px solid var(--ink, CanvasText);
+}
+.pr-dock > * { flex: none; }
+.pr-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 56px 8px;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--ink, CanvasText);
+  font-variant-numeric: tabular-nums;
+  border-bottom: 1px solid var(--line, GrayText);
+}
+.pr-hud .pr-badge {
+  padding: 4px 16px 6px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--panel, Canvas);
+  background: var(--ink, CanvasText);
+  border-radius: 999px;
+}
+.pr-hud .pr-clock { font-size: 30px; font-weight: 700; min-width: 5.2ch; text-align: center; }
+.pr-hud .pr-state { font-size: 22px; color: var(--sub, inherit); }
+.pr-hud .pr-btn { min-height: 46px; padding: 6px 16px; font-size: 23px; border-width: 2px; }
+.pr-notes {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 56px 18px;
+  font-size: 26px;
+  line-height: 1.45;
+  color: var(--ink, CanvasText);
+}
+.pr-notes :where(p) { margin: 0; padding: 0; }
+.pr-notes .pr-notes-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--sub, inherit);
+}
+.pr-notes .pr-notes-text { white-space: pre-wrap; }
+@media (prefers-reduced-motion: reduce) {
+  .pr-root, .pr-dock, .pr-hud, .pr-notes, .pr-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+@media print {
+  #pr-dock, .pr-root { display: none !important; }
+}
+/* Inside the shared panel from 81-panel.js the card already has its own frame. */
+#panel .panel-card-practice { width: min(1180px, 100%); padding: 28px 36px 32px; }
+#panel .panel-card-practice.pr-card-start { width: min(900px, 100%); }
+#panel .pr-root {
+  width: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}

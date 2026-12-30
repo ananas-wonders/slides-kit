@@ -1,0 +1,243 @@
+{
+ "title": "Water use, week 48",
+ "subtitle": "We cut {{leak}} by fixing three things nobody looked at",
+ "event": "Building team weekly",
+ "names": [
+  "Facilities team"
+ ],
+ "style": "control-room",
+ "minutes": 5,
+ "notes_style": "cues",
+ "handover": false,
+ "sections": [
+  {
+   "title": "Result",
+   "slides": [
+    {
+     "id": "cover",
+     "type": "cover",
+     "notes": "Five minutes on water. The short version: we use a third less than eight weeks ago."
+    },
+    {
+     "id": "trend",
+     "type": "chart",
+     "title": "Water use is down {{leak}} in eight weeks",
+     "caption": "Cubic metres a week",
+     "series": [
+      {
+       "name": "This year",
+       "hi": true,
+       "points": [
+        [
+         40,
+         412
+        ],
+        [
+         41,
+         405
+        ],
+        [
+         42,
+         398
+        ],
+        [
+         43,
+         352
+        ],
+        [
+         44,
+         347
+        ],
+        [
+         45,
+         340
+        ],
+        [
+         46,
+         301
+        ],
+        [
+         47,
+         290
+        ],
+        [
+         48,
+         284
+        ]
+       ]
+      },
+      {
+       "name": "Last year",
+       "points": [
+        [
+         40,
+         404
+        ],
+        [
+         41,
+         409
+        ],
+        [
+         42,
+         401
+        ],
+        [
+         43,
+         399
+        ],
+        [
+         44,
+         410
+        ],
+        [
+         45,
+         396
+        ],
+        [
+         46,
+         402
+        ],
+        [
+         47,
+         398
+        ],
+        [
+         48,
+         405
+        ]
+       ]
+      }
+     ],
+     "say": "Each step down is one repair.",
+     "source": "Invented meter readings for this sample deck",
+     "notes": "Last year is flat. This year has two steps down, in week 43 and in week 46. Each step is one repair.",
+     "lint_ok": [
+      "405",
+      "398",
+      "352",
+      "347",
+      "340",
+      "301",
+      "290",
+      "404",
+      "409",
+      "401",
+      "399",
+      "410",
+      "396",
+      "402"
+     ]
+    },
+    {
+     "id": "ba",
+     "lint_ok": [
+      "40",
+      "48"
+     ],
+     "type": "compare",
+     "title": "One week, before and after",
+     "a": {
+      "head": "Week 40",
+      "value": "{{before}}",
+      "unit": "m³",
+      "text": "Before the repairs"
+     },
+     "b": {
+      "head": "Week 48",
+      "value": "{{after}}",
+      "unit": "m³",
+      "text": "After the repairs"
+     },
+     "verdict": "That is {{litres}} cubic metres a week we no longer pay for.",
+     "source": "Invented meter readings for this sample deck",
+     "notes": "Four hundred and twelve down to two hundred and eighty-four."
+    }
+   ]
+  },
+  {
+   "title": "Cause",
+   "slides": [
+    {
+     "id": "where",
+     "type": "chart",
+     "title": "Most of the loss was in the basement",
+     "caption": "Cubic metres a week saved, by repair",
+     "data": [
+      {
+       "label": "Basement valve",
+       "value": "{{valve}}",
+       "hi": true
+      },
+      {
+       "label": "Garden timer",
+       "value": "{{timer}}"
+      },
+      {
+       "label": "Third floor taps",
+       "value": "{{taps}}"
+      }
+     ],
+     "source": "Invented readings for this sample deck",
+     "notes": "The basement valve alone was more than half. It had been open for months."
+    },
+    {
+     "id": "why",
+     "type": "points",
+     "title": "Why nobody noticed",
+     "items": [
+      {
+       "icon": "gauge",
+       "head": "One meter",
+       "text": "The whole building shared a single reading."
+      },
+      {
+       "icon": "calendar",
+       "head": "Monthly bills",
+       "text": "A leak hid for weeks inside one number."
+      },
+      {
+       "icon": "user",
+       "head": "No owner",
+       "text": "Everyone thought someone else was watching."
+      }
+     ],
+     "notes": "One meter, one bill a month, and nobody's job."
+    }
+   ]
+  },
+  {
+   "title": "Next",
+   "slides": [
+    {
+     "id": "next",
+     "type": "steps",
+     "title": "What happens now",
+     "items": [
+      {
+       "when": "Dec",
+       "head": "Three meters",
+       "text": "One for each part of the building."
+      },
+      {
+       "when": "Jan",
+       "head": "Weekly check",
+       "text": "Two minutes every Monday."
+      },
+      {
+       "when": "Feb",
+       "head": "Same for heating",
+       "text": "We expect the same story."
+      }
+     ],
+     "notes": "Three meters in December, a two-minute check on Mondays, and in February we do heating."
+    },
+    {
+     "id": "close",
+     "type": "statement",
+     "text": "We decide today who owns the Monday check.",
+     "notes": "I need one name before we leave the room."
+    }
+   ]
+  }
+ ]
+}

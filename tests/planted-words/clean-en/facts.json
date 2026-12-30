@@ -1,0 +1,14 @@
+{
+  "units": {
+    "value": 9000,
+    "source": "Sales report",
+    "status": "checked",
+    "show": "9,000"
+  },
+  "need": {
+    "value": 9000,
+    "source": "Budget",
+    "status": "checked",
+    "show": "€9,000"
+  }
+}
